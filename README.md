@@ -62,3 +62,47 @@ python src/manage.py test movies.tests
 ```
 
 Tests use a fake encoder, so they do not download model weights.
+
+## MCP server
+
+Run the `movies` FastMCP server over stdio with the same Python environment and
+database settings as Django:
+
+```bash
+python src/manage.py run_mcp
+```
+
+This command waits for an MCP client on stdin; it does not start an HTTP server.
+Configure a local MCP client to launch it, using absolute paths, for example:
+
+```json
+{
+  "mcpServers": {
+    "movies": {
+      "command": "/absolute/path/to/venv/bin/python",
+      "args": ["/absolute/path/to/agentlab/src/manage.py", "run_mcp"]
+    }
+  }
+}
+```
+
+Set the client's server environment variables for PostgreSQL if needed. The
+official `mcp` SDK is pinned to its 1.x release line, which provides FastMCP.
+
+The server exposes one tool:
+
+```python
+search_movies(query: str, movie_title: str | None = None,
+              max_distance: float = 0.5, limit: int = 10)
+```
+
+Use a natural-language query such as `main actors in Jaws`. The optional movie
+title is an exact, case-insensitive filter. Distance must be between 0 and 2;
+results fall strictly below it and are ordered by ascending distance. The limit
+must be a positive integer.
+
+Each result contains `movie`, `year`, `section`, `subsection`, `distance`, and
+the original chunk `text`. The SDK exposes the list under `result` in MCP
+structured content, along with its JSON text representation. An empty list
+means no passages matched. The tool shares retrieval and the cached MiniLM
+encoder with the web playground; the first call loads the model.
