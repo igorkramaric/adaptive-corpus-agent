@@ -1,0 +1,10 @@
+.idea
+*.pyc
+*.mo
+*~
+.DS_Store
+.project
+.pydevproject
+celerybeat*
+*.dump
+
