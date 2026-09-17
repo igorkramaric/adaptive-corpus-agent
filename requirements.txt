@@ -1,6 +1,7 @@
 ipython==9.13.0
 Django==5.2.13
 psycopg[binary]==3.3.3
+pgvector==0.5.0
 django-annoying==0.10.8
 redis==6.4.0
 sentry-sdk==2.58.0
