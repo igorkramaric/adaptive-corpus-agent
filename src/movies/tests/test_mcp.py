@@ -41,7 +41,7 @@ class MovieMCPTests(TestCase):
         })
         self.assertEqual(rows[1]["text"], "A more distant passage.")
         self.assertAlmostEqual(rows[1]["distance"], 0.2, places=6)
-        encode.assert_called_once_with("main actors")
+        encode.assert_called_once_with("Movie: jAwS\n\nmain actors")
 
     @patch("movies.search.encode_query", return_value=QUERY_VECTOR)
     def test_optional_movie_filter_limit_and_strict_distance(self, encode):

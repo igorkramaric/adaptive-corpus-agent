@@ -101,8 +101,38 @@ title is an exact, case-insensitive filter. Distance must be between 0 and 2;
 results fall strictly below it and are ordered by ascending distance. The limit
 must be a positive integer.
 
+When `movie_title` is supplied, it is also included in the query embedding
+to match the movie context stored in the passage embeddings.
+
 Each result contains `movie`, `year`, `section`, `subsection`, `distance`, and
 the original chunk `text`. The SDK exposes the list under `result` in MCP
 structured content, along with its JSON text representation. An empty list
 means no passages matched. The tool shares retrieval and the cached MiniLM
 encoder with the web playground; the first call loads the model.
+
+## Experimental movie agent
+
+Install the updated requirements and set `OPENAI_API_KEY` in your environment,
+then ask one question:
+
+```bash
+python -m pip install -r requirements.txt
+python src/manage.py ask_movie "What problems did they have while filming Jaws?"
+```
+
+Omit the question to use that Jaws example. The command uses `gpt-4.1-mini`
+through LangChain, launches `run_mcp` with the same Python interpreter and
+environment, and discovers its tools through `langchain-mcp-adapters`.
+The model chooses tool calls, receives the retrieved passages, and produces
+the final answer printed by the command. One MCP session stays open for the
+question and closes when finished. PostgreSQL and the ingested corpus must
+already be available; you do not need to start the MCP server separately.
+
+The question and retrieved passages are sent to OpenAI. This is a single
+question demo with no persistent conversation memory.
+The agent is instructed to retry empty or irrelevant searches (up to three
+searches total) and answer only from retrieved evidence. Routine MCP and HTTP
+info logs and model-loading progress bars are suppressed; warnings remain visible.
+
+References: [LangChain MCP adapters](https://github.com/langchain-ai/langchain-mcp-adapters)
+and [OpenAI model documentation](https://developers.openai.com/api/docs/models/gpt-4.1-mini).

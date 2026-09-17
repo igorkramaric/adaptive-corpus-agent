@@ -5,7 +5,7 @@ from pydantic import BaseModel
 from movies.search import search_chunks
 
 
-mcp = FastMCP("movies")
+mcp = FastMCP("movies", log_level="WARNING")
 
 
 class MovieSearchResult(BaseModel):
@@ -29,7 +29,8 @@ async def search_movies(
     Use this for questions about plots, actors, production, reception, or other
     movie facts. Write a natural-language query, e.g. "main actors in Jaws".
     Optionally supply movie_title to restrict results to an exact movie title
-    (case-insensitive). Omit it to search across movies.
+    (case-insensitive). This title is also included in the query embedding.
+    Omit it to search across movies and include movie names in the query.
 
     max_distance must be between 0 and 2 (default 0.5); only passages strictly
     below it qualify. Lower cosine distance means a closer semantic match.

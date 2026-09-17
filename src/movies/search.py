@@ -42,7 +42,9 @@ async def search_chunks(query, movie_title=None, max_distance=DEFAULT_MAX_DISTAN
         if not movie_title:
             raise ValueError("Movie title must not be blank when supplied.")
 
-    embedding = await sync_to_async(encode_query, thread_sensitive=False)(query)
+    # Stored vectors include the movie title; a filter alone adds no semantic context.
+    embedding_query = f"Movie: {movie_title}\n\n{query}" if movie_title else query
+    embedding = await sync_to_async(encode_query, thread_sensitive=False)(embedding_query)
     matches = (
         ParagraphChunk.objects.select_related("movie")
         .defer("embedding")
