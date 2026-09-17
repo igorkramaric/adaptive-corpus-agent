@@ -1,0 +1,385 @@
+{{short description|1970 documentary film by Michael Wadleigh}}
+{{Use American English|date=January 2025}}
+{{Use mdy dates|date=October 2017}}
+{{Infobox film
+| name           = Woodstock
+| image          = WoodstockFilmPoster.jpg
+| caption        = Theatrical release poster by [[Richard Amsel]]
+| director       = [[Michael Wadleigh]]
+| producer       = Bob Maurice<ref>[https://www.youtube.com/watch?v=cLnkqq5aZM0 Documentary Winners: 1971 Oscars]</ref><br>[[Dale Bell (film producer)|Dale Bell]]
+| writer         = 
+| starring       = {{Plainlist|
+*[[Janis Joplin]]
+*[[Canned Heat]]
+*[[Joan Baez]]
+*[[Joe Cocker]]
+*[[Country Joe & The Fish]]
+*[[Crosby, Stills & Nash]]
+*[[Arlo Guthrie]]
+*[[Richie Havens]]
+*[[Jimi Hendrix]]
+*[[Santana (band)|Santana]]
+*[[John Sebastian]]
+*[[Sha-Na-Na]]
+*[[Sly & The Family Stone]]
+*[[Ten Years After]]
+*[[The Who (band)|The Who]]
+*400,000 Other Beautiful People
+}}
+| music          = 
+| cinematography = 
+| editing        = Michael Wadleigh<br>[[Martin Scorsese]]<br>Stan Warnow<br>Yeu-Bun Yee<br>Jere Huggins <br>[[Thelma Schoonmaker]]
+| studio         = Wadleigh-Maurice, Ltd.
+| distributor    = [[Warner Bros. Pictures|Warner Bros.]]
+| released       = {{Film date|1970|03|26}}
+| runtime        = 185 minutes (1970)<!--Theatrical runtime: 184:45--><ref>{{cite web | url=http://www.bbfc.co.uk/releases/woodstock-1970-0 | title=''Woodstock'' (X) | work=[[British Board of Film Classification]] | date=May 7, 1970 | access-date=January 6, 2017 | archive-date=January 7, 2017 | archive-url=https://web.archive.org/web/20170107100249/http://www.bbfc.co.uk/releases/woodstock-1970-0 | url-status=dead }}</ref> {{Clear}} 224 minutes (1994)<ref name="amazon.com Woodstock – 40th Anniversary Limited Edition">{{cite web |url=https://www.amazon.com/Woodstock-Anniversary-Limited-Revisited-Blu-ray/dp/B00JVFUNBG |title=Woodstock – 40th Anniversary Limited Edition (40th anniversary revisited – the director's cut) |date=April 2019 |website=amazon.com |access-date=22 April 2019 |archive-date=April 22, 2019 |archive-url=https://web.archive.org/web/20190422144714/https://www.amazon.com/Woodstock-Anniversary-Limited-Revisited-Blu-ray/dp/B00JVFUNBG |url-status=live }}</ref>
+| country        = United States
+| language       = English
+| budget         = $600,000
+| gross          = $50 million<ref name="Woodstock, Worldwide Box Office">{{cite web|url=http://www.worldwideboxoffice.com/movie.cgi?title=Woodstock&year=1970|publisher=Worldwide Box Office|title=Woodstock, Worldwide Box Office|access-date=January 9, 2012|archive-date=March 19, 2013|archive-url=https://web.archive.org/web/20130319222813/http://www.worldwideboxoffice.com/movie.cgi?title=Woodstock&year=1970|url-status=live}}</ref> (${{formatnum:{{Inflation|US|50|1970}}}} million in {{Inflation-year|US}} dollars){{inflation-fn|US}}
+}}
+'''''Woodstock''''' is a 1970 American [[documentary]] [[concert film]] of the watershed [[counterculture of the 1960s|counterculture]] [[Woodstock|Woodstock Festival]] which took place in August 1969 near [[Bethel, New York|Bethel]], New York.<ref>[https://www.rollingstone.com/movies/movie-features/woodstock-documentary-music-fest-director-michael-wadleigh-846646/ 'Woodstock' Doc: Director Michael Wadleigh Recalls Epic Music Fest - Rolling Stone]</ref><ref name="ReferenceG">[https://www.nytimes.com/2009/06/07/movies/homevideo/07kehr.html 'Woodstock' and 'Zabriskie Point' Are Released on DVD - The New York Times]</ref>
+
+The film was directed by [[Michael Wadleigh]] in his directorial debut. Seven editors are credited, including [[Thelma Schoonmaker]], [[Martin Scorsese]], and Wadleigh. ''Woodstock'' was a great commercial and critical success. It received the [[Academy Award for Best Documentary Feature]]. Schoonmaker was nominated for the [[Academy Award for Best Film Editing]], a rare distinction for a documentary.<ref>{{cite web |title=Team FYC: Citizenfour for Editing |last=Dunks |first=Glenn |date=December 6, 2014 |work=The Film Experience |url=http://thefilmexperience.net/blog/2014/12/6/team-fyc-citizenfour-for-editing.html |access-date=March 5, 2015 |archive-date=April 2, 2015 |archive-url=https://web.archive.org/web/20150402104859/http://thefilmexperience.net/blog/2014/12/6/team-fyc-citizenfour-for-editing.html |url-status=live }}</ref> [[Dan Wallin]] and [[Larry Johnson (film producer)|L. A. Johnson]] were nominated for the [[Academy Award]] for [[Academy Award for Best Sound Mixing|Best Sound]].<ref name="Oscars1971">{{cite web |url=http://www.oscars.org/oscars/ceremonies/1971 |title=The 43rd Academy Awards (1971) Nominees and Winners |access-date=August 27, 2011 |work=oscars.org |archive-date=July 2, 2015 |archive-url=https://web.archive.org/web/20150702005544/http://www.oscars.org/oscars/ceremonies/1971 |url-status=live }}</ref><ref name="NY Times">{{cite web |url=http://movies.nytimes.com/movie/55219/Woodstock/details |archive-url=https://web.archive.org/web/20071215020523/http://movies.nytimes.com/movie/55219/Woodstock/details |url-status=dead |archive-date=December 15, 2007 |department=Movies & TV Dept. |work=[[The New York Times]] |date=2007 |title=NY Times: Woodstock |access-date=November 11, 2008}}</ref> The film was screened at the [[1970 Cannes Film Festival]], but was not entered into the main competition.<ref name="festival-cannes.com">{{cite web |url=http://www.festival-cannes.com/en/archives/ficheFilm/id/2464/year/1970.html |title=Festival de Cannes: Woodstock |access-date=April 11, 2009 |work=festival-cannes.com |archive-date=September 24, 2012 |archive-url=https://web.archive.org/web/20120924134533/http://www.festival-cannes.com/en/archives/ficheFilm/id/2464/year/1970.html |url-status=live }}</ref>
+
+The 1970 theatrical release of the film ran 185 minutes. A [[director's cut]] spanning 224 minutes was released in 1994. Both cuts take liberties with the timeline of the festival. However, the opening and closing acts are the same in the film as they appeared on stage; [[Richie Havens]] opens the show and [[Jimi Hendrix]] closes it.
+
+In 1996, the film was selected for preservation in the United States [[National Film Registry]] by the [[Library of Congress]] as being "culturally, historically, or aesthetically significant".
+
+An expanded 40th Anniversary Edition of ''Woodstock'', released on June 9, 2009, in Blu-ray and DVD formats, features additional performances not before seen in the film, and it includes lengthened versions of existing performances, such as [[Creedence Clearwater Revival]].<ref name="amazon.ca">{{cite web|url=https://www.amazon.ca/gp/product/B001NXDSJI/ref=olp_product_details?ie=UTF8&me=&seller=|title=Woodstock 40th Anniversary Ultimate Collector's Edition Import: Amazon.ca: Joan Baez, Richie Havens, Roger Daltrey, Joe Cocker, Country Joe McDonald, Arlo Guthrie, Jimi Hendrix, Carlos Santana, Janis Joplin, The Who, Sha-Na-Na, Country Joe and the Fish, Al Wertheimer, David Myers, Don Lenzer, Malcolm Hart, Michael Margetts, Michael Wadleigh, Bob Maurice, Dale Bell: DVD|date=June 9, 2009 }}</ref>
+
+==Artists==
+
+===Artists by appearance===
+{|cellpadding="2" cellspacing="1" border="0" style="background:#FFDEAD;"
+|-  style="background:#fff; background:#ffdead;"
+|| No.
+|| Group / Singers
+|| Title
+|- style="background:#FFF"
+| style="background:#fff;"| 1.
+| style="background:#fff;"| [[Crosby, Stills, Nash & Young|Crosby, Stills & Nash]]
+| style="background:#fff;"| "Long Time Gone" *
+|-  style="background:#fff; background:#fff;"
+|| 2.
+|| [[Canned Heat]]
+|| "[[Going Up the Country]]" *
+|- style="background:#FFF"
+| style="background:#fff;"| 3.
+| style="background:#fff;"| [[Crosby, Stills, Nash & Young|Crosby, Stills & Nash]]
+| style="background:#fff;"| "[[Wooden Ships]]" *
+|-  style="background:#fff; background:#fff;"
+|| 4.
+| rowspan="2" style="vertical-align:top;"| [[Richie Havens]]
+|| "Handsome Johnny"
+|- style="background:#FFF"
+| style="background:#fff;"| 5.
+| style="background:#fff;"| "[[Sometimes I Feel Like a Motherless Child|Freedom]]" / "[[Sometimes I Feel Like a Motherless Child]]"
+|-  style="background:#fff; background:#fff;"
+|| 6.
+|| [[Canned Heat]]
+|| "A Change Is Gonna Come" **
+|-  style="background:#fff; background:#fff;"
+|| 7.
+| rowspan="2" style="vertical-align:top;"| [[Joan Baez]]
+|| "[[Joe Hill (song)|Joe Hill]]"
+|-  style="background:#fff; background:#fff;"
+|| 8.
+|| "[[Swing Low Sweet Chariot]]"
+|- style="background:#FFF"
+| style="background:#fff;"| 9.
+| rowspan="2" style="background:#fff; vertical-align:top;"| [[The Who]]
+| style="background:#fff;"| "[[We're Not Gonna Take It (The Who song)|We're Not Gonna Take It]]" / "[[See Me, Feel Me]]"
+|-  style="background:#fff; background:#fff;"
+|| 10.
+|| "[[Summertime Blues]]"
+|-  style="background:#fff; background:#fff;"
+|| 11.
+|| [[Sha-Na-Na]]
+|| "[[At the Hop]]"
+|-  style="background:#fff; background:#fff;"
+|| 12.
+|| [[Joe Cocker]] and [[the Grease Band]]
+|| "[[With a Little Help from My Friends]]"
+|-  style="background:#fff; background:#fff;"
+|| 13.
+|| Audience
+|| "Crowd Rain Chant"
+|-  style="background:#fff; background:#fff;"
+|| 14.
+|| [[Country Joe and the Fish]]
+|| "Rock and Soul Music"
+|-  style="background:#fff; background:#fff;"
+|| 15.
+|| [[Arlo Guthrie]]
+|| "Coming Into Los Angeles"
+|- style="background:#FFF"
+| style="background:#fff;"| 16.
+| style="background:#fff;"| [[Crosby, Stills, Nash & Young|Crosby, Stills & Nash]]
+| style="background:#fff;"| "[[Suite: Judy Blue Eyes]]"
+|-  style="background:#fff; background:#fff;"
+|| 17.
+|| [[Ten Years After]]
+|| "I'm Going Home"
+|-  style="background:#fff; background:#fff;"
+|| 18.
+| rowspan="2" style="vertical-align:top;"| [[Jefferson Airplane]]
+|| "Saturday Afternoon" / "Won't You Try" **
+|-  style="background:#fff; background:#fff;"
+|| 19.
+|| "Uncle Sam's Blues" **
+|-  style="background:#fff; background:#fff;"
+|| 20.
+|| [[John Sebastian]]
+|| "Younger Generation"
+|- style="background:#FFF"
+| style="background:#fff;"| 21.
+| style="background:#fff;"| [[Country Joe McDonald]]
+| style="background:#fff;"| "[[The "Fish" Cheer/I-Feel-Like-I'm-Fixin'-to-Die Rag|FISH Cheer / Feel-Like-I'm-Fixing-to-Die-Rag]]"
+|- style="background:#FFF"
+| style="background:#fff;"| 22.
+| style="background:#fff;"| [[Santana (band)|Santana]]
+| style="background:#fff;"| "[[Soul Sacrifice (song)|Soul Sacrifice]]"
+|- style="background:#FFF"
+| style="background:#fff;"| 23.
+| style="background:#fff;"| [[Sly and the Family Stone]]
+| style="background:#fff;"| "[[I Want to Take You Higher]]"/ "Music Lover" (the "Higher" chant)
+|-  style="background:#fff; background:#fff;"
+|| 24.
+|| [[Janis Joplin]]
+|| "[[Work Me, Lord]]" **
+|-  style="background:#fff; background:#fff;"
+|| 25.
+| rowspan="5" style="vertical-align:top;"| [[Jimi Hendrix]]
+|| "[[Voodoo Child (Slight Return)]]" (named "[[Voodoo Chile]]" in the film) **
+|- style="background:#FFF"
+| style="background:#fff;"| 26.
+| style="background:#fff;"| "[[Performances and adaptations of The Star-Spangled Banner#Recorded versions|The Star-Spangled Banner]]"
+|-  style="background:#fff; background:#fff;"
+|| 27.
+|| "[[Purple Haze]]"
+|-  style="background:#fff; background:#fff;"
+|| 28.
+|| "Woodstock Improvisation" **
+|-  style="background:#fff; background:#fff;"
+|| 29.
+|| "Villanova Junction"
+|- style="background:#FFF"
+| style="background:#fff;"| 30.
+| style="background:#fff;"| [[Crosby, Stills, Nash & Young]]
+| style="background:#fff;"| "[[Woodstock (song)|Woodstock]]"* / "[[Find the Cost of Freedom]]" **
+|}
+
+''* studio recording from an album by the artist''<br>
+''** director's cut only''
+
+===Artists omitted===
+{{col-begin}}
+{{col-break}}
+* [[Sweetwater (band)|Sweetwater]]
+* [[Incredible String Band]]
+* [[Bert Sommer]] ([[Joan Baez]] is seen talking about him during her backstage interview)
+* [[Tim Hardin]] (some of his dialogue is included)
+* [[Ravi Shankar]]
+{{col-break}}
+* [[Melanie Safka|Melanie]]
+* [[Quill (band)|Quill]]
+* [[Keef Hartley Band|Keef Hartley]]
+* [[Mountain (band)|Mountain]]
+* [[Grateful Dead]] (a sound bite of [[Jerry Garcia]] is included)
+{{col-break}}
+* [[Creedence Clearwater Revival]]
+* [[The Band]]
+* [[Blood, Sweat & Tears]]
+* [[Johnny Winter|Johnny]] and [[Edgar Winter]]
+* [[Paul Butterfield Blues Band]]
+{{col-end}}
+
+==Release==
+The film opened at seven theaters in the United States and Canada on March 26, 1970 (Boston, Coral Gables, Dallas, Los Angeles, New York, Toronto and Washington D.C.) and set opening day house records in each one with grosses totalling $41,633. It opened at a further theater in New York City on April 1.<ref>{{cite magazine|magazine=[[Variety (magazine)|Variety]]|title='Woodstock's' Gladiator Fanfare Entrance; May Go Night 'n' Day; Also Possibility for Cannes|url=https://archive.org/details/sim_variety_1970-04-01_258_7/page/n5/mode/2up?view=theater|date=April 1, 1970|page=6}}</ref>
+
+==Reception and legacy==
+[[File:Skyview Drive-in Ad - 13 July 1970, Santa Cruz, CA.jpg|170px|thumb|[[Drive-in theater|Drive-in]] advertisement from 1970]]
+''Woodstock'' received universal acclaim from newspaper and magazine critics in 1970. It was also an enormous box-office smash. The edition of May 20, 1970 of ''[[Variety (magazine)|Variety]]'' reported it was doing well in its third week in Chicago and San Francisco.<ref name="facebook.com">{{cite web|url=https://www.facebook.com/photo.php?fbid=419785658103817&set=o.55688006267&type=1&theater|title=Here is proof that many thousands of... - Susanna Radaelli - Facebook|website=[[Facebook]] }}</ref> In each of those metropolitan areas the movie played at only one cinema during that week, but many thousands showed up.<ref name="facebook.com"/> Eventually, after it branched out to more cinemas including more than one per metropolitan area, it grossed $50 million in the United States. The budget for its production was just $600,000,<ref name="Woodstock, Worldwide Box Office"/> making it not only the [[1970 in film|fifth highest-grossing film of 1970]] but one of the most profitable movies of that year as well.
+
+Decades after its initial release, the film earned a rare 100% "Fresh" rating on [[Rotten Tomatoes]], based on 26 reviews, with a weighted average of 8.70/10. The critical consensus reads: "By documenting arguably the most renowned music festival in history, ''Woodstock: 3 Days of Peace & Music'' achieves the rare feat of capturing the unique spirit of its time."<ref>{{cite web|url=http://www.rottentomatoes.com/m/woodstock/|publisher=Rotten Tomatoes|title=Woodstock, Movie Reviews|date=March 26, 1970 |access-date=June 30, 2019|archive-date=October 30, 2020|archive-url=https://web.archive.org/web/20201030174254/https://www.rottentomatoes.com/m/woodstock|url-status=live}}</ref> [[Metacritic]], which uses a [[weighted average]], assigned the film a score of 95 out of 100, based on 9 critics, indicating "universal acclaim" reviews.<ref>{{Cite web |title=Woodstock |url=https://www.metacritic.com/movie/woodstock-1970 |access-date=24 October 2025 |website=Metacritic}}</ref>
+
+In his original 1970 review, [[Roger Ebert]] rated the movie 4 stars (out of 4) and described it as "maybe the best documentary ever made in America", adding "The remarkable thing about Wadleigh's film is that it succeeds so completely in making us feel how it must have been to be there".<ref>{{cite web|url=https://www.rogerebert.com/reviews/woodstock-1970|publisher=RogerEbert.com|title=Woodstock|date=May 3, 1970|access-date=August 18, 2019|archive-date=August 19, 2019|archive-url=https://web.archive.org/web/20190819003207/https://www.rogerebert.com/reviews/woodstock-1970|url-status=live}}</ref> In 2005 Ebert added ''Woodstock'' to his ''[[Great Movies]]'' list and wrote a retrospective review that stated, "''Woodstock'' is a beautiful, moving, ultimately great film...Now that the period is described as a far-ago time like "the 1920s" or "the 1930s," how touching it is in this film to see the full flower of its moment, of its youth and hope."<ref>{{cite web|url=https://www.rogerebert.com/reviews/great-movie-woodstock-1970|publisher=RogerEbert.com|title=Great Movie-Woodstock|date=May 22, 2005|access-date=August 18, 2019|archive-date=August 31, 2019|archive-url=https://web.archive.org/web/20190831064538/https://www.rogerebert.com/reviews/great-movie-woodstock-1970|url-status=live}}</ref>
+
+In 1996, ''Woodstock'' was selected for preservation in the United States [[National Film Registry]] by the [[Library of Congress]] as being "culturally, historically, or aesthetically significant".
+
+In the science fiction thriller ''[[The Omega Man]]'' (1971), Colonel Robert Neville (played by [[Charlton Heston]]) is seen traveling to a movie theatre in Los Angeles to screen the film for himself alone. ''Woodstock'' had been a recent film debuting prior to release of ''The Omega Man'', and had been held over (continuously run) in some theaters for months. Neville darkly remarks the film is so popular it was "held over for the third straight year". As he repeats some of the dialogue verbatim, it is clear that Neville has repeated the ritual many times during the two years that he has believed himself to be the last man alive on Earth.<ref>[https://www.avclub.com/the-omega-man-1798198833 The Omega Man|AV Club]</ref><ref>[http://www.dvddrive-in.com/reviews/n-s/omegaman1971.htm The Omega Man - DVD Drive-In]</ref>
+
+In a 2009 review, Noel Murray of ''[[The A.V. Club]]'' graded the DVD release A−, stating "Wadleigh crafted a film with a thoughtful flow; it tells the full story of the event, from the paranoia (and eventual acceptance) of the locals to the helpful attitudes (and eventual paranoia) of the throng. Woodstock runs for more than 20 minutes before Wadleigh even gets to any of the performances, and throughout the film, he cuts away to interviews and montages that map out the scope of the mini-community formed at Woodstock, in all its glories and sadness."<ref>{{cite web|url=https://www.avclub.com/woodstock-1798206354|website=The A.V. Club|title=Woodstock (DVD review)|date=June 10, 2009|access-date=August 18, 2019|archive-date=August 19, 2019|archive-url=https://web.archive.org/web/20190819003205/https://film.avclub.com/woodstock-1798206354|url-status=live}}</ref> ''[[Entertainment Weekly]]'' called this film the benchmark of concert movies and one of the most entertaining documentaries ever made.<ref name="Entertainment">{{cite book
+|title= The Entertainment Weekly Guide to the Greatest Movies Ever Made
+|url= https://archive.org/details/entertainmentwee00newy
+|url-access= registration
+|year=1996
+|publisher=Warner Books
+|location=New York
+|page=[https://archive.org/details/entertainmentwee00newy/page/130 130]}}</ref>
+
+==Subsequent editions==
+
+===25th Anniversary Director's Cut (1994)===
+
+Upon the festival's 25th anniversary, in July 1994, a 224 minutes [[director's cut]] of the film — subtitled ''3 Days of Peace & Music'' — was released theatrically in cinemas and later on DVD. It added over 40 minutes and included additional performances by [[Canned Heat]], [[Jefferson Airplane]] and [[Janis Joplin]]. [[Jimi Hendrix]]'s set at the end of the film was also extended with two additional numbers.
+
+{{quote box|width=200px|align=right|quote={{center|'''Woodstock Generation'''<br />19**–20**<br />R.I.P.<br />it up<br />Tear it up<br />have a Ball}}|source=– ''Woodstock (director's cut) closing credits''}}
+
+After the closing credits — featuring [[Crosby, Stills, Nash & Young]]'s "Find the Cost of Freedom"<ref>{{cite web|url=https://www.imdb.com/title/tt0066580/alternateversions|title=Woodstock (1970)|work=IMDb|access-date=June 29, 2018|archive-date=March 15, 2016|archive-url=https://web.archive.org/web/20160315191219/http://www.imdb.com/title/tt0066580/alternateversions|url-status=live}}</ref> — a list of prominent people from the "Woodstock Generation" who had died is shown, including [[John F. Kennedy]], [[Malcolm X]], [[Che Guevara]], [[Martin Luther King Jr.]], [[Cass Elliot|Mama Cass Elliot]], [[Jim Morrison]], [[John Lennon]], [[Max Yasgur]], [[Roy Orbison]], [[Abbie Hoffman]], [[Paul Butterfield]], [[Keith Moon]], [[Bob Hite]], [[Richard Manuel]], [[Janis Joplin]] and [[Jimi Hendrix]]. It ends with the epitaph to the right:
+
+===40th Anniversary edition (2009)===
+On June 9, 2009, a 40th-anniversary edition was released in two-disc sets on Blu-ray and DVD, available as both a "Special Edition" and an "Ultimate Collector's Edition". The latter included copious memorabilia. The director's cut was newly remastered in high definition with a 2K scan of the original elements, and provided a new 5.1 audio mix. Among the special features are 18 never-before-seen performances from artists such as Joan Baez, Country Joe McDonald, Santana, The Who, Jefferson Airplane, Canned Heat and Joe Cocker; five of the artists included—Paul Butterfield, Creedence Clearwater Revival, The Grateful Dead, Johnny Winter and Mountain—played at Woodstock but had never appeared in any film version.<ref name="Blu-ray.com">{{cite web |url=http://www.blu-ray.com/movies/Woodstock-3-Days-of-Peace-and-Music-Blu-ray/101648/#Review |title=Woodstock: 3 Days of Peace & Music Blu-ray Review |publisher=Blu-ray.com |date=July 29, 2014 |access-date=August 18, 2017 |archive-date=August 17, 2017 |archive-url=https://web.archive.org/web/20170817201044/http://www.blu-ray.com/movies/Woodstock-3-Days-of-Peace-and-Music-Blu-ray/101648/#Review |url-status=live }}</ref>
+
+The bonus songs, a 143-minute collection of 18 performances presented in standard definition, are entitled "Untold Stories":
+* Joan Baez: "{I Live} One Day at a Time" (4:17)
+* Country Joe McDonald: "Flying High" (2:21)
+* Santana: "Evil Ways" (3:56)
+* Canned Heat: "I'm Her Man" (5.33)
+* Canned Heat: "On the Road Again" (10.49)
+* Mountain: "Beside the Sea" (3:38)
+* Mountain: "Southbound Train" (6:17)
+* The Grateful Dead: "Turn on Your Love Light" (37:44)
+* Creedence Clearwater Revival: "Born on the Bayou" (5:12)
+* Creedence Clearwater Revival: "I've Put a Spell on You" (4:10)
+* Creedence Clearwater Revival: "Keep on Chooglin" (9:25)
+* The Who: "We're Not Going to Take It" (9:07)
+* The Who: "[[My Generation]]" (7:36)
+* Jefferson Airplane: "3/5 of a Mile in 10 Seconds" (5:40)
+* Joe Cocker: "Something's Coming On" (4:14)
+* Johnny Winter: "Mean Town Blues" (10:52)
+* Paul Butterfield: "Morning Sunrise" (8:26)
+* [[Sha Na Na]]: "[[Teen Angel (song)|Teen Angel]]" (3:21)
+
+The bonus featurettes, also in standard definition, last 77 minutes. Titled "Woodstock: From Festival to Feature," they cover the festival, the challenges of making the film, its reception and legacy, and other topics:
+* The Camera
+* 365,000 Feet of Film
+* Shooting Stage
+* The Lineup
+* Holding the Negative Hostage
+* Announcements
+* Suits vs. Longhairs
+* Documenting History
+* Woodstock: The Journey
+* Pre-Production
+* Production
+* Synchronization
+* The Crowd
+* No Rain! No Rain!
+* 3 Days in a Truck
+* The Woodstock Effect
+* Living Up to Idealism
+* World's Longest Optical
+* Critical Acclaim
+* The Hog Farm Commune (Courtesy of The Museum at Bethel Woods)
+* Hugh Hefner and Michael Wadleigh (The Woodstock Connection)
+
+===Woodstock: 3 Days of Peace & Music&nbsp;– The Director's Cut, 40th Anniversary Revisited (2014)===
+This edition contains the same Blu-ray version of the film released in 2009 along with the second Blu-ray disc of bonus features, but the latter are now presented in high definition.<ref>{{cite web |url=http://www.glendalenewspress.com/entertainment/andy-klein/tn-gnp-dvd-review-release-revisits-woodstocks-40th-anniversary-20140815,0,1350201.story |title=DVD Review: Release 'revisits' Woodstock's 40th anniversary - LA Times |publisher=Glendalenewspress.com |date=August 15, 2014 |access-date=December 11, 2015 |archive-date=September 27, 2015 |archive-url=https://web.archive.org/web/20150927233214/http://www.glendalenewspress.com/entertainment/andy-klein/tn-gnp-dvd-review-release-revisits-woodstocks-40th-anniversary-20140815,0,1350201.story |url-status=live }}</ref> The set also adds a third Blu-ray disc with sixteen more previously unreleased performances and eight more featurettes.<ref name="Blu-ray.com"/>
+
+The 16 performances, which total 73 minutes, are titled "Untold Stories Revisited":
+# Melanie: "Mr. Tambourine Man/Tuning My Guitar" (6:18)
+# Joan Baez: "Oh Happy Day" (3:59)
+# Joan Baez: "I Shall Be Released" (3:38)
+# Santana: "Persuasion" (2:55)
+# Canned Heat: "Woodstock Boogie" (8:38)
+# The Grateful Dead: "Mama Tried" (2:53)
+# The Who: "Sparks" (5:25)
+# The Who: "Pinball Wizard" (2:51)
+# Jefferson Airplane: "Volunteers" (2:53)
+# Jefferson Airplane: "Come Back Baby" (5:56)
+# Country Joe and the Fish: "Not So Sweet Martha Lorraine" (4:23)
+# Crosby, Stills & Nash: "Helplessly Hoping" (2:27)
+# Crosby, Stills & Nash: "Marrakesh Express" (2:55)
+# The Paul Butterfield Blues Band: "Everything's Gonna Be Alright" (8:53)
+# Sha Na Na: "Book of Love" (2:07)
+# Jimi Hendrix: "[[Spanish Castle Magic]]" (7:09)
+
+The eight featurettes are titled "Woodstock: From Festival to Feature Revisited." They run a total of 32 minutes and cover the festival behind the scenes, its history and legacy, and the restoration of the film:
+# Restoration
+# Technical Difficulties
+# Woodstock: A Turning Point
+# Food, Lodging & First Aid
+# Reflections of an Era
+# Woodstock: A Farm in Bethel
+# A Cinematic Revolution
+# The Woodstock Generation
+
+==See also==
+* [[List of American films of 1970]]
+* There are two films about the [[Harlem Cultural Festival]] that was of roughly equivalent size that ran during July and August 1969.
+** ''[[Harlem Cultural Festival|Black Woodstock]]'', a series of [[Black pride]] concerts held in 1969 in [[Harlem]], [[Manhattan]], New York City, New York
+** ''[[Summer of Soul]]'' (2021 film)
+* [[New Hollywood]],  American film movement of the mid-1960s to the early 1980s
+* ''[[My Generation (2000 film)|My Generation]]'' (2000 film)
+* ''[[Taking Woodstock]]'' (2009 film)
+* ''[[Woodstock Revisited]]'' (2009 film)
+* ''[[Summer of Soul]]'' (2009 film)
+* ''[[Woodstock 99: Peace, Love, and Rage]]'', 2021 documentary
+* ''[[Trainwreck: Woodstock '99]]'' (2022 miniseries)
+
+==References==
+{{Reflist}}
+
+== Bibliography ==
+* {{cite book
+  | last = Kato
+  | first =  M. T.
+  | title = From Kung Fu to Hip Hop: Globalization, Revolution, and Popular Culture
+  | publisher = SUNY Press
+  | year = 2007
+  | url = https://books.google.com/books?id=JvXM9YJnmfcC
+  | isbn = 978-0-7914-6991-0
+}} Cf. [https://books.google.com/books?id=JvXM9YJnmfcC&q=woodstock pp.82-onward & various.]
+* {{cite book
+  | last = Saunders
+  | first = Dave
+  | title = Direct Cinema: Observational Documentary and the Politics of the Sixties
+  | publisher = Wallflower Press
+  | year = 2007
+  | location = London
+  | isbn = 978-1-905674-16-9
+}}
+* {{cite book
+  | editor-last = Bell
+  | editor-first = Dale
+  | title = Woodstock An Inside Look at the Movie that Shook Up the World and Defined a Generation
+  | publisher = Michael Wiese Productions
+  | year = 1999
+  | location = Studio City
+  | isbn = 0-941188-71-X
+}}
+
+==External links==
+* {{IMDb title|0066580}}
+* {{Rotten-tomatoes|woodstock}}
+* {{TCMDb title|563221}}
+
+{{Woodstock}}
+{{AcademyAwardBestDocumentaryFeature1961-1980}}
+{{Authority control}}
+
+{{DEFAULTSORT:Woodstock (Film)}}
+[[Category:1970 films]]
+[[Category:1970 documentary films]]
+[[Category:American musical documentary films]]
+[[Category:American rock music films]]
+[[Category:Best Documentary Feature Academy Award winners]]
+[[Category:Catskills]]
+[[Category:Concert films]]
+[[Category:Documentary films about music festivals]]
+[[Category:Films directed by Michael Wadleigh]]
+[[Category:Films set in 1969]]
+[[Category:Films set in the 1960s]]
+[[Category:Films shot in New York (state)]]
+[[Category:Films set in New York (state)]]
+[[Category:Hippie films]]
+[[Category:Rockumentaries]]
+[[Category:United States National Film Registry films inducted in 1996]]
+[[Category:Woodstock Festival]]
+[[Category:1970 directorial debut films]]
+[[Category:1970 English-language films]]
+[[Category:1970 American films]]
+[[Category:Warner Bros. films]]
+[[Category:English-language documentary films]]

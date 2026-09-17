@@ -1,0 +1,160 @@
+{{Short description|1970 film by Barbara Loden}}
+{{Use mdy dates|date=February 2026}}
+{{use American English|date=December 2017}}
+{{Infobox film
+| name           = Wanda
+| image          = Barbara Loden's Wanda (1970 US poster).jpeg
+| alt            =
+| caption        = American theatrical poster
+| director       = [[Barbara Loden]]
+| producer       = {{plainlist|
+* Harry Shuster
+* Barbara Loden
+}}
+| writer         = Barbara Loden<ref name=afi />
+| starring       = {{plainlist|
+* Barbara Loden
+* [[Michael Higgins (actor)|Michael Higgins]]
+}}
+| music          = Dave Mullaney {{small|(uncredited)}}<ref name=afi />
+| cinematography = Nicholas Proferes<ref name=afi />
+| editing        = Nicholas Proferes<ref name=afi />
+| studio         = Foundation for Filmmakers<ref name=afi>{{cite web|url=https://catalog.afi.com/Catalog/moviedetails/54243|publisher=[[American Film Institute]]|title=''Wanda''|work=[[AFI Catalog of Feature Films]]|access-date=December 27, 2018}}</ref>
+| distributor    = Bardene International Films<ref name=afi />
+| released       = {{film date|1970|9|1|[[31st Venice International Film Festival|Venice]]|1971|2|28|United States|ref2=<ref name=crittenden/>}}
+| runtime        = 103 minutes
+| country        = United States
+| language       = English
+| budget         = {{circa}} $115,000<ref name=afi />
+}}
+'''''Wanda''''' is a 1970 American [[Independent film|independent]] drama film written and directed by [[Barbara Loden]], who also stars in the title role.<ref>[https://www.avclub.com/the-50-most-important-american-independent-movies-1842597128/slides/12 The 52 most important American independent movies|AV Club]</ref> Set in the [[anthracite]] coal region of eastern [[Pennsylvania]], the film focuses on an apathetic woman with limited options who inadvertently goes on the run with a [[bank robbery|bank robber]].
+
+Inspired by her own past feelings of aimlessness, as well as a newspaper article detailing a woman's participation in a bank robbery, Loden wrote the screenplay for ''Wanda'' before securing financing through Harry Shuster, a [[Los Angeles]]–based producer. The film was shot on location with a small crew of around seven people, primarily in eastern Pennsylvania and [[Connecticut]], and much of the dialog and filming was improvised, with Loden only loosely referring to the screenplay.
+
+''Wanda'' was chosen for the [[31st Venice International Film Festival]], where it won the Pasinetti Award for Best Foreign Film.<ref>{{Cite book|last=Brey|first=Iris|title=Le regard féminin. Une révolution à l'écran|publisher=Éditions de l'Olivier|year=2020|location=Paris|pages=171}}</ref> A restored version of the film was screened out of competition at the [[67th Venice International Film Festival]] in 2010.<ref name="EggebeenVICE">{{cite web|last1=Eggebeen |first1=Greg |last2=Lippman|first2=Ross |date=January 24, 2014|url=https://www.vice.com/en/article/hey-new-york-come-see-a-hidden-gem-of-1970s-cinema-tuesday-night/ |title=Hey New York, Come See a Hidden Gem of 1970s Cinema Tuesday Night |work=[[Vice (magazine)|Vice]]|access-date=October 16, 2017}} With reprints from an essay from the UCLA Film and Television Archive by Ross Lippman, and {{cite journal|title=One Can Be Dumb and Unhappy at Exactly the Same Time: An Essay on Failure, the Depressed Muse, and Barbara Loden's Wanda|first=Kate |last=Zembreno |journal=Frequencies |volume=2 |year=2013 |url=https://issuu.com/twodollarradio/docs/freqvol2--zambreno--one_can_be_dumb_and_unhappy|pages=99–116}}</ref> In 2017, the film was selected for preservation in the United States [[National Film Registry]] by the [[Library of Congress]] for being "culturally, historically, or aesthetically significant".<ref>{{cite web|url=https://www.loc.gov/item/prn-17-178/|title=2017 National Film Registry Is More Than a 'Field of Dreams'|publisher=[[Library of Congress]]|access-date=December 13, 2017|date=December 13, 2017|first1=Sheryl|last1=Cannady|first2=Steve|last2=Leggett}}</ref>
+
+==Plot==
+Wanda Goronski, an unhappy housewife from rural eastern Pennsylvania, stays on her sister’s couch after leaving her husband. After walking across a coal field and hitching a ride, she arrives late to a divorce court hearing, relinquishes her rights to her children, and grants her husband a divorce.
+
+After losing her job at a sewing factory, Wanda runs away with a man she had a one-night stand with, only for him to abandon her at an ice cream shop. Nearly penniless, she takes a nap in a movie theater, where she is robbed while asleep. Desperate, she goes to a bar to use the restroom and clings to an older man she mistakes for the bartender. The man, Norman Dennis, is a criminal in the process of robbing the bar. Unable to shake Wanda off, he takes her on the run with him. Even after learning about his criminal lifestyle, Wanda decides to stay with Norman, whom she calls "Mr. Dennis."
+
+Wanda spends some time on the road with Norman, during which he becomes physically and emotionally abusive. He sends her to a mall to shop for new clothes while he robs cars in the parking lot. Later, they visit the [[Holy Land USA]] theme park, where Norman meets his [[Evangelicalism|Evangelical Christian]] father, to whom he shows unusual courtesy and respect. Afterward, Norman convinces Wanda to act as his lookout for a kidnapping and bank robbery. The robbery goes wrong, and Norman is shot in the lobby, dying a short time later in hospital. Wanda arrives late and watches from the street as police swarm the scene and onlookers gather.
+
+Once again alone, Wanda hitchhikes with a man who attempts to sexually assault her. She escapes and flees through the woods. At nightfall, she stumbles upon a backwoods [[Roadhouse (facility)|roadhouse]], where strangers offer her food, alcohol, and cigarettes.
+
+==Cast==
+{{cast listing|
+* [[Barbara Loden]] as Wanda Goronski
+* [[Michael Higgins (actor)|Michael Higgins]] as Norman Dennis
+* Frank Jourdano as The soldier
+* Valerie Manches as The girl in the roadhouse
+* Dorothy Shupenes as Wanda's sister
+* Peter Shupenes as Wanda's brother-in-law
+* Jerome Thier as Wanda's husband
+* Marian Thier as Miss Godek
+* Anthony Rotell as Tony
+* M. L. Kennedy as Judge
+}}
+
+==Production==
+===Concept===
+Loden said the film was semi-autobiographical and that she was inspired to write it after reading a newspaper report that a woman had thanked a judge after he sentenced her to 20 years in prison for her participation in a bank robbery.<ref name=br>{{cite journal|issue=22|first=Bérénice|last=Reynaud|title=For Wanda|url=http://sensesofcinema.com/2002/feature-articles/wanda/|date=October 2002|journal=[[Senses of Cinema]]|archive-url=https://web.archive.org/web/20111204205152/http://sensesofcinema.com/2002/feature-articles/wanda/|archive-date=December 4, 2011}}</ref> Her husband [[Elia Kazan]] claimed to have written the initial script and then Loden "rewrote it many times, and it became hers."<ref>{{cite web|last=Taylor|first=Katie|date=August 27, 2010|url=https://www.nytimes.com/2010/08/29/movies/29wanda.html?_r=0 |title=Driven by Fierce Visions of Independence |work=[[The New York Times]]|access-date=October 16, 2017}}</ref>
+
+According to Loden, the character of Wanda was "created out of herself."{{sfn|Loden|1971|loc=13:30}} In a 1971 interview, she said, "It was sort of based on my own personality...A sort of passive, wandering around, passing from one person to another, no direction—I spent many years of my life that way and I felt that... well, I think that a lot of people are that way. And not just women, but men too. They don't know why they exist."{{sfn|Loden|1971|loc=14:24}} In crafting the relationship between Wanda and Norman, Loden avoided integrating any legitimate romance between the characters, as she felt it was unrealistic.{{sfn|Loden|1971|loc=41:50}} Wanda's complete submissiveness to Norman was also partly inspired by a nonfiction book Loden had read about the upbringings of several prostitutes, one of whom recounted finding joy in her foster mother's severe overbearingness, as she was "the first person who ever told [her] what to do. She appreciated it, even though the woman was mean."{{sfn|Loden|1971|loc=1:00:17}}
+
+===Filming===
+{{quote box|bgcolor=cream|align=left|width=25em|quote="I don't see how anybody can predetermine how their movie is going to turn out, or why anybody would want to, because it's a creative thing that is changing every day, and you're changing every day while you work on it. You start to make a movie, and when you finish it you'll be a different person."|source=–Loden speaking at the [[American Film Institute]], 1971{{sfn|Loden|1971|loc=49:30}} }}
+The film was shot on 16mm stock,<ref name=afi /> on a budget of roughly $100,000{{efn|Contemporaneous newspaper sources state a budget of $100,000,<ref name=lib>{{cite news|url=https://www.newspapers.com/clip/29621887/|title=Barbara Loden Finds Her Identity in Film|date=May 26, 1971|page=29|via=Newspapers.com|agency=United Press International|work=Simpson's Leader-Times|location=Kettering, Pennsylvania}} {{open access}}</ref> though the American Film Institute notes an estimated $115,000 budget.<ref name=afi />}} with a crew of four: Loden, cinematographer Nicholas Proferes, who also edited the film, Lars Hedman doing lighting and sound, and production assistant Christopher Cromin.<ref>{{cite news|last1=McCourt|first1=Kate|title=Who Was Barbara Loden?|url=http://www.propellermag.com/Fall2012/McCourtLodenFall12.html|newspaper=Propeller|access-date=March 15, 2015|date=Fall 2012}}</ref> Loden and [[Michael Higgins (actor)|Michael Higgins]] were the only two professional actors in the production and most of their scenes were a result of improvisation.<ref>{{cite web|last1=Longworth|first1=Karina|title=One-Hit ''Wanda''|url=http://www.laweekly.com/film/one-hit-wanda-2169603|work=[[LA Weekly]]|access-date=March 15, 2015|date=March 17, 2011}}</ref> Loden recalled the logistics of the production as difficult, and said she ended up "using the [actors] as they were" and quit referring to the script shortly after beginning.{{sfn|Loden|1971|loc=17:16}} Loden worked for union scale, and Higgins's costumes came from Kazan's castoffs.<ref name=afi /> Loden said the film's visual style was inspired by several [[Andy Warhol]] films.<ref>{{cite news|title=Former Ashevillian Acclaimed For Film|url=https://www.newspapers.com/clip/29623365/asheville_citizentimes/|via=Newspapers.com|work=[[Asheville Citizen-Times]]|location=Asheville, North Carolina|page=11|date=February 9, 1971}} {{open access}}</ref>
+[[File:Holy Land postcard.jpg|thumb|right|A sequence in the film was shot at the [[Holy Land USA]] theme park in Waterbury, Connecticut]]
+
+The film was financed by Harry Shuster, who formed Bardene International Films specifically to distribute it. Shuster had a one-third interest in the film; the other two-thirds was held by Loden, Kazan, and attorney Milton Kazan's nonprofit Foundation for Filmmakers. Any profits after recoupment that went to the foundation were to be put into a fund to finance future films.<ref name=afi />
+
+Originally slated to be set in the South, the high cost of filming there and the production's need to be near the film processing houses in New York City prompted a change to the coal-mining regions of Pennsylvania.<ref name=afi/> Location shooting took place in fall 1969 in [[Scranton, Pennsylvania]], [[Carbondale, Pennsylvania]], and [[Waterbury, Connecticut]].<ref name=afi /> Several of the performers in the film were non-actors who were arbitrarily asked to partake in the film; among these are the man Wanda speaks with in the film's opening sequence on the coal field, as well as the actor portraying Norman's father, whom Loden and Proferes invited to play the part after finding him in a retirement home in Carbondale.{{sfn|Loden|1971|loc=26:39}} The final scene was filmed at an actual roadhouse in [[Sandy Hook, Connecticut]].{{sfn|Loden|1971|loc=28:40}} Loden filmed an alternate ending in which Wanda is accosted by the police at the roadhouse, but she ultimately deemed it "too corny" and opted to conclude the film with a morose Wanda being regaled by the tavern patrons.{{sfn|Loden|1971|loc=30:18}}
+
+Post-production of ''Wanda'' occurred in Loden's home.<ref name=afi />
+
+==Release==
+''Wanda'' premiered at the [[31st Venice International Film Festival]], where it was the only American entry and won the International Critics' Prize for Best Film. It was also exhibited at the [[London Film Festival]] and the [[San Francisco Film Festival]].<ref name=afi />
+
+===Restoration===
+In 2007, the Hollywood Film and Video laboratory in [[Los Angeles]] formally closed, and began purging film elements from its archive dating to the 1950s.<ref name=fog>{{cite web|work=The Current|publisher=[[The Criterion Collection]]|url=https://www.criterion.com/current/posts/6237-defogging-wanda|title=Defogging ''Wanda''|author=Lipman, Ross|date=March 25, 2019|archive-url=https://archive.today/20190329033500/https://www.criterion.com/current/posts/6237-defogging-wanda|archive-date=March 29, 2019}}</ref> The original 16mm  [[Kodak|Kodak Ektachrome ECB]] film elements of ''Wanda'' were uncovered during this purging, and subsequently acquired by the [[UCLA Film & Television Archive]], saving them from being disposed of in a [[landfill]].<ref name=fog/> The film elements were restored, and the film was subsequently screened at the [[Museum of Modern Art]] in 2010.<ref name=fog/>
+
+In August 2018, the film was re-released theatrically in Los Angeles.<ref name=chang>{{cite web|url=https://www.latimes.com/entertainment/movies/la-et-mn-wanda-review-20180803-story.html|work=[[Los Angeles Times]]|title=Review: Barbara Loden's 1970 triumph, 'Wanda,' returns to theaters|author=Chang, Justin|date=August 3, 2018|archive-url=https://web.archive.org/web/20180830051013/https://www.latimes.com/entertainment/movies/la-et-mn-wanda-review-20180803-story.html|archive-date=August 30, 2018}}</ref>
+
+===Home media===
+''Wanda'' was released on [[DVD]] in 2006 by Parlour Pictures.<ref>{{cite web|url=https://www.amazon.com/Barbara-Lodens-Wanda-Loden/dp/B000G1QU70|work=[[Amazon (company)|Amazon]]|title=''Wanda'' DVD|archive-url=https://archive.today/20190317203932/https://www.amazon.com/Barbara-Lodens-Wanda-Loden/dp/B000G1QU70|archive-date=March 17, 2019}}</ref> In December 2018, the [[Criterion Collection]] announced it was releasing the film on [[Blu-ray]] and DVD on March 19, 2019.<ref>{{cite tweet|number=1073695469606445058|user=Criterion|date=December 14, 2018|title=Announcing our MARCH 2019 titles!|archive-url=https://archive.today/20190317204148/https://twitter.com/criterion/status/1073695469606445058?lang=en|archive-date=March 17, 2019}}</ref>
+
+==Reception and legacy==
+In Loden's recollection, European critics who saw the film at its Venice Film Festival premiere interpreted it as a political statement on the existential nature of American life, which she refuted.{{sfn|Loden|1971|loc=14:55}} Critics [[Judith Crist]], Kathleen Carroll, and [[Pauline Kael]] wrote unfavorably of the film, recounted by Loden as they disliked the protagonist for being "dumb, and stupid, and all the things people used to say about me... I think they're jealous, I really do... They were so vicious, it went over call of duty."{{sfn|Loden|1971|loc=57:00}}
+
+Upon its American theatrical release in 1971, the ''[[New York Daily News]]'' awarded the film two and a half out of four stars, noting Wanda as a "sharply-etched" character, but concluded that the film "remains a rather pointless dirge, for there never is any question that Wanda will end her journey from no-place to nowhere."<ref>{{cite news|work=[[New York Daily News]]|url=https://www.newspapers.com/clip/29622037/daily_news/|date=March 1, 1971|title=Miss Loden Does Well In Movie Debut|page=48|location=New York City, New York|via=Newspapers.com}} {{open access}}</ref> Jean Dietrich of the Louisville ''[[The Courier-Journal|Courier-Journal]]'' praised the film for its portrayal of its characters, writing: "Wanda is a classic loser, underprivileged and underintelligent, who, in her hopelessness, turns to prostitution. Miss Loden's performance of this pathetic creature will stick with me, I think, forever...nothing is more depressing than empty, stunted lives, and Miss Loden shows a sincere concern in recording them so honestly."<ref>{{cite news|work=[[The Courier-Journal]]|location=Louisville, Kentucky|author=Dietrich, Jean|url=https://www.newspapers.com/clip/29622198/the_courierjournal/|page=9|title=The virtues of 'Wanda' are spasmodic|date=June 26, 1971|via=Newspapers.com}} {{open access}}</ref>
+
+[[Stanley Kauffmann]] of ''[[The New Republic]]'' called ''Wanda'' "a small, good work of art".<ref>{{cite book |title=Living Images Film Comment and Criticism|last1=Kauffmann|first1=Stanley |publisher=Harper & Row Publishers |year=1974 |page=50}}</ref>
+
+''[[The Record (Bergen County)|The Hackensack Record]]''{{'}}s John Crittenden praised Loden's performance but felt the film would not resonate with many American moviegoers: "Sitting in judgment of the character, as audiences are apt to do, I doubt anyone will really like Wanda and sympathize with her. Nobody likes a victim."<ref name=crittenden>{{cite news|work=[[The Record (Bergen County)|The Hackensack Record]]|location=Hackensack, New Jersey|author=Crittenden, John|url=https://www.newspapers.com/clip/29622413/the_record/|date=March 1, 1971|page=16|via=Newspapers.com|title=Film On Born Loser May Not Pay Off}} {{open access}}</ref>
+
+The film is a favorite of actress [[Isabelle Huppert]], who championed its release on DVD in France in 2004.<ref>{{cite web|last1=Paley|first1=Tony|title=London film festival puts a trailblazing film called Wanda back on the road|url=https://www.theguardian.com/film/filmblog/2011/oct/17/london-film-festival-wanda-loden|access-date=March 15, 2015|date=October 16, 2011|work=[[The Guardian]]|publisher=[[Guardian News and Media]]}}</ref> The film has also been cited as a favorite by filmmaker [[John Waters (filmmaker)|John Waters]], who presented it as his [[Maryland Film Festival#John Waters picks|annual selection]] within the 2012 [[Maryland Film Festival]]. [[Wim Wenders]] selected it as one of his choices from his appearance on the [[Criterion Closet]] video series.<ref>{{cite web|title=Wim Wenders' Closet Picks|url=https://www.youtube.com/watch?v=6dXSH9n2aC4|access-date=June 23, 2026|work=[[Criterion Closet]]|publisher=[[YouTube]]}}</ref>
+
+The film was restored by the [[UCLA Film & Television Archive]] with funding provided by [[The Film Foundation]] and [[Gucci]], and screened at the [[67th Venice International Film Festival]]. The film has a 92% approval rating on [[Rotten Tomatoes]], based on 36 reviews.<ref>{{cite web|title=Wanda (1971)|url=https://www.rottentomatoes.com/m/wanda|access-date=July 19, 2018|work=[[Rotten Tomatoes]]|publisher=[[Fandango Media]]}}</ref>
+
+In a retrospective review, Justin Chang of the ''[[Los Angeles Times]]'' wrote: "To say that ''Wanda'' deglamorizes the American crime film is both entirely accurate and something of an understatement. Loden’s first and only film as a director is a searingly honest character study whose jagged, unvarnished aesthetic—inspired in part by [[Jean-Luc Godard]]’s ''[[Breathless (1960 film)|Breathless]]'' and the films of [[Andy Warhol]]—stood in stark contrast to the slick Hollywood dramatic tradition epitomized by, among others, Loden’s husband, the director [[Elia Kazan]]."<ref name=chang/>
+
+In 2022, the film appeared on [[Sight and Sound]]'s critics poll for the Top 100 Films of All Time, tied for #48.<ref>{{cite web|title=Wanda (1971)|url=https://www.bfi.org.uk/sight-and-sound/greatest-films-all-time|access-date=December 2, 2022|work=[[Sight and Sound]]|publisher=[[British Film Institute]]}}</ref>
+
+==Awards and honors==
+{| class="wikitable" style="width:60%;"
+|-
+! width=5%|Year
+! style="width:30%;"| Institution/Award
+! style="width:30%;"| Category
+! style="width:10%;"| Result
+! width=3%|{{Abbr|Ref.|Reference(s)}}
+|-
+! scope="row"| 1970
+| [[Venice Film Festival]]
+| Best Foreign Film
+| {{won}}
+| align=center| {{sfn|Reynaud|2004|p=223}}
+|}
+
+==References==
+===Explanatory footnotes===
+{{notelist}}
+
+===Citations===
+{{reflist}}
+
+===Cited sources===
+* {{cite book |last=Reynaud |first=Bérénice |chapter=For Wanda: A small forgotten masterpiece |editor1-last=Horwath|editor1-first=Alexander|editor2-first=Thomas|editor2-last=Elsaesser|editor3-first=Noel|editor3-last=King|title=The Last Great American Picture Show: New Hollywood Cinema in the 1970s |publisher=Amsterdam University Press |publication-place=Amsterdam |date=2004 |isbn=978-90-5356-631-2 |doi=10.5117/9789053566312 |url=http://www.oapen.org/record/340230 |access-date=2026-06-02 |pages=223–247 |via=[[OAPEN]]}}
+* {{cite interview|last=Loden|first=Barbara|date=April 2, 1971|title=Barbara Loden at the American Film Institute|medium=Audio interview|publisher=[[The Criterion Collection]] (Blu-ray, pub. 2019)|interviewer=Harold Lloyd Master}}
+
+==Further reading==
+* Elena Gorfinkel (2025). ''Wanda''. London: Bloomsbury Publishing (BFI Film Classics), ISBN 9781839023040.
+* {{cite journal|last=Melton|first=Ruby |year=1971|title=Barbara Loden on ''Wanda'' – 'An Environment that Is Overwhelmingly Ugly and Destructive'|journal=[[Film Journal International|Film Journal]]|volume=1|issue=2|pages=11–15}}
+* Mörke, Luise (2020). "What's in a Cone? Barbara Loden's ''Wanda'' Between Weakness and Resilience." ''[https://www.sensesofcinema.com/2020/feature-articles/whats-in-a-cone-barbara-lodens-wanda-between-weakness-and-resilience/ Senses of Cinema]'' 96, October 2020.
+
+==External links==
+* {{IMDb title|0067961}}
+* {{AFI film|54243}}
+* {{TCMDb title|95043}}
+* {{Rotten Tomatoes|wanda}}
+* [https://www.criterion.com/current/posts/6251-wanda-a-miracle ''Wanda: A Miracle''] an essay by [[Amy Taubin]] at the [[Criterion Collection]]
+
+[[Category:1970 films]]
+[[Category:1970 crime drama films]]
+[[Category:1970s heist films]]
+[[Category:1970 independent films]]
+[[Category:American crime drama films]]
+[[Category:American heist films]]
+[[Category:American independent films]]
+[[Category:Films set in Pennsylvania]]
+[[Category:Films shot in Pennsylvania]]
+[[Category:United States National Film Registry films inducted in 2017]]
+[[Category:1970 directorial debut films]]
+[[Category:1970 English-language films]]
+[[Category:1970s feminist films]]
+[[Category:1970 American films]]
+[[Category:Semi-autobiographical films]]
+[[Category:English-language independent films]]
+[[Category:English-language crime drama films]]
+[[Category:Films shot in Connecticut]]

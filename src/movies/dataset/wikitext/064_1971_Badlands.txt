@@ -1,0 +1,174 @@
+{{Short description|1973 American film by Terrence Malick}}
+{{about|the 1973 film|other films|Badlands (disambiguation)#Films|the Predator film|Predator: Badlands}}
+{{use mdy dates|date=August 2023}}
+{{use American English|date=August 2023}}
+{{Infobox film
+| name           = Badlands
+| image          = Badlands_movie_poster.jpg
+| caption        = Theatrical release poster
+| director       = [[Terrence Malick]]
+| producer       = Terrence Malick
+| writer         = Terrence Malick
+| starring       = {{plainlist|
+* [[Martin Sheen]]
+* [[Sissy Spacek]]
+* [[Ramon Bieri]]
+* [[Warren Oates]]
+}}
+| music          = {{Plainlist|
+* [[George Tipton]]
+* [[Carl Orff]]
+* [[James Taylor]]
+* {{small|(theme "Migration")}}
+}}
+| cinematography = {{Plainlist|
+* Brian Probyn
+* [[Tak Fujimoto]]<ref name="tcm">{{cite web|url= https://www.tcm.com/tcmdb/title/24480/badlands#articles-reviews|archive-url= https://web.archive.org/web/20120514092156/http://www.tcm.com/tcmdb/title/24480/Badlands/#articles-reviews|url-status= dead|archive-date= May 14, 2012|website=Turner Classic Movies|title=Badlands (1973)-Articles-TCM.com|access-date=September 23, 2022}}</ref>
+* [[Stevan Larner]]
+}}
+| editing        = [[Robert Estrin]]
+| distributor    = [[Warner Bros. Pictures|Warner Bros.]]
+| released       = {{Film date|1973|10|15}}
+| runtime        = 93 minutes
+| country        = United States
+| language       = English
+| budget         = $300,000 (estimated)
+| gross          =
+}}
+
+'''''Badlands''''' is a 1973 American [[neo-noir]]<ref name="FilmNoir">{{cite book | first1=Alain | first2=Elizabeth | first3=James | first4=Robert | last1=Silver | last2=Ward | last3=Ursini | last4=Porfirio | title=Film Noir: The Encyclopaedia | year=2010 | publisher=Overlook Duckworth|location=New York City | isbn=978-1-59020-144-2}}</ref> [[Historical drama|period]] [[Crime film|crime]] [[Drama (film and television)|drama film]] written, produced and directed by [[Terrence Malick]], in his directorial debut. The film stars [[Martin Sheen]] and [[Sissy Spacek]], and follows Kit Carruthers (Sheen), a 25-year-old who goes on a [[killing spree]] with his 15-year-old girlfriend Holly Sargis (Spacek). The film also stars [[Warren Oates]] and [[Ramon Bieri]]. While the story is fictional, it is loosely based on the real-life murder spree of [[Charles Starkweather]] and his girlfriend, [[Caril Ann Fugate]], in 1958.<ref name="nyt73canby"/>
+
+''Badlands'' was released in 1973 to critical acclaim, with praise for its direction, cinematography, soundtrack (which includes pieces by [[Carl Orff]]), and lead performances. At the [[28th British Academy Film Awards]], Spacek was nominated for the [[BAFTA Award for Most Promising Newcomer to Leading Film Roles|Most Promising Newcomer to Leading Film Roles]] award, and Sheen won the Best Actor award at the [[San Sebastián International Film Festival]].
+
+In 1993, the film was selected for preservation in the United States [[National Film Registry]] by the [[Library of Congress]] as being "culturally, historically, or aesthetically significant".<ref name="1993Add">{{cite web|title=U.S. National Film Registry – Titles|publisher=[[Carnegie Mellon School of Computer Science]]|url= https://www.cs.cmu.edu/afs/cs.cmu.edu/Web/Unofficial/Movies/NFR-Titles.html#1993 | work=Clamen's Movie Information Collection| access-date=July 12, 2011}}</ref><ref>{{Cite web|title=Librarian Announces National Film Registry Selections (March 7, 1994) - Library of Congress Information Bulletin|url=https://www.loc.gov/loc/lcib/94/9405/film.html|access-date=2020-09-16|website=www.loc.gov}}</ref><ref>{{Cite web|title=Complete National Film Registry Listing |url=https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/|access-date=2020-09-16|website=Library of Congress}}</ref>
+
+==Plot==
+In 1959, Holly Sargis narrates the film as a 15-year-old living in [[Dupree, South Dakota|Fort Dupree]], a dead-end [[South Dakota]] town. She has a strained relationship with her father, a sign painter, since her mother's death from [[pneumonia]] years earlier. Holly meets Kit Carruthers, a 25-year-old garbage collector, troubled [[Greaser (subculture)|greaser]] and [[Korean War]] veteran. He resembles [[James Dean]], an actor whom Holly admires. After Kit charms Holly, they have sex. As they become closer, his violent and [[Anti-social behaviour|anti-social]] tendencies are gradually revealed.
+
+Holly's father disapproves of Kit and kills her dog as punishment for seeing him. Kit breaks into Holly's house and insists she run away with him. When her father threatens to call the police, Kit fatally shoots him. After Kit and Holly fake suicide by burning the house, they head for the [[badlands]] of [[Montana]]. They build a [[tree house]] in a remote area where they fish and steal chickens for food. They flee when found by three men (who Kit later tells Holly were [[bounty hunter]]s) whom Kit shoots dead. They seek refuge with Kit's former co-worker, Cato, but when he attempts to summon help, Kit shoots him, too. A young couple arrive and are forced into the [[storm cellar]]. Kit shoots into the closed cellar door and leaves without knowing if they are dead.
+
+Law enforcement pursue Kit and Holly across the [[Great Plains|Northern Plains]]. They stop at a rich man's mansion and take supplies, clothing, and his [[Cadillac]], sparing the man and his deaf housemaid. As they drive across Montana towards [[Canada]], the police find and chase them.
+
+Holly, who has grown tired of Kit and life on the run, refuses to go with him and turns herself in. Kit leads the police on a car chase, but is soon caught. He charms the arresting officers and [[National Guard (United States)|National Guard]] troops, tossing them his personal belongings as souvenirs of his crime spree. Holly reveals at the end that she received [[probation]] and married her [[defense attorney]]'s son. Kit was executed for his crimes.
+
+==Cast==
+<!--- Cast, order and roles per closing credits scroll --->
+{{cast listing|
+* [[Martin Sheen]] as Kit
+* [[Sissy Spacek]] as Holly
+* [[Warren Oates]] as Father
+* [[Ramon Bieri]] as Cato
+* [[Alan Vint]] as Deputy (Tom)
+* Gary Littlejohn as Sheriff
+* [[John Carter (actor)|John Carter]] as Rich Man
+* [[Bryan Montgomery]] as Boy
+* Gail Threlkeld as Girl
+* Charley Fitzpatrick as Clerk
+* Howard Ragsdale as Boss
+* [[John Womack|John Womack, Jr.]] as Trooper
+* Dona Baldwin as Maid
+* Ben Bravo as Gas Attendant
+}}
+
+Director [[Terrence Malick]] makes a cameo as the man at the rich man's door, while Sheen's sons{{snd}}[[Charlie Sheen]] and [[Emilio Estevez]]{{snd}}appear briefly as two boys sitting under a lamppost outside Holly's house.
+
+==Production==
+
+=== Writing and casting ===
+[[File:Martin Sheen 1987.jpg|thumb|Sheen (pictured in 1987) was chosen for the role of Kit Carruther, based on his immediate chemistry with co-star Spacek.]]
+
+Malick, a protégé of [[Arthur Penn]] (whom he thanked in the film's end credits),<ref name="time73jay">{{cite news| first= Jay |last= Cocks| author-link= Jay Cocks| url= http://www.time.com/time/printout/0,8816,908554,00.html | archive-url= https://archive.today/20130204083736/http://www.time.com/time/printout/0,8816,908554,00.html | url-status= dead | archive-date= February 4, 2013 | magazine= [[Time (magazine)|Time]] | date=April 8, 1974 | title= Gun Crazy|access-date=July 12, 2011}}</ref> began work on ''Badlands'' after his second year attending the [[American Film Institute]].<ref name="Walker">{{cite news|last=Walker |first=Beverly |title=Malick on Badlands |magazine=[[Sight and Sound]] |date=Spring 1973 |url=http://www.eskimo.com/~toates/malick/art6.html |access-date=September 17, 2008|archive-url=https://web.archive.org/web/20081014130814/http://www.eskimo.com/~toates/malick/art6.html |archive-date=October 14, 2008|url-status=live }}</ref> In 1970, Malick, at age 27, began working on the screenplay during a road trip.<ref name="Gilbey">{{cite news|first=Ryan|last=Gilbey|url=https://www.theguardian.com/film/2008/aug/22/drama|title=The start of something beautiful|newspaper=[[The Guardian]]|date=August 21, 2008|access-date=November 13, 2013}}</ref> "I wrote and, at the same time, developed a kind of sales kit with slides and video tape of actors, all with a view to presenting investors with something that would look ready to shoot," Malick said. "To my surprise, they didn't pay too much attention to it; they invested on faith. I raised about half the money and [[executive producer]] [[Edward R. Pressman|Edward Pressman]] the other half."<ref name="Walker" /> Malick paid $25,000 of his own funds. The remainder of his share was raised from professionals such as doctors and dentists. ''Badlands'' was the first feature film that Malick had written for himself to direct.<ref name="Gilbey" />
+
+Sissy Spacek, in only her second film, was the first actor cast. Malick found her small-town Texas roots and accent were perfect for the part of the naive impressionable high school girl. The director included her in his creative process, asking questions about her life "as if he were mining for gold." When he found out she had been a [[majorette]], he worked a twirling routine into the script.<ref>{{Cite book|last=Spacek|first=Sissy|title=My Extraordinary Ordinary Life|publisher=Hyperion|year=2012|isbn=9781401304270|location=New York|pages=133–134}}</ref> Several up-and-coming actors were auditioned for the part of Kit Carruthers. When Martin Sheen was suggested by the casting director, Malick was hesitant, thinking he was too old for the role. Spacek wrote in her autobiography that "the chemistry was immediate. He ''was'' Kit. And with him, I was Holly."<ref>{{Cite book|last=Spacek|first=Sissy|title=My Extraordinary Ordinary Life|publisher=Hyperion|year=2012|isbn=9781401304270|location=New York|pages=134}}</ref> Sheen based his characterization of Kit on the actor [[James Dean]].<ref>{{cite web |title= Badlands: An Oral History|url= https://www.gq.com/story/badlands-oral-history/amp|website=gq.com|date= May 26, 2011|language=en}}</ref>
+
+=== Filming and set design ===
+Principal photography took place in [[Colorado]] starting in July 1972, with a non-union crew and a low budget of $300,000 (excluding some deferments to film labs and actors).<ref name="Walker" /> The film had a somewhat troubled production history: several members of the crew clashed with Malick, and another was severely injured when an explosion occurred while filming the fire scene.<ref name="pressman">{{cite AV media | title=''"Producer Edward Pressman on'' Badlands''"'' | year=2013 | people=Kim Hendrickson (producer) | medium=Blu-ray featurette | publisher=[[The Criterion Collection]]}}</ref><ref>{{cite web |url=https://www.criterion.com/current/posts/2697-badlands-misfits |title=Badlands: Misfits |last1=Almereyda |first1=Michael |date=March 19, 2013|website=Criterion.com |publisher=[[The Criterion Collection]] |access-date=December 10, 2015}}</ref> Malick's first cinematographer, Brian Probyn, quit mid-shoot after balking at the director's unorthodox methods.<ref name=":0">{{Cite news |last=Gilbey |first=Ryan |date=2008-08-21 |title=The start of something beautiful |url=https://www.theguardian.com/film/2008/aug/22/drama |access-date=2024-09-06 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref><ref>{{Cite web |last=directorsseries |date=2017-11-01 |title=Terrence Malick's "Badlands" (1973) |url=https://directorsseries.net/2017/11/01/terrence-malicks-badlands-1973/ |access-date=2024-09-06 |website=THE DIRECTORS SERIES |language=en}}</ref> He was replaced first by [[Tak Fujimoto]], then by [[Stevan Larner]], who finished the film.<ref name=":0" /> "Amazingly, despite the input of these different hands, the film looks remarkably seamless," said producer [[Edward R. Pressman]].<ref name=":0" />
+
+The [[Frank G. Bloom House]] in [[Trinidad, Colorado]], was used for the rich man's house. Malick himself had an uncredited cameo after the actor hired to play 'Caller at Rich Man's House' failed to show up.<ref>{{Cite web|date=2010-08-14|title=Terence Malick's cameo in Badlands|url=https://www.filmdetail.com/2010/08/14/terence-malick-cameo-in-badlands/|access-date=2021-04-18|website=FILMdetail|language=en-GB}}</ref> The script's beginning was mostly filmed in the southeastern Colorado towns of [[La Junta, Colorado|La Junta]] and [[Las Animas, Colorado|Las Animas]], including the scene in which Holly runs out of the latter town's Columbian Elementary School.<ref>{{cite web |url=http://coloradopreservation.org/programs/endangered-places/endangered-places-archives/schools-in-las-animas-columbian-elementary-school/ |title=Endangered Places Archives: Columbian Elementary School |work=Colorado Preservation, Inc. |access-date=July 9, 2019 |archive-date=April 7, 2016 |archive-url=https://web.archive.org/web/20160407201201/http://coloradopreservation.org/programs/endangered-places/endangered-places-archives/schools-in-las-animas-columbian-elementary-school/ |url-status=dead }}</ref> The closing credits thank the people of [[Otero County, Colorado|Otero County]] "for their help and cooperation."
+
+[[Jack Fisk]] served as art director for the film in his first of several collaborations with the director. During production, Sissy Spacek and Fisk fell in love<ref>{{Cite book|last=Spacek|first=Sissy|title=My Extraordinary Ordinary Life|publisher=Hyperion|year=2012|isbn=9781401304270|location=New York|pages=135–136}}</ref> and were married on April 12, 1974. Fisk and Malick continued to collaborate for the majority of the director's films, including ''[[To the Wonder]]'' and ''[[Knight of Cups (film)|Knight of Cups]]''.<ref name="Badlands Facts">{{cite web|title=Badlands Facts|url=http://badlandsfacts.weebly.com|website=Badlands Facts|access-date=18 April 2016}}</ref> ''Badlands'' was edited by [[Robert Estrin]], who is credited as the sole editor.
+
+Though Malick paid close attention to period detail, he did not want it to overwhelm the picture. "I tried to keep the 1950s to a bare minimum," he said. "[[Nostalgia]] is a powerful feeling; it can drown out anything. I wanted the picture to set up like a fairy tale, outside time."<ref name="Walker"/> At a news conference coinciding with the film's festival debut, Malick called Kit "so desensitized that [he] can regard the gun with which he shoots people as a kind of magic wand that eliminates small nuisances."<ref name="nyt73canby">{{cite news |title=Malick's Impressive 'Badlands' Screened at Festival |url=https://www.nytimes.com/1973/10/15/archives/malicks-impressive-badlands-screened-at-festival.html |newspaper=[[The New York Times]] |first=Vincent |last=Canby |author-link=Vincent Canby |date=October 15, 1973| access-date=August 25, 2022}}</ref> Malick also pointed out that "Kit and Holly even think of themselves as ''living'' in a fairy tale", and he felt this was appropriate since "children's books like ''[[Treasure Island]]'' were often filled with violence." He also hoped a fairy tale tone would "take a little of the sharpness out of the violence but still keep its dreamy quality."<ref name="Walker"/>
+
+=== Soundtrack ===
+The film makes repeated use of the short composition [[Gassenhauer]] from [[Carl Orff]]'s and [[Gunild Keetman]]'s ''[[Schulwerk]]'', and also uses other tunes by [[Erik Satie]], [[Nat "King" Cole]], [[Mickey & Sylvia]] and [[James Taylor]].<ref>[https://www.fandango.com/people/carl-orff-506291/biography Carl Orff Biography|Fandango]</ref>
+
+==Release and reception==
+[[Warner Bros. Pictures|Warner Bros.]] purchased and distributed the film for just under $1 million.<ref name="Walker" /> Warner Bros. initially previewed the film on a [[Double feature|double bill]] with the [[Mel Brooks]] comedy ''[[Blazing Saddles]]'', resulting in very negative audience response. The production team was forced to book the film into several other theaters, in locations such as [[Little Rock, Arkansas]], to demonstrate that it could make money.<ref name="pressman" />
+
+The film holds a 97% rating on [[Rotten Tomatoes]] based on the reviews of 61 critics, with an average rating of 9.2/10. The site’s critical consensus states, "Terrence Malick's debut is a masterful slice of American cinema, rife with the visual poetry and measured performances that would characterize his work."<ref>{{cite web|title=Badlands|url=https://www.rottentomatoes.com/m/1001577-badlands/|access-date=March 31, 2021|website=[[Rotten Tomatoes]]}}</ref> On [[Metacritic]], the film holds a weighted score of 94 out of 100 based on 21 reviews, indicating "universal acclaim".<ref>{{Cite web|title=Badlands|url=https://www.metacritic.com/search/badlands/|access-date=July 8, 2019|website=[[Metacritic]]}}</ref> [[Variety (magazine)|''Variety'']] stated that the film was an "impressive" debut.<ref name="Badlands Facts" /> [[Roger Ebert]] added it to his "Great Movies" list in 2011.<ref name="Badlands Facts" /><ref>{{cite web|last=Ebert|first=Roger|author-link=Roger Ebert|date=March 24, 2011|title=A girl and a boy on the road to nowhere|url=https://www.rogerebert.com/reviews/great-movie-badlands-1973|website=RogerEbert.com}}</ref>
+
+[[File:SissySpacekHWOFAug2011.jpg|thumb|Spacek (pictured here in 2013) plays Holly Sargis in the film. She was lauded for her performance, and earned a [[BAFTA Award]] nomination.]]
+
+''Badlands'' was the closing [[feature film]] at the 1973 [[New York Film Festival]],<ref name="nyt73canby" /> reportedly "overshadowing even [[Martin Scorsese]]'s ''[[Mean Streets]]''."<ref name="Biskind">{{cite magazine| last= Biskind | first= Peter | title= The Runaway Genius  | magazine= [[Vanity Fair (magazine)|Vanity Fair]] | date= December 1998 }}</ref> [[Vincent Canby]], who saw the film at the festival debut, called it a "cool, sometimes brilliant, always ferociously American film"; according to Canby, "Sheen and Miss Spacek are splendid as the self-absorbed, cruel, possibly psychotic children of our time, as are the members of the supporting cast, including Warren Oates as Holly's father. One may legitimately debate the validity of Malick's vision, but not, I think, his immense talent. Badlands is a most important and exciting film."<ref name="nyt73canby" />
+
+In April 1974, [[Jay Cocks]] wrote that the film "might better be regarded less as a [[Spiritual successor|companion piece]] to ''[[Bonnie and Clyde (film)|Bonnie and Clyde]]'' than as an elaboration and reply. It is not loose and high-spirited. All its comedy has a frosty [[irony]], and its violence, instead of being brutally balletic, is executed with a dry, remorseless drive."<ref name="time73jay" /> According to executive producer [[Edward Pressman]], apart from Canby's ''[[The New York Times|New York Times]]'' review, most initial reviews of the film were negative, but its reputation with critics improved over time.<ref name="pressman" /> [[David Thomson (film critic)|David Thomson]] conversely reported that the work was "by common consent [...] one of the most remarkable first feature films made in America."<ref>{{cite web|url=https://www.theguardian.com/film/2011/sep/01/days-of-heaven-beautiful-film |title=Is Days of Heaven the most beautiful film ever made? |last=Thomson |first=David |newspaper= [[The Guardian]] |date=September 1, 2011 |access-date=December 6, 2016}}</ref> Writing years later for ''[[The Chicago Reader]]'', Dave Kehr wrote: "Malick's 1973 first feature is a film so rich in ideas it hardly knows where to turn. Transcendent themes of love and death are fused with a pop-culture sensibility and played out against a midwestern background, which is breathtaking both in its sweep and in its banality."<ref name="Kehr">{{cite news | first=Dave | last=Kehr | title=''Badlands'' review | newspaper=[[Chicago Reader]] | url=http://www.chicagoreader.com/chicago/badlands/Film?oid=2769609 | access-date=July 12, 2011 | archive-date=November 30, 2010 | archive-url=https://web.archive.org/web/20101130162025/http://www.chicagoreader.com/chicago/badlands/Film?oid=2769609 | url-status=dead }}</ref>
+
+Spacek later said that ''Badlands'' changed the way she thought about filmmaking. "After working with Terry Malick, I was like, 'The artist rules. Nothing else matters.' My career would have been very different if I hadn't had that experience".<ref name="Grant">{{cite news | last = Grant | first = Richard | title = Lone star | newspaper = [[The Guardian]]| date = January 26, 2002| url = https://www.theguardian.com/film/2002/jan/26/awardsandprizes.features | access-date = September 17, 2008}}</ref> In 2003, [[Bill Paxton]] said: "It had a lyricism that films have only once in a while, moments of a transcendental nature.... There's this wonderful sequence where the couple have been cut adrift from civilisation. They know the noose is tightening and they've gone off the road, across the Badlands. You hear Sissy narrating various stories, and she's talking about visiting faraway places. There's this strange piece of classical music [an ethereal orchestration of [[Erik Satie]]'s ''[[Trois Morceaux en forme de poire|Trois Morceaux en forme de Poire]]],'' and a very long-lens shot. You see something in the distance – I think it's a train moving – and it looks like a shot of an Arabian caravan moving across the desert.  These are moments that have nothing to do with the story, and yet everything to do with it. They're not plot-orientated, but they have to do with the longing or the dreams of these characters. And they're the kind of moments you never forget, a certain kind of lyricism that just strikes some deep part of you and that you hold on to."<ref>{{cite news| title= Mark Monahan talks to Bill Paxton about Terrence Malick's ''Badlands'' |  url= https://www.telegraph.co.uk/culture/film/3599290/Film-makers-on-film-Bill-Paxton.html | newspaper= [[The Daily Telegraph]]| first= Mark |last= Monahan | date= July 26, 2003| access-date=July 12, 2011}}</ref>
+
+[[Martin Sheen]] commented in 1999 that ''Badlands'' "still is" the best script he had ever read.<ref name=Gilbey/> He wrote that "It was mesmerising. It disarmed you. It was a period piece, and yet of all time. It was extremely American, it caught the spirit of the people, of the culture, in a way that was immediately identifiable."<ref name=Gilbey/>
+
+==See also==
+* [[List of American films of 1973]]
+* {{annotated link|List of cult films}}
+* ''[[The Sadist (1963 film)|The Sadist]]'' – 1963 American crime film also loosely based on the murders
+* {{annotated link|Natural Born Killers|''Natural Born Killers''}}, telling the story of two lovers and mass murderers irresponsibly glorified by the mass media
+* ''[[True Romance]]'' – 1993 American romantic crime film by Tony Scott with similar dramatic motifs, voice-over, and music
+* [[United States in the 1950s]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+* {{cite book |last=Chion |first=Michel |author-link=Michel Chion |translator-last=Gorbman |translator-first=Claudia |title=The Voice in Cinema |publisher=Columbia University Press |publication-place=New York |year=1999 |oclc=1036952763 |isbn=978-0-231-10823-2 |ref=none |url=https://archive.org/details/voiceincinema00chio |url-access=registration |page=[https://archive.org/details/voiceincinema00chio/page/56/mode/2up 56] |via=Internet Archive}}
+* {{cite journal |last=Ciment |first=Michel |author-link=Michel Ciment |title=Entretien avec Terrence Malick |trans-title=Interview with Terrence Malick |journal=Positif |publisher=Nouvelles éditions Opta Positif Éditions SARL |publication-place=Paris, France |date=June 1975 |number=170 |issn=0048-4911 |oclc=999727933 |language=fr |ref=none |pages=30–34}}
+* {{cite journal |last=Cook |first=G. Richardson |title=The Filming of ''Badlands'': An Interview with Terry Malick |journal=Filmmakers Newsletter |publisher=Suncraft International |publication-place=New York |date=June 1974 |volume=7 |issue=8 |issn=0015-1610 |oclc=4962013 |ref=none |pages=30–32}}
+* {{cite journal |last=Crofts |first=Charlotte |title=From the 'hegemony of the eye' to the 'hierarchy of perception': The reconfiguration of sound and image in Terrence Malick's ''Days of Heaven'' |journal=Journal of Media Practice |publisher=Informa UK Limited |volume=2 |issue=1 |date=2001-01-01 |issn=1468-2753 |doi=10.1386/jmpr.2.1.19 |pages=19–29 |s2cid=192121888 |oclc=6896301116 |ref=none}}
+* {{cite news |last=Docherty |first=Cameron |title=Maverick Back from the ''Badlands'' |newspaper=The Sunday times |publisher=Allied Newspapers |publication-place=London, England |date=1998-06-07 |oclc=77130071 |ref=none |department=Culture |page=4}}
+* {{cite encyclopedia |last=Eagan |first=Daniel |title=Badlands |url=https://archive.org/details/americasfilmlega0000eaga/page/696/mode/2up |url-access=registration |encyclopedia=America's Film Legacy: The Authoritative Guide to the Landmark Movies in the National Film Registry |publisher=Continuum |publication-place=New York |year=2010 |isbn=978-0-8264-1849-4 |oclc=676697377 |ref=none |pages=[https://archive.org/details/americasfilmlega0000eaga/page/696/mode/2up 697]–[https://archive.org/details/americasfilmlega0000eaga/page/698/mode/2up 699] |via=Internet Archive}}
+* {{cite journal |last=Henderson |first=Brian |title=Exploring Badlands |journal=Wide Angle|publisher=Ohio University School of Film  |publication-place=Athens, OH |year=1983 |volume=5 |issue=4 |issn=0160-6840 |oclc=607845669 |pages=38–51 |ref=none}}
+* {{cite journal |last=Kenyon |first=Amy |title=American Dreamers: Badlands' Kit Carruthers and Holly Sargis |journal=Bright Lights Film Journal |date=2014-11-05 |url=https://brightlightsfilm.com/american-dreamers-badlands-kit-carruthers-holly-sargis/#.Y_o14ybP02y |access-date=2025-10-04}}
+* {{cite book |last=Keyser |first=Lester J. |title=Hollywood in the Seventies |publisher=A.S. Barnes; Tantivy Press |publication-place=San Diego, CA, US; London |year=1981 |isbn=978-0-498-02545-7 |oclc=7169778 |ref=none}}{{page needed|date=August 2023}}
+* {{cite journal |last=Monaco |first=James |author-link=James Monaco |title=Badlands |journal=Take One |volume=4 |number=1 |publisher=Unicorn Pub. |publication-place=Montreal |date=September–October 1974 |page=32 |issn=0039-9132 |oclc=559717959 |ref=none}}
+* {{cite book |last1=Spacek |first1=Sissy |author-link=Sissy Spacek |last2=Vollers |first2=Maryanne |author2-link=Maryanne Vollers |title=My Extraordinary Ordinary Life |publisher=Hyperion |publication-place=New York |year=2012 |isbn=978-1-4013-0427-0 |oclc=795526611 |pages=133–147 |ref=none}}
+* {{cite journal |last=Telotte |first=Jay |author-link=Jay Telotte |title=''Badlands'' and the Souvenir Drive |journal=The Western Humanities Review |publisher=Utah Humanities Research Foundation |publication-place=Salt Lake City, UT |date=Summer 1986 |volume=44 |issue=2 |pages=101–114 |issn=0043-3845 |oclc=610084410 |ref=none}}
+* {{cite journal |title=Terrence Malick Interview |journal=AFI Report - American Film Institute Quarterly |date=Winter 1973 |volume=4 |number=4 |publisher=American Film Institute |publication-place=Washington, DC |oclc= 891409770 |ref=none}} Conducted the morning after Badlands premiered at the New York Film Festival
+* {{cite journal |last=Walker |first=Beverly |title=Malick on ''Badlands'' |journal=Sight and Sound |publisher=British Film Institute |publication-place=London |date=Spring 1975 |volume=44 |issue=2 |pages=82–83 |issn=0037-4806 |oclc=992985519 |ref=none}}
+
+==External links==
+{{sister project links|display=''Badlands''|d=y|n=no|b=no|v=no|voy=no|m=no|mw=no|wikt=no|s=no|species=no}}
+* {{IMDb title}}
+* [https://www.allmovie.com/movie/badlands-am3556 ''Badlands'' at AllMovie]
+* {{TCMDb title}}
+* {{AFI film}}
+* {{Rotten Tomatoes|m/badlands|Badlands}}
+* {{cite web |last=Almereyda |first=Michael |author-link=Michael Almereyda |title=Badlands: Misfits |website=The Criterion Collection |date=2013-03-18 |url=https://www.criterion.com/current/posts/2697-badlands-misfits |access-date=2023-08-31 |ref=none}}
+* {{cite magazine |last=Brody |first=Richard |author-link=Richard Brody |title=DVD of the Week: Badlands |magazine=The New Yorker |date=2011-08-30 |url=https://www.newyorker.com/culture/richard-brody/dvd-of-the-week-badlands |access-date=2023-08-31 |ref=none}}
+
+{{Terrence Malick}}
+{{Golden Shell}}
+{{Portal bar|Film|United States|Law}}
+{{Authority control}}
+
+[[Category:1973 American films]]
+[[Category:1970s drama road movies]]
+[[Category:1973 English-language films]]
+[[Category:1973 crime drama films]]
+[[Category:1973 directorial debut films]]
+[[Category:American crime drama films]]
+[[Category:American drama road movies]]
+[[Category:American neo-noir films]]
+[[Category:American serial killer films]]
+[[Category:Crime drama films based on actual events]]
+[[Category:English-language crime drama films]]
+[[Category:Films about patricide]]
+[[Category:Films directed by Terrence Malick]]
+[[Category:Films set in 1959]]
+[[Category:Films set in Montana]]
+[[Category:Films set in South Dakota]]
+[[Category:Films set in Wyoming]]
+[[Category:Films shot in Colorado]]
+[[Category:United States National Film Registry films inducted in 1993]]
+[[Category:Warner Bros. films]]
+[[Category:Films about psychopaths and sociopaths]]
+[[Category:Films with screenplays by Terrence Malick]]

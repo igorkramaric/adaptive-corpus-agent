@@ -1,0 +1,161 @@
+{{Short description|1971 film by Monte Hellman}}
+{{About|the film|the song|Two-Lane Blacktop (song)|the band|Two Lane Blacktop}}
+{{Use mdy dates|date=February 2026}}
+{{Use American English|date=January 2025}}
+{{Infobox film
+| name           = Two-Lane Blacktop
+| image          = TwoLanePoster.jpg
+| caption        = Theatrical poster
+| director       = [[Monte Hellman]]
+| producer       = [[Michael Laughlin|Michael S. Laughlin]]
+| screenplay     = {{Plainlist|
+* [[Rudolph Wurlitzer]]
+* Will Corry
+}}
+| story          = Will Corry
+| narrator       =
+| starring       = {{Plainlist|
+* [[James Taylor]]
+* [[Warren Oates]]
+* [[Laurie Bird]]
+* [[Dennis Wilson]]
+}}
+| music          = 
+| cinematography = {{plainlist|
+* Jack Deerson
+* Gregory Sandor{{efn|Credited as "Photographic Advisor".<ref name="afi">{{cite web|url=https://catalog.afi.com/Catalog/moviedetails/54140 | title = Two-Lane Blacktop (1971) | website = AFI Catalog | publisher = American Film Institute | access-date = 10 September 2021}}</ref>}}}}
+| editing        = Monte Hellman
+| studio         = Michael Laughlin Enterprises
+| distributor    = [[Universal Pictures]]
+| released       = {{film date|1971|7|7}}
+| runtime        = 102 minutes
+| country        = United States
+| language       = English
+| budget         = $875,000
+| gross          =
+}}
+'''''Two-Lane Blacktop''''' is a 1971 American [[road movie|road film]] directed and edited by [[Monte Hellman]], from a screenplay by [[Rudy Wurlitzer]] and Will Corry. It stars musicians [[James Taylor]] and [[Dennis Wilson]], [[Warren Oates]], and [[Laurie Bird]] in the leading roles.<ref name="Ford1971">{{cite journal|last1=Ford|first1=Greg|title=Two-Lane Blacktop Michael S. Laughlin Monte Hellman|journal=Film Quarterly|volume=25|issue=2|year=1971|pages=53–55|issn=0015-1386|doi=10.2307/1211543|jstor=1211543}}</ref> The sparse, [[existentialist]] plot follows a group of street racers during a cross-country race through the [[American Southwest]].
+
+[[Universal Pictures]] commissioned the film in the wake of ''[[Easy Rider]]''{{'s}} monumental success.<ref name=":0"/> Hellman, who had previously worked in low-budget and independent films, developed the screenplay with Wurlitzer, then-known mainly as an underground writer, during an actual cross-country road trip. Filming took place in locations around the Southwest between August and October 1970.
+
+On initial release, the film received generally positive reviews, but was not a commercial success.<ref name=":0">{{Cite web |last=Gaydos |first=Steven |date=2021-07-07 |title='Two-Lane Blacktop's' Original Publicist on Why the Monte Hellman Classic Has Been Misunderstood for 50 Years |url=https://variety.com/2021/film/news/two-lane-blacktop-50th-anniversary-monte-hellman-james-taylor-1235013008/ |access-date=2024-12-24 |website=Variety |language=en-US}}</ref> Over the years, it developed the reputation of a [[sleeper hit]] and a [[cult classic]],<ref name=":0" /><ref name="Peary" /> and has been reevaluated as a major work of the [[New Hollywood]] movement.<ref name=":0" /><ref>{{Cite web |last=Davidson |first=James |date=2014-06-12 |title=15 Sleeper Films Of The New Hollywood Era That Are Worth Seeing |url=https://www.tasteofcinema.com/2014/15-sleeper-films-of-the-new-hollywood-era-that-are-worth-seeing/ |access-date=2024-12-24 |website=Taste of Cinema - Movie Reviews and Classic Movie Lists |language=en-US}}</ref> In 2012, the [[Library of Congress|US Library of Congress]] selected the film for preservation in the United States [[National Film Registry]] as being "culturally, historically, or aesthetically significant."<ref name=":1" /><ref name=":2" /><ref name=":3" />
+
+==Plot==
+Two [[street racing|street race]]rs—the Driver and the Mechanic—live on the road in their highly modified, primer-gray 1955 [[Chevrolet 150]] two-door sedan drag car, drifting from town to town and earning income by challenging locals to impromptu races. While driving east on Route 66 from [[Needles, California]], they pick up the Girl, a [[hitchhiker]] they meet at a diner in [[Flagstaff, Arizona]]. Though the Driver develops a crush on her, she sleeps with the Mechanic while he is out drinking.
+
+In [[New Mexico]], they encounter another driver, [[Pontiac GTO|GTO]], on the highway. A tense rivalry forms between the groups. Despite GTO not being an obvious street racer and displaying little automotive knowledge, a cross-country race to [[Washington, D.C.]], is proposed. The Driver insists the prize should be “[[Vehicle title|pinks]]” (i.e., ownership of the loser's car). Along the way, GTO picks up several hitchhikers, including an insistent homosexual man. When GTO's inexperience becomes clear, he, the Driver, and the Mechanic form an uneasy alliance; the Driver even takes the wheel for a stretch when GTO grows fatigued.
+
+Needing funds, the trio competes at a [[Memphis, Tennessee|Memphis]] race track. After the Driver finishes his race, he discovers the Girl has left with GTO. He chases them to a diner, where the Girl has just rejected GTO's suggestion to visit [[Chicago]]. The Driver proposes a trip to [[Columbus, Ohio]], for car parts, but she rebuffs him as well, instead leaving with a stranger on a motorcycle and abandoning her belongings in the parking lot.
+
+Later, GTO picks up two soldiers and boasts that he won his car by defeating two men in a cross-country race involving a custom 1955 Chevrolet 150. The film concludes abruptly with the Driver racing a [[Chevrolet El Camino]] at an airstrip in East Tennessee.
+
+==Cast==
+All of the characters in the screenplay and in the film are officially unnamed, although about midway through the film The Driver, while talking to GTO, refers to The Girl as "Higgins, whatever her name is" 
+{{castlist|
+* [[James Taylor]] as The Driver
+* [[Warren Oates]] as [[Pontiac GTO|GTO]]
+* [[Laurie Bird]] as The Girl
+* [[Dennis Wilson]] as The Mechanic
+* [[Rudy Wurlitzer|Rudolph Wurlitzer]] as Hot Rod Driver
+* Bill Keller as Texas Hitchhiker
+* [[Harry Dean Stanton|H.D. Stanton]] as Oklahoma Hitchhiker
+* Richard Ruth as the Needles gas station attendant
+* Don Samuels and Charles Moore as Texas Policemen
+* [[Alan Vint]] as Man in Roadhouse
+* [[George Mitchell (actor)|George Mitchell]] as Truck Driver at Accident
+* A. J. Solari as Tennessee Hitchhiker
+* [[Katherine Squire]] as Old Woman
+* Melissa Hellman as Little Girl with Old Woman
+* [[James Mitchum]] as Man at Race Track
+* Kreag Caffey as Boy with Motorcycle
+}}
+
+==Production==
+
+=== Development ===
+''Two-Lane Blacktop'' originated with producer [[Michael Laughlin]] who had a two-picture deal with CBS [[Cinema Center Films]].<ref name="walker">{{cite news | last= Walker | first= Beverly | title=''Two-Lane Blacktop'' | work=[[Sight and Sound]] | date= Winter 1970–71 }}</ref> He convinced the production company to pay Will Corry $100,000<ref name="hellman">{{cite news | last= Hellman | first= Monte | title=Preface: ''Two-Lane Blacktop'' screenplay | work= Two-Lane Blacktop: [[Criterion Collection]] DVD | year= 2007 }}</ref> for his original story, about two men, one black and one white, who drive across the country followed by a young girl, which was inspired by his own cross-country journey in 1968.<ref name= "liebenson"/> Returning from Italy after a film project had fallen through, Hellman was introduced to Laughlin who presented Hellman with two projects, one of which was ''Two-Lane Blacktop''.<ref name= "liebenson"/> He asked Hellman to direct, who found Corry's story "interesting, but not fully realized".<ref name= "walker"/> Hellman agreed to make the film only if another screenwriter was hired to rewrite the script<ref name="savlov">{{cite news |last=Savlov |first=Marc |date=March 10, 2000 |title=Cars and Speed and Flight |work=[[Austin Chronicle]] |url=https://www.austinchronicle.com/screens/2000-03-10/cars-and-speed-and-flight/ |access-date=2007-09-18}}</ref> and Laughlin agreed. A friend of Hellman's recommended underground writer [[Rudolph Wurlitzer]].<ref name= "hellman"/> Hellman read his novel ''Nog'' and was impressed enough to hire Wurlitzer, who began reading Corry's story, but gave up after five pages. Hellman and Wurlitzer agreed to keep the basic idea of the cross-country race as well as the characters of the Driver, the Mechanic and the Girl. Wurlitzer invented the GTO character and the rest of the supporting cast.<ref name= "hellman"/> To prepare for writing the script, he stayed in a [[Los Angeles]] motel and read car magazines, as well as hanging out with several obsessive mechanics and "stoner car freaks" in the [[San Fernando Valley]]. Wurlitzer said that he did not know much about cars, but did "know something about being lost on the road".<ref name="obrien">{{cite news | last= O'Brien | first= Joe | title=On the Drift: Rudy Wurlitzer and the Road to Nowhere | work=Arthur magazine | date= May 2008 }}</ref> He wrote a new script in four weeks.<ref name= "walker"/>
+
+=== Casting ===
+In February 1970, Hellman began [[location scouting]] and was a few weeks from principal photography when Cinema Center suddenly canceled the project.<ref name="walker" /> He shopped the script around to several Hollywood studios that liked it, but wanted a say in the casting. However, [[Ned Tanen]], a young executive at [[Universal Pictures]] gave Hellman $850,000 to make the film and gave him control of the final cut.<ref name="walker" /> Hellman saw a picture of James Taylor on a billboard on the [[Sunset Strip]] and asked the musician to come and do a screen test.<ref name="savlov" />
+
+Four days before beginning principal photography the role of the Mechanic was still not cast. Hellman was desperate and tested people he met in garages. A friend of casting director [[Fred Roos]] suggested musician Dennis Wilson.<ref name="benoit">{{cite news | last= Benoit | first= Shelly | title=The Making of ''Two-Lane Blacktop'' | work=Show magazine | date= March 1971 }}</ref> Wilson was the last actor cast and Hellman chose him because he felt that the musician "had lived that role, that he really grew up with cars".<ref name="savlov" />
+
+=== Filming and post-production ===
+Principal photography began on August 13, 1970, in Los Angeles and lasted for eight weeks with a crew of 30, three matching Chevrolets and two matching G.T.O.s traveling through the southwest towards [[Memphis, Tennessee]].<ref name="walker" /><ref name="benoit" /> Gregory Sandor shot the entire film, but due to union issues, camera operator Jack Deerson was credited as the director of photography, while Sandor was credited as the film's "photographic advisor".<ref name="afi" /> Hellman insisted on going across country, like the characters in the film, because he felt it was the only way to convince the audience that the characters raced across the United States. He said, "I knew it would affect the actors&nbsp;— and it did, obviously. It affected everybody".<ref name="walker" /> Hellman took an unconventional approach of not letting his three lead, inexperienced actors read the script. Instead, he gave them pages of dialogue on the day of shooting. The actors felt uncomfortable with this approach.<ref name="walker" /> In particular, James Taylor, used to having control when it came to his music, was upset at being unable to read the script in advance. Hellman eventually gave him permission to do so, but Taylor never did read it.<ref name="benoit" />
+
+Hellman shot almost the entire script as written. The first cut of the film was three-and-a-half hours long,<ref name= "hellman"/> in which Hellman was the editor. "I can't look over someone's shoulder. I need my hand on the brake".<ref name= "benoit"/> He had control of the final cut, but was contractually obliged to deliver a film no longer than two hours. The final version ran 105 minutes.<ref name= "hellman"/> In their April 1971 cover story, ''[[Esquire (magazine)|Esquire]]'' magazine proclaimed ''Two-Lane Blacktop'', "film of the year".<ref name= "savlov"/> Hellman initially thought that the ''Esquire'' article would be good publicity for the film, but in hindsight was not, because "I think it raised people's expectations. They couldn't accept the movie for what it was".<ref name= "liebenson"/> There was a lot of advance buzz about the film, but [[Lew Wasserman]], head of the studio saw the film and hated it. He refused to promote it and when it opened in [[New York City]] on the [[Fourth of July]] weekend, there were no newspaper ads promoting it.<ref name= "savlov"/>
+
+==Soundtrack==
+Unlike other existential road movies of the time (such as ''[[Easy Rider]]'' and ''[[Vanishing Point (1971 film)|Vanishing Point]]''), ''Two-Lane Blacktop'' does not rely heavily on music, nor was a soundtrack album released. The music featured in the film covers many genres, including rock, folk, blues, country, bluegrass, and R&B. [[James Taylor]] and [[Dennis Wilson]] did not contribute any music.
+
+However, there are some notable tracks featured in the film, including "[[Moonlight Drive]]" by [[The Doors]], "[[Maybellene]]" performed by [[John P. Hammond|John Hammond]], the traditional folk tune "[[Stealin']]" performed by [[Arlo Guthrie]], and "[[Me and Bobby McGee]]" performed by the song's composer [[Kris Kristofferson]]. A song titled "Truckload Of Art" written and performed by [[Terry Allen (artist)|Terry Allen]] can be briefly heard coming out of the GTO.
+
+In 2003 Plain Records issued a tribute album made in honor of this cult classic called "[http://www.cityhallrecords.com/item/1000027053.htm You Can Never Go Fast Enough]"  featuring exclusive tracks by [[Wilco]], [[Sonic Youth]], Will Oldham/Alan Licht, Calexico & [[Giant Sand]], Suntanama, [[Steffen Basho-Junghans]], [[Charalambides]], Mark Eitzel/Marc Capelle, Roy Montgomery and Alvarius B with rare tracks by [[Cat Power]], [[Roscoe Holcomb]], [[Lead Belly]] and [[Sandy Bull]].
+
+==Reception==
+''[[Esquire (magazine)|Esquire]]'' magazine published the entire screenplay in its April 1971 issue, and referred to it on the cover as "Our nomination for movie of the year", though it failed to include any explanation for this decision or any critical commentary, and also failed to review the film when it was released that fall. The film opened and disappeared so quickly that at the end of 1971, ''Esquire'' included its own cover prediction as part of its annual ''Dubious Achievements of the Year Awards''.{{citation needed|date=March 2022}}
+
+[[Roger Ebert]] gave the film three out of four stars and wrote, "What I liked about ''Two-Lane Blacktop'' was the sense of life that occasionally sneaked through, particularly in the character of G.T.O. (Warren Oates). He is the only character who is fully occupied with being himself (rather than the instrument of a metaphor), and so we get the sense we've met somebody".<ref name="ebert">{{cite news |last=Ebert |first=Roger |date=January 1, 1971 |title=Two-Lane Blacktop |work=[[Chicago Sun-Times]] |url=https://www.rogerebert.com/reviews/two-lane-blacktop-1971 |access-date=2009-10-01}}</ref> In his review for ''[[The New York Times]]'', [[Vincent Canby]] wrote, "''Two-Lane Blacktop'' is a far from perfect film (those metaphors keep blocking the road), but it has been directed, acted, photographed and scored (underscored, happily) with the restraint and control of an aware, mature filmmaker".<ref name="canby">{{cite news |last=Canby |first=Vincent |date=July 8, 1971 |title=Cross-Country Ride and a Chase in Spain |work=[[The New York Times]] |url=https://www.nytimes.com/1971/07/08/archives/crosscountry-ride-and-a-chase-in-spain.html |access-date=2009-10-01}}</ref> ''[[Time (magazine)|Time]]'' magazine's [[Jay Cocks]] wrote, "The film is immaculately crafted, funny and quite beautiful, resonant with a lingering mood of loss and loneliness ... Not a single frame in the film is wasted. Even the small touches&nbsp;— the languid tension while refueling at a back-country gas station or the piercing sound of an ignition buzzer&nbsp;— have their own intricate worth".<ref name="cocks">{{cite magazine | last= Cocks | first= Jay | url=http://www.time.com/time/magazine/article/0,9171,903017,00.html | archive-url=https://web.archive.org/web/20080328194411/http://www.time.com/time/magazine/article/0,9171,903017,00.html | url-status=dead | archive-date=March 28, 2008 | title=Wheels: Hi Test | magazine=[[Time (magazine)|Time]] | date= July 12, 1971 | access-date=2009-10-01 }}</ref> In his review for the ''[[Village Voice]]'', [[J. Hoberman]] wrote, "''Two-Lane Blacktop'' is a movie of achingly eloquent landscapes and absurdly inert characters".<ref name="hoberman">{{cite news |last=Hoberman |first=J. |date=September 26, 2000 |title=Contact Sports |work=[[Village Voice]] |url=http://www.villagevoice.com/2000-09-26/film/contact-sports/2 |url-status=dead |access-date=2009-10-30 |archive-url=https://web.archive.org/web/20091214041330/https://www.villagevoice.com/2000-09-26/film/contact-sports/2 |archive-date=December 14, 2009}}</ref> In his review for the ''[[Chicago Reader]]'', [[Jonathan Rosenbaum]] wrote, "The movie starts off as a narrative, but gradually grows into something much more abstract&nbsp;— it's unsettling, but also beautiful".<ref name="rosenbaum">{{cite news |last=Rosenbaum |first=Jonathan |date=October 26, 1985 |title=''Two-Lane Blacktop'' |work=[[Chicago Reader]] |url=http://www.chicagoreader.com/chicago/two-lane-blacktop/Film?oid=1055582 |access-date=2009-10-30}}</ref>
+
+The film has since become a [[cult film]].<ref name="Peary">{{Cite book |last=Peary |first=Danny |title=Cult Movies |publisher=Delta Books |year=1981 |isbn=0-517-20185-2}}</ref>  On [[Rotten Tomatoes]] it has an approval rating of 93% based on reviews from 40 critics.<ref>{{cite web |title=Two-Lane Blacktop (1971) |url=https://www.rottentomatoes.com/m/two_lane_blacktop |website=[[Rotten Tomatoes]] |access-date=2021-09-04 }}</ref> The site's critical consensus reads, "Beautifully directed and utterly unique, ''Two-Lane Blacktop'' captures the spirit of its era as smoothly as it evokes the feeling of the open road."<ref>{{cite web |title=Two-Lane Blacktop (1971) |url=https://www.rottentomatoes.com/m/two_lane_blacktop |website=[[Rotten Tomatoes]] |access-date=2021-09-04 }}</ref> On [[Metacritic]] it has a score of 89 out of 100, based on reviews from 15 critics, indicating "universal acclaim".<ref>{{cite web |title=Two-Lane Blacktop |url=https://www.metacritic.com/movie/two-lane-blacktop |website=[[Metacritic]] |access-date=2020-05-04 }}</ref> The [[Library of Congress]] selected the film for preservation in the United States [[National Film Registry]] in 2012 as being "culturally, historically, or aesthetically significant."<ref name=":1">{{cite news|last1=Wolgamott|first1=L. Kent|title=At The Movies: 'Rush' and the best racing movies ever|url=http://journalstar.com/entertainment/movies/at-the-movies-rush-and-the-best-racing-movies-ever/article_82e58f2f-e8a3-5bd1-bfb7-35ccd473e4af.html|access-date=March 1, 2016|work=[[Lincoln Journal Star]]|date=September 18, 2013}}</ref><ref name=":2">{{Cite web|title=Complete National Film Registry Listing |url=https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/|website=Library of Congress|access-date=2020-05-14}}</ref><ref name=":3">{{Cite web|title=2012 National Film Registry Picks in A League of Their Own|url=https://www.loc.gov/item/prn-12-226/cinematic-firsts-enshrined-in-2012-film-registry/2012-12-19/|website=Library of Congress|access-date=2020-05-14}}</ref>
+
+==Home video==
+''Two-Lane Blacktop'' was unavailable on video for years because [[Universal Pictures|Universal Studios]] only released a few films from their catalog each year and it was not a priority.<ref name="phipps">{{cite news | last= Phipps | first= Keith | url=http://www.avclub.com/articles/monte-hellman,13630/ | archive-url=https://web.archive.org/web/20090209152209/http://www.avclub.com/articles/monte-hellman,13630/ | url-status=dead | archive-date=February 9, 2009 | title=Monte Hellman: ''Two-Lane'' Revisited | work= [[The A.V. Club]] |publisher=[[The Onion]] | date= November 10, 1999 | access-date=2009-10-30 }}</ref> In 1994, Seattle's Scarecrow Video invited Hellman to show the film at their store. They proceeded to collect 2,000 signatures, including [[Werner Herzog]]'s, for a petition to get the film released on video. Both ''[[People (magazine)|People]]'' magazine and ''[[Film Comment]]'' ran articles about the store's effort and the film.<ref name="liebenson">{{cite news |url=https://www.latimes.com/archives/la-xpm-1999-nov-03-ca-29175-story.html |title=Classic ''Two-Lane Blacktop'' Takes the Long Road to Video |last=Liebenson |first=Donald |date=November 3, 1999 |work=[[Los Angeles Times]] |access-date=2017-08-05 }}</ref>
+
+For years, Universal had been looking for a partner to give ''Two-Lane Blacktop'' a proper release befitting its cult film status.<ref name= "liebenson"/> However, efforts to release it had always been hampered by issues with music rights, in particular the use of "Moonlight Drive" by The Doors. Director [[William Lustig]], also a "technical advisor" for Anchor Bay, got Hellman to approach the surviving band members to get their approval. In 1999, Michigan-based [[Anchor Bay Entertainment]] licensed the film from Universal and released it on [[VHS]] and [[DVD]], with an audio commentary by Hellman and associate producer [[Gary Kurtz]] and a documentary on Hellman directed by [[George Hickenlooper]].<ref name= "liebenson"/> The limited edition DVD was packed in a metal tin and extras included a 48-page booklet featuring behind-the-scenes photographs and liner notes about director Monte Hellman, a 5"&nbsp;X&nbsp;7" theatrical poster replica, and a die-struck miniature car key chain. Anchor Bay released a regular edition without the poster and key chain.
+
+At a July 2007 screening of the film, Hellman revealed that the [[Criterion Collection]] was releasing a two-disc special edition DVD that featured a new documentary made by Hellman that included an interview with Kristofferson about how "Me and Bobby McGee" has become so closely associated with the film.<ref name="Rabinowitz">{{cite news |last=Rabinowitz |first=Mark |date=July 2, 2007 |title=Festival iPOPs |work=[[IndieWIRE]] |url=http://www.indiewire.com/ipop/2007/07/karlovy_vary_07_1.html |url-status=dead |access-date=2009-10-30 |archive-url=https://web.archive.org/web/20080924145812/http://www.indiewire.com/ipop/2007/07/karlovy_vary_07_1.html |archive-date=September 24, 2008}}</ref> This DVD set was released on December 11, 2007. ''Two-Lane Blacktop'' is available on Blu-ray disc from UK distributor [[Masters of Cinema]], having been released on 23 January 2012; this release was marked as a Region B disc, which would only play in Blu-ray disc players in Europe, Africa and Australia. The Criterion Collection released a U.S. Region A Blu-ray edition in January 2013.
+
+==Legacy==
+''Two-Lane Blacktop'' is notable as a time capsule film of [[U.S. Route 66]] during the pre-interstate highway era, and for its stark footage and minimal dialogue.<ref>{{Cite magazine |last=Brody |first=Richard |date=May 20, 2014 |title=DVD of the Week: "Two-Lane Blacktop" |url=https://www.newyorker.com/culture/richard-brody/dvd-of-the-week-two-lane-blacktop |access-date=March 10, 2023 |magazine=[[The New Yorker]] |language=en-US}}</ref>
+<ref>{{Cite web |date=January 13, 2009 |title='Two-Lane Blacktop' {{!}} Critics' Picks |url=https://www.youtube.com/watch?v=_IZPYYDuHXg |access-date=March 10, 2023 |website=The New York Times |via=[[YouTube]]}}</ref> It has been compared to similar road movies with an existentialist message from the era, such as ''[[Vanishing Point (1971 film)|Vanishing Point]]'', ''[[Easy Rider]]'', and ''[[Electra Glide in Blue]]''.
+
+[[Brock Yates]], organizer of the [[Cannonball Baker Sea-to-Shining-Sea Memorial Trophy Dash|Cannonball Run]], cites ''Two-Lane Blacktop'' as an inspiration for the race and commented on it in his ''[[Car and Driver]]'' column announcing the first Cannonball.<ref>{{cite web |last=King |first=Susan |date=3 January 2011 |title=Classic Hollywood: counterculture road films |url=https://www.latimes.com/archives/la-xpm-2011-jan-03-la-et-classic-hollywood-20110103-story.html |website=[[Los Angeles Times]]}}</ref><ref>{{cite web |title=Classic Hollywood: Road films from the counterculture |url=https://www.latimes.com/entertainment/news/la-et-road-movies-0103-pictures,0,1280029.photogallery?index=lat-sking_twola_dxf904gy20110102132535 |url-status=live |archive-url=https://web.archive.org/web/20150823040028/https://www.latimes.com/entertainment/la-et-road-movies-0103-pictures-photogallery.html |archive-date=August 23, 2015 |website=[[Los Angeles Times]]| date=2 January 2011 }}</ref>
+
+==See also==
+* [[List of American films of 1971]]
+* [[List of cult films]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.loc.gov/static/programs/national-film-preservation-board/documents/blacktop.pdf ''Two-Lane Blacktop'' essay] by Sam Adams at [[National Film Registry]]
+* {{IMDb title|0067893}}
+* [https://www.criterion.com/current/posts/621-two-lane-blacktop-slow-ride ''Two-Lane Blacktop: Slow Ride''] an essay by Kent Jones at the [[Criterion Collection]]
+* [https://web.archive.org/web/20120229194302/http://www.highperformancepontiac.com/features/hppp_0806_behind_the_camera_two_lane_blacktop/viewall.html Behind The Camera: ''Two-Lane Blacktop'']
+
+{{Monte Hellman}}
+{{Kustom kulture}}
+{{Authority control}}
+
+[[Category:1971 films]]
+[[Category:1970s drama road movies]]
+[[Category:American drama road movies]]
+[[Category:American auto racing films]]
+[[Category:Films directed by Monte Hellman]]
+[[Category:Films set in Appalachia]]
+[[Category:Films set in Arizona]]
+[[Category:Films set in California]]
+[[Category:Films set in New Mexico]]
+[[Category:Films set in Memphis, Tennessee]]
+[[Category:Films set in Tennessee]]
+[[Category:Films shot in California]]
+[[Category:Films shot in New Mexico]]
+[[Category:Films shot in North Carolina]]
+[[Category:Films shot in Tennessee]]
+[[Category:Films shot in Oklahoma]]
+[[Category:United States National Film Registry films inducted in 2012]]
+[[Category:U.S. Route 66]]
+[[Category:Films about automobiles]]
+[[Category:Kustom Kulture]]
+[[Category:Films produced by Michael Laughlin]]
+[[Category:1971 drama films]]
+[[Category:1971 English-language films]]
+[[Category:1971 American films]]
+[[Category:1971 independent films]]
+[[Category:Universal Pictures films]]
+[[Category:English-language independent films]]

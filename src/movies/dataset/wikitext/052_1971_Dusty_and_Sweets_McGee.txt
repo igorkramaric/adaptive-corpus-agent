@@ -1,0 +1,71 @@
+{{Use mdy dates|date=February 2026}}
+{{Infobox film
+| name           = Dusty and Sweets McGee
+| image          = Dusty and Sweets McGee poster.jpg
+| alt            = 
+| caption        = Theatrical release poster
+| director       = [[Floyd Mutrux]]
+| producer       = [[Michael Laughlin]]<br>Floyd Mutrux 
+| writer         = Floyd Mutrux 
+| starring       = Clifton Tip Fredell<br>Kit Ryder<br>[[Billy Gray (actor)|Billy Gray]]<br>Bob Graham<br>Nancy Wheeler<br>Russ Knight
+| music          = [[Jake Holmes]]<br>[[Van Morrison]]<br>[[Ricky Nelson]]
+| cinematography = [[William A. Fraker]]
+| editing        = [[Richard A. Harris]]
+| studio         = [[Warner Bros. Pictures|Warner Bros.]]
+| distributor    = Warner Bros.
+| released       = {{Film date|1971|7|14}}
+| runtime        = 92 minutes
+| country        = United States
+| language       = English
+| budget         = $350,000<ref>Call the Cops: It's Time to Call the Cops
+By A. H. WEILER. New York Times 7 Mar 1971: D11.</ref>
+| gross          = 
+}}
+'''''Dusty and Sweets McGee''''' is a 1971 American [[drama film]] written and directed by [[Floyd Mutrux]].<ref>[https://www.newyorker.com/goings-on-about-town/movies/dusty-and-sweets-mcgee The New Yorker]</ref> The film stars Clifton Tip Fredell, Kit Ryder, [[Billy Gray (actor)|Billy Gray]], Bob Graham, Nancy Wheeler and Russ Knight. The film was released by [[Warner Bros. Pictures|Warner Bros.]] on July 14, 1971.<ref>{{cite web|url=https://www.tcm.com/tcmdb/title/73774/dusty-and-sweets-mcgee |archive-url=https://web.archive.org/web/20150419203538/http://www.tcm.com/tcmdb/title/73774/Dusty-and-Sweets-McGee/ |url-status=dead |archive-date=April 19, 2015 |title=Dusty and Sweets McGee (1971) - Overview |publisher=[[Turner Classic Movies]] |date= |access-date=April 18, 2015}}</ref><ref>{{cite news|author=Howard Thompson. |url=https://www.nytimes.com/movie/review?res=9A02E0DF1E3FE63ABC4D52DFB166838A669EDE |title=Movie Review - Dusty and Sweets McGee - Dusty and Sweets McGee' at Coronet |newspaper=[[The New York Times]] |date=July 15, 1971 |access-date=April 18, 2015}}</ref>
+
+==Plot==
+''Dusty and Sweets McGee'' follows the two young addicts of the title as they idly spend their days in early 1970s Los Angeles. The camera rolls as the addicts roam the streets of LA from downtown to the beach. Car radios play the hits of the day as they aimlessly go about their drug-addicted lives. Eating hot dogs at [[Pink's Hot Dogs|Pink's]], committing petty crime, scoring drugs and cruising the sunset strip are lovingly documented by Mutrux.
+
+There is no plot, but what evolves is a portrait of lost, young souls adrift in a failed [[consumer society]].<ref>[https://www.cinema.ucla.edu/events/2015/12/04/dusty-sweets-mcgee UCLA Film & Television Archive]</ref> Affluent America is all around them, shiny and sun-drenched like a beautiful California orange, but there is something rotten at the core of this fruit. [[Vietnam War|Vietnam]] rages on, the [[Watts riots]] were still smoldering in people's minds to the South as the big, shiny convertibles rolled majestically down the endless freeways. Many [[Italian neorealism|neo-realist]] films, including this one, indict society for failing to provide for its citizens economically; ''Dusty and Sweets McGee'' seems to point a finger at spiritual deficit.<ref>[http://www.tasteofcinema.com/2015/15-great-american-movies-influenced-by-italian-neo-realism/ 15 Great American Movies Influenced buy Italian Neo-Realism — Taste of Cinema]</ref>
+
+== Cast ==
+*Clifton Tip Fredell as Tip
+*Kit Ryder as Male Hustler
+*[[Billy Gray (actor)|Billy Gray]] as City Life
+*Bob Graham as Little Boy
+*Nancy Wheeler as Nancy
+*Russ Knight as Weird Beard
+*[[William A. Fraker]] as The Cellist
+
+==Production==
+In the alternative Hollywood of the 1970s, director Floyd Mutrux got the green light to produce a film about young drug addicts. Eager to tap into the youth market, and without a clue of how to do it, studio heads signed off on the film despite it having no viable script. It was instead based on some interviews with actual drug addicts.<ref>[https://hammer.ucla.edu/programs-events/2020/dusty-and-sweets-mcgee-panic-needle-park Dusty and Sweets McGee / The Panic in Needle Park|Hammer Museum]</ref>
+
+==Reception==
+Filmmaker [[Thom Andersen]] praised the film for its "lyricism, sense of wonder and humor".<ref>[https://www.filmlinc.org/films/dusty-and-sweets-mcgee/ Film at Lincoln Center]</ref>
+
+===Controversy===
+In 1998, film critic [[Leonard Maltin]] settled a libel suit brought by cast member [[Billy Gray (actor)|Billy Gray]], whom Maltin had identified in his review of the film as a real-life drug addict and dealer. The statement had appeared in print for nearly 25 years in Maltin's annual movie guide before Maltin publicly apologized for the error.<ref>[https://www.sfweekly.com/news/father-knows-bud-didnt-use-heroin/ Father Knows Bud Didn't Use Heroin - SF Weekly]</ref><ref>{{cite news|title=Maltin now knows it's best to apologize|url=http://www.nydailynews.com/archives/entertainment/maltin-best-apologize-article-1.818055|access-date=20 March 2016|work=New York Daily News|date=15 July 1998|archive-url=https://web.archive.org/web/20160320082204/http://www.nydailynews.com/archives/entertainment/maltin-best-apologize-article-1.818055|archive-date=20 March 2016}}</ref>
+
+==See also==
+* [[List of American films of 1971]]
+*''[[Aloha Bobby and Rose]]''
+* [[New Hollywood]]
+
+==References==
+{{reflist}}
+
+== External links ==
+* {{IMDb title|0067029}}
+* [https://www.dvdtalk.com/dvdsavant/s4414dust.html DVD Savant Review]
+
+[[Category:1971 films]]
+[[Category:1971 English-language films]]
+[[Category:Warner Bros. films]]
+[[Category:American drama films]]
+[[Category:1971 drama films]]
+[[Category:Films produced by Michael Laughlin]]
+[[Category:Films directed by Floyd Mutrux]]
+[[Category:Films produced by Floyd Mutrux]]
+[[Category:Films with screenplays by Floyd Mutrux]]
+[[Category:1971 American films]]
+[[Category:English-language drama films]]

@@ -1,0 +1,195 @@
+{{short description|1972 Jamaican crime film}}
+{{Other uses}}
+{{Use dmy dates|date=March 2016}}
+{{Infobox film
+| name           = The Harder They Come
+| image          = Hardertheycome.jpg
+| caption        = Newspaper advert
+| director       = [[Perry Henzell]]
+| producer       = {{Plainlist|
+* Perry Henzell
+* '''Uncredited:'''
+* [[Chris Blackwell]]
+}}
+| writer         = {{Plainlist|
+* Perry Henzell
+* [[Trevor D. Rhone]]
+}}
+| starring       = [[Jimmy Cliff]]
+| music          = {{Plainlist|
+* Jimmy Cliff
+* [[Desmond Dekker]]
+* [[The Slickers]]
+* [[The Maytals]]
+}}
+| cinematography = {{Plainlist|
+* Peter Jessop
+* David McDonald
+* [[Franklyn St Juste]]
+}}
+| editing        = {{Plainlist|
+* Reicland Anderson
+* John Victor-Smith
+* Richard White
+}}
+| studio         = {{Plainlist|
+* International Films Inc.
+}}
+| distributor    = [[New World Pictures]]
+| released       = {{Film date|df=y|1972|06|05|[[Kingston, Jamaica]]|ref1={{sfn|Bakari|2018|p=189}}|1972|||[[33rd Venice International Film Festival|VIFF]]|1973|02|08|United States}}
+| runtime        = 109 minutes<ref>{{cite web|url=http://bbfc.co.uk/releases/harder-they-come-1970|archive-url=https://web.archive.org/web/20160330105324/http://bbfc.co.uk/releases/harder-they-come-1970|url-status=dead|archive-date=30 March 2016|title=''The Harder They Come'' (X)|work=[[British Board of Film Classification]]|date=4 April 1977|access-date=18 March 2016}}</ref>
+| country        = [[Jamaica]]
+| language       = {{Plainlist|
+* [[Jamaican English]]
+* [[Jamaican Patois]]
+}}
+| budget         = [[Jamaican dollar|J$]]400,000<ref name=gleaner-2006>{{cite news |last1=Campbell |first1=Howard |title=ICON: Still harder than the rest |work=[[Jamaica Gleaner]] |via=[[NewspaperArchive]] |date=2006-04-18 |page=A5 |url=https://newspaperarchive.com/kingston-gleaner-apr-18-2006-p-10/ |url-access=subscription}}</ref> or $150,000<ref name="american">{{Cite book|url=https://archive.org/details/americanfilmdist0000dona/page/206/mode/1up|title= American film distribution : the changing marketplace|last=Donahue|first= Suzanne Mary|year=1987 |publisher=UMI Research Press |page=206|isbn= 978-0-8357-1776-2}}</ref>
+}}
+'''''The Harder They Come''''' is a 1972 Jamaican [[crime film]] directed by [[Perry Henzell]] and co-written by [[Trevor D. Rhone]], and starring [[Jimmy Cliff]].<ref>Kenner, Rob (2009) "[https://www.nytimes.com/2009/09/21/movies/21rhone.html Trevor Rhone, a Writer of ‘The Harder They Come,’ Dies at 69]", ''[[The New York Times]]'', 21 September 2009, retrieved 11 November 2012</ref><ref>{{cite news|title=Obituary: Perry Henzell|work=[[The Guardian]]|date=4 December 2006|url=https://www.theguardian.com/news/2006/dec/04/guardianobituaries.obituaries1|access-date=12 April 2011|location=London|first=David|last=Katz}}</ref> The film and [[The Harder They Come (soundtrack)|''The Harder They Come'' soundtrack]] played an important role in introducing reggae to international audiences.<ref name="per"/>
+
+Enormously successful in Jamaica, the film also reached the international market and has been described as "possibly the most influential of Jamaican films and one of the most important films from the Caribbean".<ref name=":0">{{Cite book |last=Mennel |first=Barbara |url=https://books.google.com/books/about/Cities_and_Cinema.html?id=pQB3MembWe8C |title=Cities and Cinema |date=2008-03-19 |publisher=Routledge |isbn=978-1-134-21984-1 |pages=170 |language=en}}</ref>
+
+==Plot==
+Ivanhoe "Ivan" Martin is a young and poor man living in rural Jamaica. After his grandmother dies, he leaves the countryside for the city of [[Kingston, Jamaica|Kingston]], where he is immediately conned out of all his possessions by a street vendor. Though his mother tells him that city life is hard, she suggests he might find work with a local Christian preacher.
+
+Ivan then meets José, who takes him to see ''[[Django (1966 film)|Django]]'', a [[spaghetti Western]] film. Excited by urban life, Ivan desperately tries to get a job but is repeatedly turned away. Finally, he turns to the preacher his mother suggested, who offers him only menial jobs under the scrutiny of Longa, an older church worker.
+
+In contrast with his unhappiness about the church jobs, Ivan pursues his romantic interest in the preacher's ward, Elsa. But many of the church members believe the preacher might be [[Sexual grooming|grooming]] her to be his own romantic partner, increasing the conflict between him and the preacher.
+
+After building a bicycle from an abandoned frame he finds, he delivers the preacher's recording to Hilton, a prominent record producer, then asks Hilton for a chance to audition. That night, he borrows the key to the church from Elsa so he can practice his secular audition song in the chapel. The preacher discovers the rehearsal, and enraged, fires Ivan then chastises Elsa, jealously accusing her of fornication.
+
+Ivan returns to the church compound the next day to collect the bicycle he built, but Longa claims it as his own. Ivan picks a fight, ultimately slashing Longa brutally with a knife. The police sentence Ivan to a violent whipping, and when he's released, he and Elsa move in together.
+
+Ivan records his song, "[[The Harder They Come (song)|The Harder They Come]]", at Hilton's recording studio. But with Hilton's [[payola]] stranglehold on the local music industry, Ivan's only option is to sign Hilton's exploitative $20 contract. However, unbeknownst to Ivan, Hilton decides to play the song only enough to recoup his investment, and not enough to let Ivan become a music superstar.
+
+Meanwhile, Elsa has struggled to find work and, concerned about money, stays home instead of going out to celebrate Ivan's song release. At the club, Ivan runs into José, who offers him a job [[drug dealer|running marijuana]]. Ivan complains about the poor pay, concerned that he's being taken advantage of. Not knowing that the drug runners are protected from arrest by José's deal with Detective Jones, a corrupt police official, Ivan purchases a pair of guns for protection.
+
+Ivan learns that a delivery he made was valued at $100,000, and he continues to complain about his meager pay. In response, José and Detective Jones arrange for a policeman to arrest Ivan, but, remembering his earlier whipping, Ivan shoots and kills the officer.
+
+Ivan has a tryst with José's girlfriend, during which the police ambush him. He evades capture by killing three officers. When he returns home, he tells Elsa that, through these crimes, he is finally getting the fame he's always wanted. He then gets his revenge by killing José's girlfriend and making a failed attempt to kill José.
+
+Capitalizing on Ivan's notoriety, Hilton turns Ivan's song into a radio hit. Ivan tries to do the same, taking photos as a two-gun outlaw and sending them to the press.
+
+As Ivan's status rises, the police work harder to catch and kill him. Detective Jones, tasked with capturing Ivan, temporarily shuts down his protection racket to starve the community of their drug money, thereby pressuring the other drug runners to turn Ivan in. He forces the press to not publish Ivan's photos and bans Ivan's song from the radio.
+
+During another shootout, Ivan's shoulder is wounded, and he only narrowly escapes. His closest drug-dealer friend, Pedro, helps him hide out and suggests that he escape to Cuba. But the community grows increasingly desperate without their drug trade money. Elsa, deciding she has no other way to survive, tells the police of Ivan's plans to flee.
+
+Ivan swims out to the ship to Cuba, but not having the strength to climb aboard, he passes out. Waking up on the beach, he is ambushed by a police assault team. The police's approach is intercut with the sounds and images of a movie audience cheering Ivan on as if he is a hero character. He emerges from his hiding area, holding his two guns, and is shot to death.
+
+The film ends with a woman dancing to Ivan's song.
+
+==Cast==
+{{castlist|
+* [[Jimmy Cliff]] as [[Rhyging|Ivanhoe "Ivan" Martin]]<ref>{{Cite news|url=https://www.theguardian.com/film/2012/aug/20/how-made-harder-they-come|title=How we made: songwriter and actor Jimmy Cliff and actor Carl Bradshaw on The Harder They Come|first=Dave|last=Simpson|date=20 August 2012|newspaper=The Guardian}}</ref>
+* Janet Bartley as Elsa
+* [[Carl Bradshaw (actor)|Carl Bradshaw]] as Jose
+* [[Ras Daniel Heartman]] as Pedro
+* Basil Keane as The Preacher
+* Elijah Chambers as Longa
+* Bob Charlton as Hilton
+* Volier Johnson as Pushcart Boy
+* [[Winston Stona]] as Detective Ray Jones
+* Lucia White as Mother
+* Carlton Lee as Recording Engineer
+* [[Prince Buster]] as DJ at Dance<ref name="youtube.com">{{Cite web|url=https://www.youtube.com/watch?v=yGxg-o7L74A|title=Sit Tight and Listen Keenly|date=25 July 2017 |accessdate=29 April 2021|via=[[YouTube]]}}</ref>
+* [[Beverley Manley|Beverly Anderson]] as Housewife
+* [[Bim and Bam|Clover Lewis]] as Market Woman
+* [[Bim and Bam|Ed "Bim" Lewis]] as Photographer
+* Bobby Loban as Fitz
+* Joanne Dunn as Barmaid
+* Adrian Robinson as Editor
+* Don Topping as DJ
+* Karl Leslie as Freddie
+* Sandra Redwood as Girl
+* [[Bim and Bam|Aston "Bam" Wynter]] as Drunk
+* [[Alton Ellis]] as Ivan's Double
+* Ulla Fraser and Carol Lawes as Elsa's Friends
+* [[Duke Reid]] as Police Commissioner
+* [[Joe Gibbs (producer)|Joe Gibbs]] as A Reggae Producer
+}}
+
+==Production==
+The film stars [[reggae]] singer [[Jimmy Cliff]], who plays [[Rhyging|Ivanhoe Martin]], a character based upon a real-life Jamaican criminal of that name, better known as Rhyging, who achieved fame in the 1940s. Prior to filming, the project had a working title of ''Rhygin''.<ref name="Cooke1309">{{Cite web |last=Cooke |first=Mel |date=September 8, 2013 |title=From 'Rhygin' to 'The Harder They Come' - Movie Changes Names During Production |url=https://jamaica-gleaner.com/gleaner/20130908/ent/ent5.html |archive-url=https://web.archive.org/web/20241207135313/https://jamaica-gleaner.com/gleaner/20130908/ent/ent5.html |archive-date=2024-12-07 |access-date=2025-10-05 |website=[[Jamaica Gleaner]] |language=en}}</ref> This then changed to ''Hard Road to Travel'' before finally being changed to ''The Harder They Come'', prompting Cliff to write the song of the same name.<ref name="Cooke1309" /> The story very loosely follows the real Martin/Rhyging's life updated to the 1970s, though the historical Rhyging was neither a musician nor drug dealer.
+
+Cliff's previous acting experience had come from school productions.<ref name="Cooke1309" /> Other major roles in the film were played by Janet Bartley (''Elsa''), Basil Keane (''Preacher''), Ras Daniel Hartman (''Pedro''), [[Beverley Manley|Beverly Anderson]] (''Upper St. Andrew Housewife''), Bob Charlton (''Hilton''), Volair Johnson (''Pushcart Boy''), and well known comedians [[Bim and Bam]]: Ed "Bim" Lewis (''Photographer''), and Aston "Bam" Wynter (''Drunken Husband'').<ref name="Campbell1211">Campbell, Howard (2012) "[https://www.jamaicaobserver.com/2012/11/14/cast-that-made-a-classic/ Cast that made a classic]", ''[[Jamaica Observer]]'', 15 November 2012. Retrieved 8 March 2025</ref> Legendary ska musician [[Prince Buster]] (''DJ at Dance'') makes a cameo in the movie, telling the audience to "sit tight and listen keenly!"<ref name="youtube.com"/> Other personalities from the Jamaican music industry, such as [[Duke Reid]], who appears as a police commissioner, Jamaican-Chinese Carlton Lee, portraying himself as a sound engineer, and producer [[Joe Gibbs (producer)|Joe Gibbs]], all make brief appearances on screen.
+
+Production began in 1970, but "dragged [for the next two years] due to inadequate funding".<ref name=gleaner-2006/>
+
+== Soundtrack==
+{{main|The Harder They Come (soundtrack)}}
+The [[The Harder They Come (soundtrack)|soundtrack to the film]] is considered a breakthrough for [[reggae]] in the United States.<ref name = "per">{{cite news|title= Perry Henzell and Trevor D. Rhone; their movie 'The Harder They Come' brought reggae to the world|work=[[The Los Angeles Times]]|date=2 December 2006|url=https://www.latimes.com/archives/la-xpm-2006-dec-02-me-henzell2-story.html|access-date=13 April 2011|first=Dennis|last=McLellan}}</ref>
+
+*"[[The Harder They Come (song)|The Harder They Come]]" recorded at [[Dynamic Sounds]], Kingston
+*"[[You Can Get It If You Really Want]]" performed by [[Jimmy Cliff]], composed by Jimmy Cliff
+*"Hold Your Brakes" performed by Scotty, composed by D. Harriot and D. Scott
+*"[[Pressure Drop (song)|Pressure Drop]]" performed by [[the Maytals]], composed by [[Toots Hibbert|Frederick "Toots" Hibbert]]
+*"[[Many Rivers to Cross]]" performed by Jimmy Cliff, composed by Jimmy Cliff
+*"[[Johnny Too Bad]]" performed by [[the Slickers]], composed by D. Crooks, R. Beckford, W. Bailey, T. Wilson
+*"[[007 Shanty Town]]" performed by [[Desmond Dekker]], composed by D. Dares
+*"Sweet and Dandy" performed by the Maytals, composed by Frederick "Toots" Hibbert
+*"The Harder They Come" performed by Jimmy Cliff, composed by Jimmy Cliff
+*"[[Rivers of Babylon]]" performed by the Melodians, composed by B. Dowe
+*"Sitting in Limbo" performed by Jimmy Cliff, composed by Jimmy Cliff
+
+==Release==
+The film was a sensation in Jamaica due to its naturalistic portrayal of black Jamaicans in real locations and its use of [[Jamaican Patois]], the local [[creole language|creole]]. According to Henzell, "Black people seeing themselves on the screen for the first time created an unbelievable audience reaction".<ref name=":0" />
+
+The film premiered at the [[Carib Theatre]] in Kingston, Jamaica, on 5 June 1972,{{sfn|Bakari|2018|p=189}} and was then released in February 1973 in New York City by [[Roger Corman]]'s [[New World Pictures]] to little attention. It became more popular when it was played to [[Midnight movie|midnight audiences]] nationwide the following April.<ref>{{cite news|author=Salewicz, Chris|title= Obituaries: Perry Henzell, Director of the reggae classic 'The Harder They Come', Jamaica's first home-grown feature film|work= [[The Independent]]|date=2 December 2006|url=https://www.independent.co.uk/news/obituaries/perry-henzell-426679.html |archive-url=https://ghostarchive.org/archive/20220618/https://www.independent.co.uk/news/obituaries/perry-henzell-426679.html |archive-date=18 June 2022 |url-access=subscription |url-status=live|access-date=13 April 2011|location=London}}</ref> However, the popularity of the movie was limited outside of Jamaica because the local patois spoken by the characters was so thick that it required subtitles, making it possibly "the first English language movie in history to require subtitles in the United States".<ref>{{Cite book |last=Bordowitz |first=Hank |url=https://books.google.com/books/about/Every_Little_Thing_Gonna_Be_Alright.html?id=s1v_AgAAQBAJ&source=kp_book_description |title=Every Little Thing Gonna Be Alright: The Bob Marley Reader |date=2004-06-16 |publisher=Hachette Books |isbn=978-0-306-81340-5 |pages=58 |language=en}}</ref>
+
+===Digital restoration===
+In 2006, the film was [[Film preservation#Digital Film Preservation|digitally restored]] by [[Prasad Corporation]], recapturing its original look by cleaning it frame by frame to remove dirt, tears, scratches, and other artifacts.<ref>[https://web.archive.org/web/20140911061612/http://thehardertheycome.com/the-film/the-restoration/ The Restoration of ''The Harder They Come'']. Archived from [http://thehardertheycome.com/the-film/the-restoration/ the original] on 11 September 2014.</ref>
+
+==Reception==
+{{Rotten Tomatoes prose|91|7.6|43|''The Harder They Come'' boasts hard-hitting drama and insightful social commentary, all matched beat for beat by a flawless soundtrack.|ref=yes|access-date={{RT data|access date}}}} [[Metacritic]], which uses a [[Weighted arithmetic mean|weighted average]], assigned the film a score of 77 out of 100, based on 16 critics, indicating "generally favorable" reviews.<ref name="Metacritic">{{cite web |title=''The Harder They Come'' |url=https://www.metacritic.com/movie/the-harder-they-come-1972 |website=[[Metacritic]] |publisher=[[Fandom (website)#Fandom, Inc.|Fandom, Inc.]] |access-date=5 October 2025 |archive-url= |archive-date= |url-status=}}</ref> [[Roger Ebert]] of the ''[[Chicago Sun-Times]]'' gave the film 2 1/2 stars out of 4, writing that the early scenes established compelling settings and characters before deteriorating into [[Blaxploitation]]-crime cliches: "[the]movie’s ending is an exercise in plot; its beginning and its music deserve better than that".<ref>{{cite web|url=http://www.rogerebert.com/reviews/the-harder-they-come-1973|title=The Harder They Comes (1973) – Roger Ebert|author=Ebert, Roger|date=9 February 1973|access-date=3 February 2017}}</ref> The staff of ''[[Variety (magazine)|Variety]]'' magazine wrote that the film "has a sharp and racy rhythm, in keeping with the syncopated music of the isle, plus an underlying social theme in the guise of a familiar tale".<ref>{{cite web|url=https://variety.com/1972/film/reviews/the-harder-they-come-1200422872/|title=Review: 'The Harder They Come'|date=6 September 1972|work=Variety|access-date=3 February 2017}}</ref>
+
+==Legacy==
+===Novelization===
+In 1980, Jamaican-American author [[Michael Thelwell]] published a novel based on the film, using the same title. Thelwell inserted many Jamaican proverbs into the novel that were unused in the film.<ref>Coteus, Stephen. 2011. "'Trouble never sets like rain': Proverb (in)direction in Michael Thelwell's ''The Harder They Come''". ''Proverbium'' 28:1-30.</ref>
+
+===Stage===
+In 2005, ''The Harder They Come'' was adapted into a stage musical by the [[Theatre Royal Stratford East]] and UK Arts International in the UK, with a script overseen by Henzell.<ref name="Johnson">{{Cite web |last=Johnson |first=Richard |date=November 11, 2012 |title=Keeper of the flame |url=https://www.jamaicaobserver.com/entertainment/Keeper-of-the-flame_12949607 |archive-url=https://web.archive.org/web/20210324025134/https://www.jamaicaobserver.com/entertainment/Keeper-of-the-flame_12949607 |archive-date=2021-03-24 |access-date=2025-10-05 |website=[[Jamaica Observer]]}}</ref> The show opened on 25 March 2006, boasting the original soundtrack as well as a couple of additions, including "The Ganja Song", written by [[Geraldine Connor]],<ref>{{cite news|title=Reggae show ''The Harder They Come'' goes global|work=[[Evening Standard]]|url=https://www.standard.co.uk/news/reggae-show-the-harder-they-come-goes-global-6481540.html|author=Jury, Louise|date=17 June 2010|access-date=12 April 2011}}</ref> featuring [[Rolan Bell]] as Ivan.<ref>{{Cite web |title=The Harder They Come London theatre tickets and information |url=http://www.thisistheatre.com/londonshows/hardertheycome.html |archive-url=https://web.archive.org/web/20080528235940/http://www.thisistheatre.com/londonshows/hardertheycome.html |archive-date=2008-05-28 |access-date=2025-12-13 |website=www.thisistheatre.com}}</ref> The production later moved to the [[Playhouse Theatre]], and was performed in [[Toronto]] and [[Miami]].<ref name="Johnson"/>
+
+''The Harder They Come'', [[Suzan-Lori Parks]]' musical adaptation of the film, was staged at New York's [[The Public Theater|Public Theater]] in early 2023.<ref>{{Cite news |last=Paulson |first=Michael |date=2022-10-05 |title=Suzan-Lori Parks Is on Broadway, Off Broadway and Everywhere Else |language=en-US |work=The New York Times |url=https://www.nytimes.com/2022/10/05/theater/suzan-lori-parks.html |access-date=2022-10-06 |issn=0362-4331}}</ref>
+
+After a successful run at Theatre Royal Stratford East in 2025, the musical is set to return to the same venue in May 2026.<ref>{{Cite web |last=Zafar-Arif |first=Shehrazade |date=2026-04-09 |title=Lead casting announced for THE HARDER THEY COME |url=https://www.londonboxoffice.co.uk/news/post/lead-casting-announced-for-the-harder-they-come |access-date=2026-04-09 |website=West End Theatre News and Reviews |language=en}}</ref>
+===Music===
+English punk band [[the Clash]] reference lead character Ivan in the song "[[The Guns of Brixton]]". [[Big Audio Dynamite]] sample the line "Sit tight and listen keenly" on their song "[[C'mon Every Beatbox]]".
+
+==See also==
+* [[List of cult films]]
+* [[List of hood films]]
+
+==References==
+===General===
+*{{cite book |last=Bakari |first=Imruh |editor-last=Larke-Walsh |editor-first=George S. |title=A Companion to the Gangster Film |date=2018-11-20 |publisher=Wiley |isbn=978-1-11-904166-5 |chapter-url=https://books.google.com/books?id=NnlyDwAAQBAJ&pg=PA189 |access-date=2022-05-13 |chapter=The Jamaican Gangster Film: Badman, Rude Bwoys, and Dons}}
+
+===Specific===
+{{Reflist}}
+
+==External links==
+* [https://web.archive.org/web/20151105040001/http://thehardertheycome.com/the-film/ Official website] (archived)
+* {{IMDb title}}
+* {{Metacritic film}}
+* {{Rotten Tomatoes}}
+* {{TCMDb title|77403|The Harder They Come}}
+* [https://www.criterion.com/current/posts/126-the-harder-they-come ''The Harder They Come'']  essay at the [[Criterion Collection]]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Harder They Come, The}}
+[[Category:1972 English-language films]]
+[[Category:1970s musical drama films]]
+[[Category:1972 crime drama films]]
+[[Category:1972 independent films]]
+[[Category:1972 musical films]]
+[[Category:English-language independent films]]
+[[Category:English-language crime drama films]]
+[[Category:English-language musical drama films]]
+[[Category:Films about singers]]
+[[Category:Films directed by Perry Henzell]]
+[[Category:Films set in Jamaica]]
+[[Category:Films shot in Jamaica]]
+[[Category:Jamaican drama films]]
+[[Category:New World Pictures films]]
+[[Category:Reggae films]]
+[[Category:Stoner crime films]]

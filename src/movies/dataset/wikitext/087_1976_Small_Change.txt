@@ -1,0 +1,110 @@
+{{Infobox film
+| name           = Small Change
+| image          = Argent_poche.jpg
+| director       = [[François Truffaut]]
+| producer       = Marcel Berbert
+| writer         = François Truffaut<br/>[[Suzanne Schiffman]]
+| starring       = [[Jean-François Stévenin]]<br/>[[Virginie Thévenet]]
+| music          = [[Maurice Jaubert]]
+| cinematography = [[Pierre-William Glenn]]
+| editing        = Yann Dedet<br/>Martine Barraqué-Curie
+| studio         = Les Films du Carrosse
+| distributor    = [[United Artists|Les Artistes Associés]]
+| released       = {{Film date|1976|03|17|df=y}}
+| runtime        = 105 minutes
+| country        = France
+| language       = French
+| budget         = 
+| gross          = 2,071,040 admissions (France)<ref name="history">{{cite web|url=http://translate.googleusercontent.com/translate_c?depth=1&hl=en&prev=search&rurl=translate.google.com.au&sl=fr&u=http://www.boxofficestory.com/box-office-francois-truffaut-c25718972&usg=ALkJrhiA0vtcY2z6GoKzSP57g_NZe1-m-Q |title=Box Office information for Francois Truffaut films|website= Box Office Story}}</ref><br/>$1.5 million (US)<ref name="book"/>
+}}
+
+'''''Small Change''''' ({{langx|fr|L'Argent de poche}}) is a 1976 French film directed by [[François Truffaut]] about childhood innocence and child abuse. In English-speaking countries outside North America, the film is known as ''Pocket Money''.<ref>The French title translates as "Pocket Money", but since there was a [[Paul Newman]] movie called ''[[Pocket Money]]'', [[Steven Spielberg]] suggested the title ''Small Change'' for the US release. {{cite web|last=Toubiana|first=Serge|title=Steven Spielberg : la master class|url=http://www.arte.tv/fr/Steven-Spielberg---la-master-class/6308646.html|publisher=arte.tv|access-date=15 January 2012|url-status=dead|archive-url=https://web.archive.org/web/20120112013003/http://www.arte.tv/fr/Steven-Spielberg---la-master-class/6308646.html|archive-date=12 January 2012}}</ref> The film had a total of 1,810,280 admissions in France, making it one of Truffaut's most successful films.<ref name="JPBox Office">{{cite web |url=http://www.jpbox-office.com/fichfilm.php?id=8104 |title = L\'Argent de poche (1976) - JPBox-Office}}</ref> Only his films ''[[The 400 Blows]]'' and ''[[The Last Metro]]'' were more popular in France.<ref name="history"/>
+
+==Plot==
+''Small Change'' is a story of the struggles and yearnings of young children in [[Thiers, Puy-de-Dôme|Thiers]], France, in the summer of 1976. The main characters are Patrick Desmouceaux, who is motherless and just starts getting interested in women such as his young teacher, and his friend Julien Leclou, who lives in poverty and is physically abused at home. Julien cannot stay awake at school after nights without sleep and constantly refuses to change for gym class in order to hide his bruises. The film mixes the story of these characters with other more or less innocent childhood experiences and challenges of a number of children. Scenes include life at school, a toddler and a cat perilously playing on an open windowsill but falling down unhurt, a girl causing confusion with a [[bullhorn]] in an apartment window, Bruno showing his friends how to chat up girls, a double date at a movie theater, a child telling a dirty joke, a botched haircut, first love and first kisses.
+
+In the end, Julien's abuse becomes public and he is taken away from his family. The story ends with the message of one of the teachers about child abuse, injustice, children's rights, hope, love and resilience: 'Of all mankind's injustices, injustice to children is the most despicable! Life isn't always fair, but we can fight for justice. [...] If kids had the right to vote, they would have better schools [...] Life isn't easy. You must learn to be tough. I don't mean 'gangster-tough'. What I mean is having endurance and resilience. [...] Time flies. Before long, you will have children of your own. If you love them, they will love you. If they don't feel you love them, they will transfer their love and tenderness to other people. Or to things. That's life! Each of us needs to be loved!'<ref>
+
+{{cite AV media
+ | people = Truffaut, F.
+ | date = 1976
+ | title = Small Change ''/'' Pocket Money
+ | trans-title =
+ | medium =
+ | language =
+ | url =
+ | access-date =
+ | format =
+ | time =
+ | location =
+ | publisher =
+ | id =
+ | isbn =
+ | oclc =
+ | quote = Full quote: [...] Of all mankind's injustices, injustice to children is the most despicable! Live isn't always fair, but we can fight for justice. It's the only way. It's a slow process, but we do move forward. All people with power like to claim they are impervious to threats. But they do give in to pressure. A show of strength is the only way to get results. Adults understand that and they obtain what they ask for by demonstrating. I want to show that when adults are determined they can improve their lot. But children's rights are totally ignored. Political parties are not concerned. With kids like Julien or you. Do you know why? Because children don't vote! If kids had the right to vote, they would have better schools and sports facilities. You would get them because the politicians need your vote. You could come to school an hour later in winter instead of rushing out before daylight. I also want to say, because of my own childhood, I feel kids deserve a better deal. That is why I became a school teacher. Life isn't easy. You must steel yourselves to face it. I don't mean 'hard-boiled'. I am talking about endurance and resilience. Some of us, who had a difficult childhood are better equipped for adult life than those who were overprotected by love. It's the law of compensation. Life may be hard, but it's also wonderful. When we are confined to the sickbed, we cannot wait to get out and enjoy life. We sometimes forget how much we really love it. [...] Time flies. Before long, you will have children of your own. If you love them, they will love you. If they don't feel you love them, they will transfer their love and tenderness to other people. Or to things. That's life! Each of us needs to be loved!
+ }}</ref>
+
+==Cast==
+
+All young characters were acclaimed child actors at the time of filming:
+{{Cast listing|
+;Children
+* Philippe Goldmann as Julien Leclou
+* Bruno Staab as Bruno
+* Geory Desmouceaux as Patrick Desmouceaux
+* Laurent Devlaeminck as Laurent Riffle
+* Sylvie Grezel as Sylvie
+* Dov Prehn as Un élève Student
+* Pascale Bruchon as Martine
+* Claudio Deluca as Mathieu
+* Franck Deluca as Frank
+* Sebastien Marc as Oscar
+* Richard Golfier a Richard
+*  Grégory as Little Grégory, a toddler
+
+;Adults
+* Nicole Félix as Grégory's mother (as Nicole Felix)
+* Chantal Mercier as Chantal Petit, the Schoolteacher
+* [[Jean-François Stévenin]] as Jean-François Richet, the Schoolteacher
+* [[Virginie Thévenet]] as Lydie Richet
+* Tania Torrens as Nadine Riffle, hairdresser, Laurent's mother
+* Francis Devlaeminck as Monsieur Riffle, hairdresser, Laurent's father
+* René Barnerias as Monsieur Desmouceaux, Patrick's father
+* Katy Carayon as Sylvie's Mother
+* Jean-Marie Carayon as Police inspector, Sylvie's father
+* Annie Chevaldonne as Nurse
+* Michel Dissart as Monsieur Lomay, constable
+* Michele Heyraud as Madame Deluca, Mathieu and Frank's mother
+* Paul Heyraud as Monsieur Deluca, Mathieu and Frank's father
+* Jeanne Lobre as Julien's grandmother (as Jane Lobre)
+* Vincent Touly as Concierge<ref>Allen, Don. ''Finally Truffaut''. New York: Beaufort Books. 1985. {{ISBN|0-8253-0335-4}}. {{OCLC|12613514}}. pp. 235-236.</ref>
+}}
+
+==Production==
+Truffaut had been collecting anecdotes about children since the time of ''The 400 Blows''. Some of the events were autobiographical, like his first kiss. By 1972, the script was only a ten-page synopsis. In the summer of 1974, Truffaut became more serious about the project and started developing it further. He and his co-writer did not create a standard script because he wanted the freedom to improvise. In April 1975, Truffaut did location scouting, settled on the town of Thiers, then started casting. The filming lasted from 17 July until October that same year. The original rough cut was three hours.<ref name="book">{{cite book|url=https://books.google.com/books?id=a2H0AiDn4XIC&q=small+change+truffaut&pg=PA324|title=François Truffaut|first1=Antoine de|last1=Baecque|author1-link=Antoine de Baecque|first2=Serge|last2= Toubiana|publisher=University of California Press|year= 2000|pages=322–324|isbn=9780520225244}}</ref>
+
+==Release==
+===Box office===
+''Small Change'' was popular at the box office, in France, the US, Germany, Scandinavia and Japan.<ref name="book"/> It was the 17th most popular film of the year in France.<ref>{{cite web|url=http://translate.google.com/translate?depth=1&hl=en&prev=search&rurl=translate.google.com.au&sl=fr&u=http://www.boxofficestory.com/box-office-francois-truffaut-c25718972|title=1976 French Box Office|website=Box Office Story}}</ref>
+
+===Critical acclaim===
+When released, ''Small Change'' amassed critical acclaim. It was nominated for a [[Golden Globe]] for Best Foreign Film. [[Vincent Canby]], writing for the ''[[New York Times]]'', called ''Small Change'' 'an original, a major work in minor keys'<ref>[https://www.nytimes.com/1976/10/01/movies/761001change.html ''New York Times'' review]. nytimes.com</ref> and  [[Pauline Kael]] described it as 'that rarity, a poetic comedy that's really funny'.<ref>{{Cite web |date=2023-12-02|title=Small Change|url=https://archive.org/details/sim_world-petroleum_1976-10-04_52_33/page/129/mode/1up|access-date=2025-10-27|website=[[The New Yorker]]|language=en}}</ref> [[Roger Ebert]] named it his favorite of the year, calling it a 'magical film' and singled out the window-sill scene as 'Truffaut at his best'.<ref>[http://rogerebert.suntimes.com/apps/pbcs.dll/article?AID=/19760101/REVIEWS/601010310/1023 Roger Ebert's review]</ref> [[Leonard Maltin]] gave the movie four stars (out of four) and called it 'wise, witty and perceptive'.<ref>''Leonard Maltin's 2006 Movie Guide'', Signet: New York</ref> ''Small Change'' was also entered into the [[26th Berlin International Film Festival]].<ref name="berlin">{{Cite web |url=https://www.filmaffinity.com/en/award-edition.php?edition-id=berlin_1976 |title=26th Berlin International Film Festival 1976|author= |date=1976|publisher=filmaffinity.com |website= |access-date=2025-10-27 }}</ref> It was nominated for [[National Board of Review Award for Best Foreign Language Film|Best Foreign Language Film]] by the US [[National Board of Review]].<ref name="NBRMP">{{Cite web |url=http://www.nationalboardofreview.org/award-years/1976/ |title=1976 Award Winners |author= |date=2019 |publisher=[[National Board of Review of Motion Pictures]] |website= |access-date=13 August 2019 }}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{IMDb title|0074152}}
+
+{{François Truffaut}}
+
+[[Category:1976 films]]
+[[Category:1976 French-language films]]
+[[Category:Films directed by François Truffaut]]
+[[Category:1976 comedy films]]
+[[Category:Films about educators]]
+[[Category:Films with screenplays by François Truffaut]]
+[[Category:French comedy films]]
+[[Category:1976 French films]]
+[[Category:1976 in French cinema]]
+[[Category:Films shot in Puy-de-Dôme]]

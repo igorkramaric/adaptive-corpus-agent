@@ -1,0 +1,252 @@
+{{Short description|1971 film by Robert Altman}}
+{{Use mdy dates|date=October 2021}}
+{{Use American English|date=October 2021}}
+{{Infobox film
+| name           = McCabe & Mrs. Miller
+| image          = McCabe & Mrs. Miller.png
+| caption        = Theatrical release poster by [[Richard Amsel]]
+| director       = [[Robert Altman]]
+| producer       = {{Plainlist|
+* [[David Foster (film producer)|David Foster]]
+* Mitchell Brower
+}}
+| screenplay     = {{Plainlist|
+* Robert Altman
+* Brian McKay
+}}
+| based_on       = {{Based on|''McCabe''<br />(1959 novel)|[[Edmund Naughton]]}}
+| starring       = {{Plainlist|<!-- Per poster billing. -->
+* [[Warren Beatty]]
+* [[Julie Christie]]
+* [[René Auberjonois]]
+}}
+| music          = <!-- This is for the score composer, not songwriters. This film has no score composer. -->
+| cinematography = [[Vilmos Zsigmond]]
+| editing        = [[Lou Lombardo (filmmaker)|Louis Lombardo]]
+| studio         = David Foster Productions<ref name="aficatalog"/>
+| distributor    = [[Warner Bros. Pictures]]
+| released       = {{Film date|1971|06|24|ref1=<ref name=TCM />}}
+| runtime        = 121 minutes<ref name=TCM>{{TCMDb title|id=83142}}</ref>
+| country        = United States
+| language       = English
+| gross          = $8.2 million<ref>{{cite web |url=http://www.the-numbers.com/movies/1971/0MCMM.php |title=Box Office Information for ''McCabe & Mrs. Miller'' |work=The Numbers |access-date=2012-04-14}}</ref>
+}}
+'''''McCabe & Mrs. Miller''''' is a 1971 American [[revisionist Western]] film directed by [[Robert Altman]] and starring [[Warren Beatty]] and [[Julie Christie]]. The screenplay by Altman and Brian McKay is based on the 1959 novel ''McCabe'' by [[Edmund Naughton]].<ref name=Naughton>{{cite book |title=McCabe |last=Naughton |first=Edmund |year=1959 |publisher=MacMillan |oclc=1856056 }} Many editions of the novel in several languages were published subsequent to the release of the film; see {{cite web |url=http://www.worldcat.org/search?q=ti%3AMcCabe+au%3AEdmund+Naughton&fq=x0%3Abook&qt=advanced&dblist=638 |title=Search results for ti:McCabe au:Edmund Naughton |work=[[WorldCat]]}}</ref> Set in [[Washington (state)|Washington State]] during the early 1900s, the film follows a mysterious gambler and alleged shootist (Beatty) who recruits a British madam (Christie) to run a [[boomtown]] brothel, later running afoul of powerful business interests.
+
+Altman referred to it as an "anti-[[Western (genre)|Western]]" film because it ignores or subverts a number of Western conventions.<ref>As cited in {{cite book |last=Shapiro |first=Michael J. |title=Cinematic Thinking: Philosophical Approaches to the New Cinema |publisher=Stanford University Press |year=2008 |isbn=9780804758000 |editor1-last=Phillips |editor1-first=James |page=55 |chapter=Robert Altman: The West as Countermemory |quote=He called his film an "'anti-Western' because the film turns a number of Western conventions on their sides" |chapter-url=https://books.google.com/books?id=coSaAAAAIAAJ&pg=PA55}}</ref> The film is also noted for its cinematography by [[Vilmos Zsigmond]], and its soundtrack, which features several songs by [[Leonard Cohen]]. Filming took place in [[British Columbia]], Canada in the fall and winter of 1970, and the film was released by [[Warner Bros. Pictures]] on June 24, 1971.
+
+''McCabe & Mrs. Miller'' has received critical acclaim in the years since its release and earned an [[Academy Awards|Oscar]] nomination for Christie in the [[Academy Award for Best Actress|Best Actress]] category. The film was deemed the 8th greatest Western of all time by the [[American Film Institute]] in its [[AFI's 10 Top 10]] list in 2008 and, in 2010, was selected for preservation in the United States [[National Film Registry]] by the Library of Congress as being "culturally, historically or aesthetically significant".
+
+==Plot==
+In 1902, a mysterious gambler named John McCabe arrives in the unincorporated [[boomtown]] of Presbyterian Church, [[Washington (state)|Washington]], named after its only substantial building, a tall but mostly unused [[chapel]]. McCabe quickly takes a dominant position over the town's simple-minded and lethargic inhabitants, thanks to his aggressive personality and persistent rumors that he is actually a notorious [[gunfighter]] known as "Pudgy" McCabe.
+
+To support himself, McCabe establishes a makeshift [[brothel]], consisting of three [[sex workers]] purchased for $200 from a [[pimp]] in the nearby town of Bearpaw. British [[cockney]] madam Constance Miller arrives and persuades McCabe to let her manage his brothel while he focuses on running a gambling hall. The two become financially successful business partners, turning their small business into the largest in town, and a romantic relationship develops between the two, though she charges him for sex.
+
+As the town becomes richer, Sears and Hollander, a pair of agents from the Harrison Shaughnessy Mining Company in Bearpaw, arrive to buy out McCabe's business, as well as the surrounding [[zinc]] mines. Harrison Shaughnessy is notorious for having people killed when they refuse to sell. McCabe does not want to sell at their initial price of $5,500 but overplays his hand in negotiations by demanding too high an asking price. The agents leave in disgust, and Miller warns him that they will not return to negotiate and that his life is in danger.
+
+Hired guns Butler, Breed and the Kid arrive in town with a contract to kill McCabe. Appearing fearful, McCabe relents and agrees to sell. Butler refuses to parlay, declaring that McCabe is a fraud and has never killed anyone in his life. McCabe goes back to Bearpaw to find the agents, but after learning that neither are still around, he visits a lawyer, Clement Samuels, in the hopes of resolving the dispute peacefully. The lawyer, an aspiring politician, boosts McCabe's confidence and convinces him not to give in by arguing that he can set an example by standing up to Harrison Shaughnessy.
+
+McCabe returns to town and tries to hide in the chapel, but the pastor grabs his [[shotgun]] and chases him out before being fatally shot by Butler. A broken lantern starts a fire in the church and the townspeople rush to help extinguish it. McCabe manages to kill Breed and the Kid in ambushes, but the Kid is able to wound him before dying. As the townsfolk mobilize to fight the chapel fire, McCabe is gunned down by Butler, using a hunting rifle; as Butler attempts to verify the kill, McCabe pulls a [[derringer]] and kills him. As the townspeople celebrate extinguishing the fire, McCabe dies alone in the snow, while Mrs. Miller lies sedated in an [[opium]] den.
+
+==Cast==
+Credits from ''[[AFI Catalog of Feature Films]]'':<ref name="aficatalog">{{Cite web |title=McCabe and Mrs. Miller (1971) |url=https://catalog.afi.com/Catalog/moviedetails/54088 |access-date=2022-12-28 |website=[[AFI Catalog of Feature Films]]}}</ref>
+{{Cast listing|
+* [[Warren Beatty]] as John McCabe
+* [[Julie Christie]] as Constance Miller
+* [[René Auberjonois]] as Patrick Sheehan
+* [[William Devane]] as Clement Samuels
+* [[John Schuck]] as Smalley
+* [[Corey Fischer]] as Mr. Elliot
+* [[Shelley Duvall]] as Ida Coyle
+* [[Bert Remsen]] as Bart Coyle
+* [[Keith Carradine]] as Cowboy
+* [[Michael Murphy (actor)|Michael Murphy]] as Eugene Sears
+* [[Antony Holland]] as Ernest Hollander
+* [[Hugh Millais]] as Butler
+* Manfred Schulz as "Kid"
+* Jace Van Der Veen as "Breed"
+* Jeremy Newson as Jeremy Berg
+* [[Jack Riley (actor)|Jack Riley]] as Riley Quinn
+* [[Thomas Hill (actor)|Tom Hill]] as Archer
+* [[Linda Sorensen]] as Blanche
+* [[Janet Wright]] as Eunice
+* Maysie Hoy as Maisie
+* Elisabeth Knight as "Birdie"
+* Jackie Crossland as Lily
+* Elizabeth Murphy as Kate
+* Carey Lee McKenzie as Alma
+* Linda Kupecek as Ruth
+* [[Wayne Robson]] as The Barkeep
+* Wes Taylor as "Shorty" Dunn
+* Wayne Grace as Munson
+* [[Anne Cameron]] as Mrs. Dunn
+* [[Graeme Campbell (director)|Graeme Campbell]] as Billy Cubbs
+* [[Terence Kelly (actor)|Terence Kelly]] as Quigley
+* [[Don Francks]] as "Buffalo"
+* Brantley Kearns as The Fiddler
+* Rodney Gage as Sumner Washington
+* Lili Francks as Mrs. Washington
+* [[Alex Diakun]] as Townsman}}
+
+== Themes ==
+Film historian James Bernardoni in his book ''The New Hollywood'' (1991) locates the central theme of the picture within an inherent conflict between human individuality and the requirements of community in a capitalist society.<ref>Bernardoni, 1991 p. 143: "How is the individual to be reconciled to a society dedicated to an anti-individualistic organization and capitalism?" And: "...the dilemma of an individual seeking community while retaining individuality… And: p. 154: Altman associates the corporate representatives of "single-minded capitalism" with the "larger community" of the town.</ref> Bernardoni maintains that Robert Altman delivers these personal and social struggles relentlessly — "in every sequence, virtually every frame"— through his handling of [[Mise-en-scène]].<ref>Bernardoni, 1991: Bernardoni develops this thesis throughout his 20-page analysis.</ref>
+
+The denouement depicts the mortally wounded McCabe dying alone in a snowbank, and Mrs. Miller, unaware of this demise, descending into a death-like opium trance. As such, "a nuanced, compelling, iconoclastic meditation on the great western theme of the reconciliation of the individual and the community, comes to the end."<ref>Bernardoni, 1991 p. 163</ref>
+
+== Production ==
+
+===Development===
+''McCabe & Mrs. Miller'' is based on [[Edmund Naughton]]'s 1959 novel ''McCabe''. David Foster, one of the film's producers, had purchased the film rights to the novel in 1968; he'd learned of the novel while negotiating with Ellen Wright (the widow of novelist [[Richard Wright (author)|Richard Wright]]) over the rights to ''[[The Mandarins]]'', a novel by [[Simone de Beauvoir]]. Wright was acting as the agent for Naughton, who was then living in [[Paris]] and working for the ''[[International Herald Tribune]]''. With his partner, Mitchell Brower, Foster then negotiated a deal with the Fox studio for two films. By October, 1968, Foster had commissioned a screenplay from [[Ben Maddow]], a well-known poet and screenwriter.<ref name=McGilligan>{{cite book |last=McGilligan |first=Patrick |title=Robert Altman: Jumping Off the Cliff |pages=339 |url=https://books.google.com/books?id=6zzxOVHFL_oC&pg=PA339 |publisher=Macmillan |year=1989 |isbn=9780312304676 |oclc=18521062}}</ref><ref>{{cite book |title=The Cinema of Robert Altman: Hollywood Maverick |first=Robert |last=Niemi |publisher=Columbia University Press |date=2016 |isbn=9780231850865 |url=https://books.google.com/books?id=wG3lCwAAQBAJ&pg=PT66|page=66}}</ref><ref name=Dessem>{{cite web|title=The making and unmaking of ''McCabe & Mrs. Miller'' |first=Matthew |last=Dessem |work=The Dissolve |url=http://thedissolve.com/features/movie-of-the-week/774-the-making-and-unmaking-of-mccabe-mrs-miller/ |date=October 2, 2014 |archive-url=https://web.archive.org/web/20161028083643/http://thedissolve.com/features/movie-of-the-week/774-the-making-and-unmaking-of-mccabe-mrs-miller/ |archive-date=October 28, 2016 |url-status=live }}</ref>
+
+In 1969, Altman was in post-production on ''[[M*A*S*H (film)|M*A*S*H]]'' and snuck Foster into the screening; Foster liked the film and signed Altman to direct a film based on ''McCabe''. They agreed to wait until ''M*A*S*H'' became a box-office hit to take the pitch for ''McCabe'' to a studio for funding. A second screenplay – independent of Maddow's – was commissioned from television writer Brian McKay, who completed it in only five weeks. A revised version of that screenplay dated July 1970 became the "shooting script" for the film.<ref name=Dessem /> Altman and McKay are listed in the film's credits as its screenwriters; Maddow went uncredited.
+
+Altman offered the lead to [[Elliott Gould]] who turned it down to make ''I Love My Wife''. "Bob said, 'You're making the mistake of your life'," said Gould. "There was a part of me that was not developed at all and that had no real understanding about what the woman is. Bob wanted to cast [[Pat Quinn (American actress)|Patricia Quinn]] as Mrs. Miller, and I hadn't seen ''[[Alice's Restaurant (film)|Alice's Restaurant]]'' and I hadn't met her. I had some misconceptions because I wanted her to have the same relationship with Altman as I had. I recently watched ''Alice's Restaurant'' and she's great. Altman was so right."<ref name="hidden">{{cite web|url=https://hidden-films.com/2013/07/24/the-lesser-known-or-less-celebrated-films-of-elliott-gould-part-1/|website=Hidden Films|title=The Lesser Known (or Less Celebrated) Films of Elliott Gould (Part 1)|date=July 24, 2013}}</ref>
+
+Foster called Warren Beatty in England, about the film; Beatty flew to [[New York City]] to see ''M*A*S*H'' and then flew to [[Los Angeles, California]] to sign for ''McCabe''.{{citation needed|date=October 2016}}
+
+The film was originally called ''The Presbyterian Church Wager'', after a bet placed among the church's few attendees, about whether McCabe would survive his refusal of the offer to buy his property. Altman reported that an official in the [[Presbyterian Church]] called Warner Bros. to complain about having its church mentioned in a film about brothels and gambling. The complaint prompted a name change to ''John Mac Cabe'' but it was released as ''McCabe & Mrs. Miller''.{{citation needed|date=October 2016}}
+
+===Filming===
+{{more citations needed section|date=June 2023}}
+The film was shot in [[British Columbia|British Columbia, Canada]] – in [[West Vancouver]]<ref>{{Cite web |date=2014-11-07 |title=Boot and fog: Robert Altman kept his distance from Old Hollywood |url=https://www.nsnews.com/local-arts/boot-and-fog-robert-altman-kept-his-distance-from-old-hollywood-2988645 |access-date=2023-06-03 |website=North Shore News |language=en}}</ref> and in [[Squamish, British Columbia|Squamish]]. The film was shot almost in sequential order, a rarity for film makers. The crew found a suitable location for the filming and built up the "set", as McCabe built up the town in the film. Mrs. Miller is brought into town on a [[Case Corporation|J. I. Case]] 80 HP [[steam engine]] from 1912; the steam engine is genuine and functioning and the crew used it to power the lumbermill after its arrival. Carpenters for the film were locals and young men from the United States, fleeing [[conscription]] into the [[Vietnam War]]; they were dressed in period costume and used tools of the period, so that they could go about their business in the background, while the plot advanced in the foreground.
+
+The crew ran buried hoses throughout the town, placed so they could create the appearance of rain. Since the city of [[Vancouver]] generally receives a great deal of rain, it was usually only necessary to turn on the hoses to make scenes shot on the rare days when it didn't rain, to match those shot on days when it did.
+
+It began snowing near the end of shooting, when the church fire and the standoff were the only scenes left. Beatty did not want to start shooting in the snow, as it was financially risky to do so: to preserve continuity, the rest of the film would have to be shot in snow. Altman countered that since those were the only scenes left to film, it was best to start since there was nothing else to do. The "standoff" scene—which is in fact more a "cat and mouse" scene involving shooting one's enemy in the back—and its concurrent church fire scene, were shot over nine days. The heavy snow, with the exception of a few "fill-in" patches on the ground, was genuine; the crew members built snowmen and had snowball fights between takes.
+
+The film, especially the final scene, is atypical of the western genre. The showdown between a reluctant protagonist and his enemies takes place ungracefully in the snow during the early hours, rather than at "high noon". Instead of hiding indoors and watching the battle unfold outside, the townsfolk are bustling in the streets and largely unaware of the gunfight taking place in their midst. For a distinctive look, Altman and Zsigmond chose to "[[Flashing (cinematography)|flash]]"<ref>{{Cite web |last=Tong |first=Allan |date=2014-08-12 |title=Old, Faded Pictures: Vilmos Zsigmond on McCabe & Mrs. Miller {{!}} Filmmaker Magazine |url=https://filmmakermagazine.com/87150-old-faded-pictures-vilmos-zsigmond-on-mccabe-mrs-miller/ |access-date=2023-06-04 |website=Filmmaker Magazine {{!}} Publication with a focus on independent film, offering articles, links, and resources. |language=en-US}}</ref> (pre-fog) the film negative before its eventual exposure, as well as use a number of filters on the cameras, rather than manipulate the film in post-production; in this way the studio could not force him to change the film's look to something less distinctive.
+
+=== Editing ===
+The editing of ''McCabe & Mrs. Miller'' took much longer than its filming. Altman and Lou Lombardo, the editor and second unit director, spent nine months editing the film in North Vancouver, close to the location of the filming itself.<ref>{{cite book |last=Plecki |first=Gerard |title=Robert Altman |page=[https://archive.org/details/robertaltman0000plec/page/41 41] |publisher=Twayne |year=1985 |isbn=9780805793031 |url-access=registration |url=https://archive.org/details/robertaltman0000plec/page/41 }} No online access.</ref> The editing was an innovation in its time because the principal storyline about John McCabe and Constance Miller occupies relatively little of the film's running time, especially in the first half of the film. [[Pauline Kael]] emphasized this in her 1971 review of the film. She wrote,
+
+<blockquote>The classical story is only a thread in the story that Altman is telling ... The people who drop in and out of the place—a primitive mining town—are not just background for McCabe and Mrs. Miller; McCabe and Mrs. Miller are simply the two most interesting people in the town, and we catch their stories in glimpses, as they interact with the other characters and each other ... Lives are picked up and let go, and the sense of how little we know about them becomes part of the texture; we generally know little about the characters in movies, but since we're assured that that little is all we need to know, and thus all there is to know, we're not bothered by it. Here we seem to be witnesses to a vision of the past ...<ref name=Kael>{{cite book |title=The Age of Movies: Selected Writings of Pauline Kael |first=Pauline |last=Kael |publisher=Library of America |date=2011 |editor1-first=Sanford |editor1-last=Schwartz|isbn=9781598531718 |chapter=Pipe Dream |chapter-url=https://books.google.com/books?id=tkShTL84MrcC&pg=PT429}} Reprinting of Kael's 1971 review ({{cite magazine |last=Kael |first=Pauline |magazine=The New Yorker |date=July 3, 1971 |title=The Current Cinema: Pipe Dream |page=40}}).</ref></blockquote>
+
+This aspect of the film's editing also carried through into the film's unusual sound editing, which can blend many conversations and noises and does not emphasize the principal characters. In his textbook on film production, Bruce Mamer wrote,
+
+<blockquote>Robert Altman was famous for using this style of layered dialogue cutting. The frontier barroom scene that opens his ''McCabe & Mrs. Miller'' (Louis Lombardo, editor) has snippets of conversations underlying the foreground action.<ref name=Mamer>{{cite book |title=Film Production Technique: Creating the Accomplished Image |last=Mamer |first=Bruce |page=393 |url=https://books.google.com/books?id=HwfxlkeYgMQC&pg=PA393 |publisher=Cengage Learning |year=2008 |isbn=9780495411161|edition=Fifth }}</ref></blockquote>
+
+Ken Dancyger describes the effect in terms of its undermining of dialogue as an element in the film,
+
+<blockquote>Many characters speak simultaneously, and we are aware of the discreteness of their conversations, but as their comments bleed into those of others, the effect is to undermine the dialogue. The scene moves dialogue from the informational status it usually occupies to the category of noise. Language becomes a sound effect. When we do hear the dialogue, it is the speaker who is important rather than what is being said.<ref name=Dancyger>{{cite book |title=The Technique of Film and Video Editing: History, Theory, and Practice |last=Dancyger |first=Ken |year=2010 |publisher=Focal Press |page=283 |isbn=9780240813974 |url=https://books.google.com/books?id=m20GrX-ZmmoC&pg=PA283|edition=Fifth }}</ref></blockquote>
+
+Similarly, Jay Beck writes
+
+<blockquote>''McCabe & Mrs. Miller'' represents the full-scale launch of the practice of overlapping dialogue in Altman's cinema. The visual and acoustic strategies in the film avoid foregrounding the main characters in the narrative and the audience has to work to follow the story, or stories, as they unfold.<ref name=Beck>{{cite book |last=Beck |first=Jay |chapter=Atlman's Sound Aesthetics in the 1970s |page=191 |editor1-first=Adrian |editor1-last=Danks |title=A Companion to Robert Altman |publisher=Wiley-Blackwell |date=2015 |isbn=9781118288900 |chapter-url=https://books.google.com/books?id=2rr7CAAAQBAJ&pg=PA191}}</ref></blockquote>
+
+=== Leonard Cohen's songs ===
+Other than the music occurring in the ordinary life of Presbyterian Church, the only music for the film is from three songs composed and performed by [[Leonard Cohen]], a Canadian poet who had released his first album of songs in 1967. Their importance is emphasized by Scott Tobias, who wrote in 2014 that "The film is unimaginable to me without the Cohen songs, which function as these mournful interstitials that unify the entire movie."<ref>{{cite web |title=McCabe & Mrs. Miller: profound pessimism and Leonard Cohen kindness |first1=Keith |last1=Phipps |first2=Scott |last2=Tobias |work=The Dissolve |url=http://thedissolve.com/features/movie-of-the-week/772-mccabe-mrs-miller-profound-pessimism-and-leonard-c/ |date=September 30, 2014}}</ref>
+
+Altman had liked Cohen's debut album, ''[[Songs of Leonard Cohen]]'' (1967), immensely, buying additional copies of it after wearing out each vinyl record. He had then forgotten about the album. A few years later, Altman visited Paris, just after finishing shooting ''McCabe & Mrs. Miller'', and rediscovered Cohen's album. He had Lou Lombardo, the film's editor, use the music to maintain a rhythm for the film (in effect using it as a "temp" track). He later said, "I think the reason they worked was because those lyrics were etched in my subconscious, so when I shot the scenes I fitted them to the songs, as if they were written for them."<ref name=Altman>{{cite book |title=Altman on Altman |editor1-first=David |editor1-last=Thompson |publisher=Faber and Faber |location=London |date=2006}} Cited in {{cite news |work=The Buffalo Film Seminars |title=Robert Altman: McCabe & Mrs. Miller |date=March 4, 2008 |volume=XVI |issue=8 |last1=Christian |first1=Diane |last2=Jackson |first2=Bruce |url=http://csac.buffalo.edu/mccabe.pdf |archive-date=September 12, 2021 |access-date=October 30, 2016 |archive-url=https://web.archive.org/web/20210912015551/http://csac.buffalo.edu/mccabe.pdf |url-status=dead }}</ref>
+
+Altman didn't expect to be able to procure rights for Cohen's music since ''McCabe'' was a [[Warner Brothers]] film and Cohen's album was released through [[Columbia Records]]. He called Cohen, expecting to trade off his recent success with ''[[M*A*S*H (film)|M*A*S*H]]'', but found that Cohen had no knowledge of it. Instead, Cohen had loved Altman's less popular follow-up film ''[[Brewster McCloud]]''. Cohen arranged for his record company to license the music cheaply, even writing into the contract that sales of that album after the release of ''McCabe'' would turn some of the royalties to Altman (an arrangement which at the time was quite unusual).<ref>{{cite book |title=Robert Altman's Soundtracks: Film, Music, and Sound from M*A*S*H to a Prairie Home Companion |first=Gayle Sherwood |last=Magee |page=61 ff |publisher=Oxford University Press |date=2014 |isbn=9780199915965 |url=https://books.google.com/books?id=MlBjBAAAQBAJ&pg=PA61}}</ref><ref>{{cite book |title=The Cinema of Robert Altman: Hollywood Maverick |first=Robert |last=Niemi |publisher=Columbia University Press |date=2016 |isbn=9780231850865 |url=https://books.google.com/books?id=wG3lCwAAQBAJ&pg=PT70|page=170}}</ref> The three Cohen songs used in the film were "The Stranger Song", "Sisters of Mercy" and "Winter Lady". They were released together on a 7-inch single in France in 1971, and other European countries during 1972.<ref>{{cite web|last=Ehrenstein |first=David |author-link=David Ehrenstein |title=McCabe and Mrs. Miller, USA 1971 |url=http://www.leonardcohenfiles.com/mccabe.html |editor1-first=Jarkko |editor1-last=Arjatsalo |work=The Leonard Cohen Files |archive-url=https://web.archive.org/web/20160329150414/http://leonardcohenfiles.com/mccabe.html |archive-date=2016-03-29 |url-status=dead }} Undated review from [[CDNow]] reproduced on a fan website.</ref>
+
+== Release ==
+
+===Box office===
+With poor initial reviews, the film did not perform well at the box office in New York, but it was more successful in other parts of the country. Warner Bros., encouraged by Beatty, rereleased the film at the [[Eugene O'Neill Theatre|Coronet Theatre]] in New York in August 1971 along with a new advertising campaign, and its box-office performance improved upon that of the original release.<ref name="ny">{{cite magazine |date=August 11, 1971 |title=Showmanship Re-Berth of McCabe |magazine=[[Variety (magazine)|Variety]] |page=4}}</ref>
+
+The film earned an estimated $4 million in [[theatrical rental]]s in the United States and Canada.<ref>{{cite magazine |date=9 January 1974 |title=Updated All-time Film Champs |magazine=[[Variety (magazine)|Variety]] |page=60}}</ref>
+
+=== Home media ===
+Warner Home Video released a Region 1 DVD in 2002.<ref>{{cite AV media |title=McCabe & Mrs. Miller |date=2002 |medium=DVD (region 1) |publisher=Warner Home Video |isbn=9780790765228 |oclc=50000666}}</ref> The Criterion Collection released a 4K digital transfer of the film on Blu-ray and DVD on October 11, 2016.<ref>{{cite AV media |title=McCabe & Mrs. Miller |date=2016 |medium=DVD (region 1) |publisher=Criterion Collection |isbn=9781681431871 |oclc=961027366}} Also released as a Blu-ray with additional materials.</ref><ref>{{Cite web |title=McCabe & Mrs. Miller |url=https://www.criterion.com/films/28712-mccabe-mrs-miller |access-date=2016-05-17 |website=The Criterion Collection}}</ref><ref>{{cite news |last=Bowen |first=Chuck |date=October 17, 2016 |title=Review: Robert Altman's McCabe & Mrs. Miller on Criterion Blu-ray |url=https://www.slantmagazine.com/dvd/mccabe-and-mrs-miller-bd/ |work=Slant |quote=Criterion offers a correspondingly bold and beautiful transfer of one of the most astonishingly fragile and intuitive of all American movies.}}</ref> A new 4K UHD physical release from Criterion was released in February, 2024.[https://www.criterion.com/films/28712-mccabe-mrs-miller]
+
+==Reception==
+===Contemporary U.S. reviews===
+The film opened without advance screenings at the [[Criterion Theatre (New York)|Criterion]] and [[Loews Cineplex Entertainment|Loew's]] Cine theaters in New York City and received mostly negative reviews from the New York daily newspapers including one from [[Vincent Canby]] of ''[[The New York Times]]'', who wrote that the film dragged its storyline out with such "tired symbolism ... that the effect is to undercut its narrative drive and the dignity of its fiction."<ref>{{cite news|author-link=Vincent Canby|last=Canby|first=Vincent|date=June 25, 1971|title=The Screen: 'McCabe and Mrs. Miller'|url=https://www.nytimes.com/1971/06/25/archives/the-screen-mccabe-and-mrs-millermiss-christie-portrays-prostitute.html |newspaper=[[The New York Times]]|page=17}}</ref> It was also panned by [[Rex Reed]], who called it "an incoherent, amateurish, simple-minded, boring and totally worthless piece of garbage" and "an insult to the intelligence of anyone stupid or masochistic enough to sit through it"; he added that "at the screening I attended Wednesday night, there were so many boos and hisses and programs thrown at the screen I thought the enraged audience was going to burn down the theater. I wouldn't have blamed them."<ref>{{cite news |last=Reed |first=Rex |date=June 25, 1971 |title=Altman's Latest Is Just T*R*A*S*H |url=https://nydailynews.newspapers.com/article/daily-news/137623926/ |work=[[New York Daily News|Daily News]] |location=New York City, New York, United States |access-date=December 29, 2023}}</ref> However, the weekly critics raved about the film including [[Judith Crist]] and [[Pauline Kael]] of ''[[The New Yorker]]'' who called it "a beautiful pipe dream of a movie—a fleeting, almost [[Wiktionary:diaphanous#Adjective|diaphanous]] vision of what frontier life might have been," adding, "The movie is so affecting it leaves one rather dazed."<ref>{{cite magazine |last=Kael |first=Pauline |author-link=Pauline Kael |date=July 3, 1971 |title=The Current Cinema: Pipe Dream | url=https://archives.newyorker.com/newyorker/1971-07-03/flipbook/040/ |magazine=[[The New Yorker]] |page=40 }}</ref> Kael goes on to laud Altman, saying he has a "gift for creating an atmosphere of  living interrelationships and doing it so obliquely that the viewer can't quite believe it."<ref name=":0">{{Cite book |last=Kael |first=Pauline |url=https://www.google.com/books/edition/The_Age_of_Movies_Selected_Writings_of_P/tkShTL84MrcC?hl=en&gbpv=1&dq=the+age+of+movies+selected+writing+of+pauline+kael&printsec=frontcover |title=The Age of Movies: Selected Writings of Pauline Kael: A Library of America Special Publication |date=2011-10-27 |publisher=Library of America |isbn=978-1-59853-171-8 |pages=279-283 |language=en}}</ref>
+
+As well, Kathleen Carroll of the New York ''[[New York Daily News|Daily News]]'' gave the film three-and-a-half stars out of four and said that "again Altman never states or explains. He suggests the passing of time and one has to catch his clues. His concern is not to unravel a plot, but to capture an atmosphere or a feeling and this he does beautifully even to the point of softening the color so that the film has a faded, antique look to it."<ref>{{cite news |last=Carroll |first=Kathleen |date=June 25, 1971 |title='McCabe, Mrs. Miller' Picturesque Western |url=https://nydailynews.newspapers.com/article/daily-news/137624017/ |work=[[New York Daily News|Daily News]] |location=New York City, New York, United States |access-date=December 29, 2023}}</ref>
+
+[[Roger Ebert]] gave the film four stars out of four and wrote that it "is like no other Western ever made, and with it, Robert Altman earns his place as one of the best contemporary directors."<ref>{{cite news |url=https://www.rogerebert.com/reviews/mccabe-and-mrs-miller-1971 |title=McCabe and Mrs. Miller |author-link=Roger Ebert|last=Ebert |first=Roger |date=July 30, 1971|newspaper=[[Chicago Sun Times]] |access-date=December 3, 2018 }}{{rating|4|4}}</ref> He later added the film to his "Great Movies" list, where he said "Robert Altman has made a dozen films that can be called great in one way or another, but one of them is perfect, and that one is ''McCabe & Mrs. Miller'' (1971)."<ref name=Ebert>{{cite news |author-link=Roger Ebert|last=Ebert |first=Roger |title=McCabe & Mrs. Miller |date=November 14, 1999 |url=https://www.rogerebert.com/reviews/great-movie-mccabe-and-mrs-miller-1971 |newspaper=[[Chicago Sun Times]]|access-date=September 26, 2020}}</ref> [[Gene Siskel]] also awarded it four stars and called it "a brilliant film, not because of the story, but because of the way in which it is told ... To construct such delicate scenes is the hallmark of fine film making and Altman is clearly a master."<ref>{{cite news|author-link=Gene Siskel|last=Siskel|first=Gene|date=July 30, 1971|title=McCabe and Mrs. Miller|newspaper=[[Chicago Tribune]]|page=12, Section 2}}{{rating|4|4}}</ref> [[Charles Champlin]] of the ''[[Los Angeles Times]]'' called the film "interesting" but "as uneven as the stare of a cheap mirror."<ref>{{cite news|author-link=Charles Champlin|last=Champlin|first=Charles|date=August 1, 1971|title='McCabe': How to Demythologize the West|newspaper=[[Los Angeles Times]]|page=1, Calendar}}</ref> Gary Arnold of ''[[The Washington Post]]'' wrote, "Once again Altman brings a special way of life casually but vibrantly alive. 'McCabe' is an imaginative triumph partly in a visible, technical sense—a meticulous, conventionally authentic reconstruction of a frontier town—but principally in an emotional sense—a deeply felt and stirring romantic vision of frontier society."<ref>{{cite news|last=Arnold|first=Gary|date=July 7, 1971|title='McCabe': Cause for Jubilation|newspaper=[[The Washington Post]]|page=B9}}</ref>
+
+===Contemporary Canadian reviews===
+Les Wedman of the ''[[Vancouver Sun]]'' noted that "locally, the initial interest is that the movie was shot last winter in West Vancouver and Squamish, but it is going to take more than the stunning and scenic photography of Vilmos [Zsigmond] and the presence of local actors on the screen to sustain audiences even here. And unfortunately, even with varying degrees of performance and the drawing power of stars Warren Beatty and Julie Christie, ''McCabe and Mrs. Miller'' doesn't have much else."<ref>{{cite news |last=Wedman |first=Les |date=July 9, 1971 |title=Stunning photography creates a superbly decorated collage |url=https://vancouversun.newspapers.com/article/the-vancouver-sun/137625065/ |work=[[Vancouver Sun]] |location= |access-date=December 29, 2023}}</ref> James Spears, however, wrote in ''[[The Province]]'' that the film "is a beautiful dream, and an important part of the dream of Vancouver."<ref>{{cite news |last=Speers |first=James |date=July 10, 1971 |title=Murky, muddy honesty |url=https://www.newspapers.com/article/the-province/137625228/ |work=[[The Province]] |location=Vancouver, British Columbia, Canada |access-date=December 29, 2023}}</ref> Daniel Stoffman of ''[[The Toronto Star]]'' called it "an hour and a half of Warren Beatty mumbling, Julie Christie scowling, and Leonard Cohen droning on the sound track. It's not much else."<ref>{{cite news |last=Stoffman |first=Daniel |date=August 14, 1971 |title=Supporting actors outshine the stars in McCabe |url=https://www.newspapers.com/article/the-toronto-star/137625459/ |work=[[The Toronto Star]] |location= |access-date=December 29, 2023}}</ref> Dave Lanken of the Montreal ''[[The Gazette (Montreal)|Gazette]]'' said that "for director Robert Altman, ''McCabe'' must be a source of satisfaction. So different from his ''[[M*A*S*H (film)|M*A*S*H]]'' or his ''[[Brewster McCloud|Brewster [McCloud]]]'', but another little masterpiece."<ref>{{cite news |last=Lanken |first=Dave |date=August 7, 1971 |title=A beautiful movie about a way of life |url=https://montrealgazette.newspapers.com/article/the-gazette/137625568/ |work=[[The Gazette (Montreal)|The Gazette]] |location=Montreal, Quebec, Canada |access-date=November 29, 2023}}</ref> A critic in the ''[[Montreal Star]]'' called the film "a beautiful but sometimes pretentious outdoors saga."<ref>{{cite news |author=<!--not stated--> |date=August 7, 1971 |title=Reviews in brief |url=https://www.newspapers.com/article/the-montreal-star/137625607/ |work=[[Montreal Star]] |location= |access-date=December 29, 2023}}</ref>
+
+===Retrospective reviews===
+On [[review aggregator]] [[Rotten Tomatoes]], the film holds an approval rating of 85% based on 60 reviews, with an average score of 8.70/10. The website's critical consensus reads, "''McCabe & Mrs. Miller'' offers revisionist Western fans a landmark early addition to the genre while marking an early apogee for director Robert Altman."<ref>{{cite web|url=https://www.rottentomatoes.com/m/mccabe_and_mrs_miller|title=McCabe & Mrs. Miller (1971)|via=www.rottentomatoes.com|access-date=24 October 2023}}</ref> On [[Metacritic]], the film received a score of 93 based on 17 reviews, indicating "universal acclaim".<ref>{{cite web | title = McCabe & Mrs. Miller (1971) | url = https://www.metacritic.com/movie/mccabe-mrs-miller | website = [[Metacritic]] | access-date = 27 January 2023}}</ref> ''McCabe & Mrs. Miller'' received five votes in the [[British Film Institute]]'s 2012 ''[[Sight & Sound]]'' polls,<ref>{{cite web|url=http://www.bfi.org.uk/films-tv-people/4ce2b6af6e08b/sightandsoundpoll2012 |archive-url=https://web.archive.org/web/20161220212445/http://www.bfi.org.uk/films-tv-people/4ce2b6af6e08b/sightandsoundpoll2012 |url-status=dead |archive-date=December 20, 2016 |title=Votes for McCabe & Mrs. Miller (1971) |publisher=British Film Institute |access-date=December 13, 2016}}</ref> and in a later BBC poll was voted the 16th greatest American film ever made.<ref>{{cite web|url=http://www.bbc.com/culture/story/20150720-the-100-greatest-american-films |title=The 100 greatest American films |publisher=BBC |date=July 20, 2015 |access-date=December 13, 2016}}</ref> In a 2009 interview, the film critic [[A.O. Scott]] named it one of his five favorite films.<ref>{{cite web |title= Five Favorite Films with A.O. Scott |last1=Scott |first1=A. O. |last2=Ryan |first2=Tim |date=September 17, 2009 |url=https://editorial.rottentomatoes.com/article/five-favorite-films-with-ao-scott/ |website=Rotten Tomatoes |access-date=2013-06-03}}</ref>
+
+=== Accolades ===
+{| class="wikitable"
+|-
+! Award
+! Year
+! Category
+!Work
+! Result
+|-
+|[[Academy Award]]
+|[[44th Academy Awards|1972]]
+|[[Academy Award for Best Actress|Best Actress]]
+|[[Julie Christie]]
+|{{nom}}
+|-
+|[[BAFTA Award]]
+|[[26th British Academy Film Awards|1973]]
+|[[BAFTA Award for Best Cinematography|Best Cinematography]]
+| rowspan="2" |[[Vilmos Zsigmond]]
+|{{nom}}{{efn|Jointly nominated for ''[[Deliverance]]'' and ''[[Images (film)|Images]]''.}}
+|-
+|[[National Society of Film Critics|National Society of Film Critics Award]]
+|[[1971 National Society of Film Critics Awards|1971]]
+|[[National Society of Film Critics Award for Best Cinematography|Best Cinematography]]
+|{{partial|3rd place}}{{efn|Tied with [[Billy Williams (cinematographer)|Billy Williams]] for ''[[Sunday Bloody Sunday (film)|Sunday Bloody Sunday]]''.}}
+|-
+|[[Writers Guild of America Award]]
+|1972
+|[[Writers Guild of America Award for Best Adapted Screenplay|Best Drama Adapted from Another Media]]
+|[[Robert Altman]], Brian McKay
+|{{nom}}
+|}
+In 2010, ''McCabe & Mrs. Miller'' was selected for preservation in the United States [[National Film Registry]] by the [[Library of Congress]] as being "culturally, historically or aesthetically significant".<ref name="congress">{{cite web |date=January 4, 2011 |title=Hollywood Blockbusters, Independent Films and Shorts Selected for 2010 National Film Registry |url=https://www.loc.gov/today/pr/2010/10-273.html |access-date=2012-11-26 |publisher=US Library of Congress}}</ref><ref name="hollreporter">{{cite news |last=Barnes |first=Mike |date=December 28, 2010 |title='Empire Strikes Back', 'Airplane!' Among 25 Movies Named to National Film Registry |url=http://www.hollywoodreporter.com/news/empire-strikes-airplane-25-movies-65915 |access-date=2012-11-26 |work=The Hollywood Reporter}}</ref><ref>{{Cite web |title=Complete National Film Registry Listing |url=https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/ |access-date=2020-05-05 |website=Library of Congress}}</ref>
+
+In June 2008, the [[American Film Institute]] revealed its [[AFI's 10 Top 10]]—the best ten films in ten "classic" American film genres—after polling over 1,500 people from the creative community. ''McCabe & Mrs. Miller'' was acknowledged as the eighth best film in the Western genre.<ref>{{cite web |title=Top 10 Western |url=http://www.afi.com/10top10/category.aspx?cat=3 |access-date=2014-10-29 |publisher=American Film Institute}}</ref>
+
+== See also ==
+* [[List of American films of 1971]]
+
+== Footnotes ==
+{{notelist}}
+
+== References ==
+{{reflist|colwidth=30em}}
+
+== Sources ==
+* Bernardoni, James. 1991. ''The New Hollywood: What the Movies Did with the New Freedoms of the Seventies''. [[McFarland & Co.]], [[Jefferson, North Carolina]] {{ISBN  | 0-89950-627-5}}
+
+== Further reading ==<!--basis for future expansion of the article-->
+* {{cite news |title= McCabe & Mrs. Miller |first=Chuck |last=Bowen |date=October 17, 2016 |work=Slant Magazine |url=http://www.slantmagazine.com/dvd/review/mccabe-and-mrs-miller-bd}} Review of the Blu-ray release of the film, and also an essay on the film's originality. Bowen uses metaphors from music and painting: "scenes are charged with a jazz-like pulse of controlled spontaneity that would become an Altman trademark. ... One returns to painting and music to establish proper contextualizing corollaries, as they tap emotion within us that can't be entirely tethered to experience and perspective. Altman called himself a painter, and the word applies not only to the craftsmanship of his images, but to their bottomless figurative nuance."
+* {{cite web|last=Christgau|first=Robert|author-link=Robert Christgau|date=October 5, 2016|url=https://www.criterion.com/current/posts/4249-stranger-songs-the-music-of-leonard-cohen-in-mccabe-mrs-miller|title=Stranger Songs: The Music of Leonard Cohen in McCabe & Mrs. Miller|website=[[The Criterion Collection]]|access-date=August 12, 2018}} Retrospective essay on the role of Cohen's music for the film.
+* {{cite journal |title=Just Some Jesus Looking for a Manger: McCabe & Mrs. Miller |last=Danks |first=Adrian |journal=Senses of Cinema |year=2000 |url=http://sensesofcinema.com/2000/cteq/mccabe/}} An extended appreciation of the film in the broader context of film in the late 20th century.
+* {{cite book |title=Robert Altman's McCabe & Mrs. Miller: Reframing the American West |first=Robert T. |last=Self |year=2007
+|publisher=University Press of Kansas |isbn=978-0-7006-1551-3 |oclc=123285045}} A 216-page book on the film by Robert T. Self, an English professor at Northern Illinois University who has also written a biography of Altman.
+* {{cite web|archive-url=https://web.archive.org/web/20070214110954/http://www.cinematheque.bc.ca/sept_oct_06/turner.html |archive-date=2007-02-14 |url=http://www.cinematheque.bc.ca/sept_oct_06/turner.html |title=Robert Altman's Vancouver: an Essay by Michael Turner |last=Turner |first=Michael |url-status=dead }}
+
+==External links==
+* ''McCabe & Mrs. Miller'' essay [https://www.loc.gov/static/programs/national-film-preservation-board/documents/mccabe.pdf] by Dr. Chelsea Wessels on the [[National Film Registry]] website 
+* {{IMDb title|0067411}}
+* {{TCMDb title|83142}}
+* {{AFI film|54088}}
+* {{rotten-tomatoes|mccabe_and_mrs_miller}}
+* [https://www.criterion.com/current/posts/4256-mccabe-mrs-miller-showdowns ''McCabe & Mrs. Miller: Showdowns''] an essay by [[Nathaniel Rich (novelist)|Nathaniel Rich]] at the [[Criterion Collection]]
+* ''McCabe & Mrs. Miller'' essay by Daniel Eagan In America's Film Legacy, 2009-2010: A Viewer's Guide To The 50 Landmark Movies Added To The National Film Registry In 2009–10, Bloomsbury Publishing USA, 2011, {{ISBN|1441120025}} Pages 131-134 [https://books.google.com/books?id=4GNRD_icEmkC]
+
+{{Robert Altman}}
+{{Authority control}}
+
+{{DEFAULTSORT:Mccabe and Mrs. Miller}}
+[[Category:1971 films]]
+[[Category:1971 Western (genre) films]]
+[[Category:1971 American films]]
+[[Category:1971 English-language films]]
+[[Category:American films about gambling]]
+[[Category:American Western (genre) films]]
+[[Category:Films based on American novels]]
+[[Category:Films directed by Robert Altman]]
+[[Category:Films about prostitution in the United States]]
+[[Category:Films set during snowstorms]]
+[[Category:Films set in 1902]]
+[[Category:Films set in Washington (state)]]
+[[Category:Films shot in Vancouver]]
+[[Category:Revisionist Western (genre) films]]
+[[Category:United States National Film Registry films inducted in 2010]]
+[[Category:Warner Bros. films]]
+[[Category:English-language Western (genre) films]]

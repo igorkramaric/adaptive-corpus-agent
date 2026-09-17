@@ -1,0 +1,462 @@
+{{short description|1978 concert film directed by Martin Scorsese}}
+{{about|the rock concert and film|corresponding live album|The Last Waltz (soundtrack)|other uses|The Last Waltz (disambiguation)}}
+{{Use American English|date=January 2025}}
+{{Use mdy dates|date=April 2019}}
+{{More citations needed|date=January 2022}}
+{{Infobox film
+| name = The Last Waltz
+| image = LastWaltzMoviePoster.jpg
+| alt = A poster with the Band standing in silhouette, surrounded by extensive credits of the guest musicians and an elaborate logo
+| caption = Original theatrical release poster
+| director = [[Martin Scorsese]]
+| producer = {{plainlist|
+* [[Robbie Robertson]]
+* [[Jonathan Taplin]]
+* [[Bill Graham (promoter)|Bill Graham]]
+}}
+| starring = {{plainlist|
+* [[Rick Danko]]
+* [[Levon Helm]]
+* [[Garth Hudson]]
+* [[Richard Manuel]]
+* [[Robbie Robertson]]
+* [[Eric Clapton]]
+* [[Neil Diamond]]
+* [[Bob Dylan]]
+* [[Emmylou Harris]]
+* [[Joni Mitchell]]
+* [[Van Morrison]]
+* [[The Staples]]
+* [[Dr. John]]
+* [[Muddy Waters]]
+* [[Paul Butterfield]]
+* [[Ronnie Hawkins]]
+* [[Ringo Starr]]
+* [[Ron Wood]]
+* [[Neil Young]]
+}}
+| music = [[The Band]]<br />(with special guests)
+| cinematography = [[Michael Chapman (cinematographer)|Michael Chapman]]
+| editing = {{plainlist|
+* Jan Roblee
+* Yeu-Bun Yee
+}}
+| distributor = [[United Artists]]
+| released = {{Film date|1978|04|26}}
+| runtime = 116 minutes<!--Theatrical runtime: 116:39--><ref>{{cite web |url=http://www.bbfc.co.uk/releases/last-waltz-1970-2 |archive-url=https://web.archive.org/web/20161126003017/http://www.bbfc.co.uk/releases/last-waltz-1970-2 |url-status=dead |archive-date=November 26, 2016 |title=''The Last Waltz'' (U) |publisher=[[British Board of Film Classification]] |date=May 9, 1978 |access-date=November 25, 2016}}</ref>
+| country = United States
+| language = English
+| gross = $340,687 (original release)
+}}
+
+'''''The Last Waltz''''' was a [[rock concert|concert]] by the Canadian-American rock group [[the Band]], held on American [[Thanksgiving (United States)|Thanksgiving Day]], November 25, 1976, at [[Winterland Ballroom]] in [[San Francisco]]. ''The Last Waltz'' was advertised as the Band's "farewell concert appearance",<ref name="Poster">Concert poster on the first page of the 2002 album booklet and in the DVD photo gallery states: "The Band in their farewell concert appearance."</ref> and the concert had the Band joined by more than a dozen special guests, including their previous employers [[Ronnie Hawkins]] and [[Bob Dylan]], as well as [[Paul Butterfield]], [[Bobby Charles]], [[Eric Clapton]], [[Neil Diamond]], [[Emmylou Harris]], [[Dr. John]], [[Joni Mitchell]], [[Van Morrison]], [[the Staple Singers]], [[Ringo Starr]], [[Muddy Waters]], [[Ronnie Wood]], and [[Neil Young]]. The musical director for the concert was the Band's original record producer, [[John Simon (record producer)|John Simon]].
+
+The concert was produced and managed by [[Bill Graham (promoter)|Bill Graham]] and was filmed by director [[Martin Scorsese]], who made it into a [[Documentary film|documentary]] of the same title, released in 1978. [[Jonathan Taplin]], who was the Band's tour manager from 1969 to 1972 and later produced Scorsese's film ''[[Mean Streets]]'', suggested that Scorsese would be the ideal director for the project, and Rock Brynner introduced [[Robbie Robertson]] to Scorsese. Taplin served as executive producer. The film features concert performances, intermittent song renditions shot on a studio soundstage, and interviews by Scorsese with members of the Band. The soundtrack and DVD were later released.
+
+''The Last Waltz'' is hailed as one of the greatest documentary [[concert film]]s ever made, second only to ''[[Stop Making Sense]]''. In 2019, the film was selected by the [[Library of Congress]] for preservation in the United States [[National Film Registry]] for being "culturally, historically, or aesthetically significant".<ref name="Chow">{{cite magazine |last=Chow |first=Andrew R. |date=December 11, 2019 |title=See the 25 New Additions to the National Film Registry, From Purple Rain to Clerks |url=https://time.com/5747503/national-film-registry-2019-additions/ |magazine=Time |location=New York, NY |access-date=December 11, 2019}}</ref><ref>{{Cite web |title=Women Rule 2019 National Film Registry |url=https://www.loc.gov/item/prn-19-116/women-rule-2019-national-film-registry/2019-12-11/|access-date=2020-11-23 |publisher=Library of Congress}}</ref><ref>{{Cite web |title=Complete National Film Registry Listing |url=https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/|access-date=2020-11-23|publisher=Library of Congress}}</ref>
+
+==Plot==
+Beginning with a [[title card]] saying, "This film should be played loud!" the [[concert film|concert documentary]] covers the Band's influences and career. The group consisted of Rick Danko on bass, violin, and vocals, Levon Helm on drums, mandolin, and vocals, Garth Hudson on keyboards, saxophone and accordion, songwriter Richard Manuel on keyboards, drums, percussion and vocals, and primary songwriter Robbie Robertson on guitar and vocals.
+
+[[File:The Last Waltz.jpg|thumb|alt=The Band standing onstage, encircling Dylan around a microphone|The Band, with Bob Dylan and guests, during "I Shall Be Released"]]
+Various other artists perform with the Band: Muddy Waters, Paul Butterfield, Neil Young, Joni Mitchell, Van Morrison, Dr. John, Neil Diamond, and Eric Clapton. Genres covered include [[blues]], [[rock and roll]], [[New Orleans Rhythm and Blues|New Orleans R&B]], [[Tin Pan Alley]] [[pop music|pop]], [[folk music|folk]], and [[rock music|rock]]. Further genres are explored in segments filmed later on a [[sound stage]] with Emmylou Harris ([[country music|country]]) and [[the Staple Singers]] ([[soul music|soul]] and [[gospel music|gospel]]).
+
+The film begins with the Band performing the last song of the evening, their [[cover version]] of the [[Marvin Gaye]] hit "[[Baby Don't You Do It|Don't Do It]]", as an [[encore (concert)|encore]]. The film then [[Flashback (narrative)|flashes back]] to the beginning of the concert, and follows it more or less chronologically. The Band is backed by a large [[horn section]] and performs many of its hit songs, including "[[Up on Cripple Creek]]", "[[Stage Fright (The Band song)|Stage Fright]]", and "[[The Night They Drove Old Dixie Down]]".
+
+The live songs are interspersed with studio segments and interviews conducted by director Martin Scorsese in which the Band's members reminisce about the group's history. Robertson talks about Hudson joining the band on the condition that the other members pay him $10 a week each for music lessons. The [[music education|classically trained]] Hudson could then tell his parents that he was a music teacher instead of merely a rock-and-roll musician. Robertson also describes the surreal experience of playing in a burnt-out [[nightclub]] owned by [[Jack Ruby]].
+
+Manuel recalls that some of the early names for the Band included "The Honkies", and "The Crackers". Because they were simply referred to as "the band" by Dylan and their friends and neighbors in [[Woodstock, New York]] where they were Dylan's backing band, they figured that was just what they would call themselves.
+
+Danko is seen giving Scorsese a tour of the Band's [[Shangri-La (recording studio)|Shangri-La studio]], and he plays a recording of "Sip the Wine", a track from his then-forthcoming 1977 solo album ''[[Rick Danko (album)|Rick Danko]]''.
+
+A recurring theme brought up in the interviews with Robertson is that the concert marks an end of an era for the Band, that after 16 years on the road, the time had come for a change. "That's what ''The Last Waltz'' is - 16 years on the road. The numbers start to scare you," Robertson tells Scorsese. "I mean, I couldn't live with 20 years on the road. I don't think I could even discuss it."<ref>{{citation |date=April 2012 |title=The Last Waltz, directed by Martin Scorsese}}</ref>
+
+==Origins==
+The idea for a farewell concert came about early in 1976 after Richard Manuel was seriously injured in a boating accident. [[Robbie Robertson]] then began giving thought to leaving the road, envisioning the Band becoming a [[Studio band|studio-only band]], similar to [[the Beatles]]' decision to stop playing live shows in 1966.<ref name="Page 17">Fricke, The Last Waltz liner notes, 2001, page 17</ref> He was also concerned about the negative effects of being on the road too long:
+
+{{blockquote|I had become suspicious of the road. Look at what happened to this guy. Look at what happened to ''them''. These people who got crazy when they got on the road. This was not a healthy thing. I was telling the guys in the Band, "I like the music we make together. But I don't want to go out there with it anymore. . . . We're not learning from it. We're not growing from it.<ref name=Graham/>}}
+
+Though the other band members did not agree with Robertson's decision, the concert was set at [[Bill Graham (promoter)|Bill Graham]]'s [[Winterland Ballroom]], where the Band had made its debut as a group in 1969.<ref name = "Pages 25-27">Fricke, The Last Waltz liner notes, 2001, pages 25–27</ref> Originally, the Band was to perform on its own, but then the notion of inviting Ronnie Hawkins and Bob Dylan was hatched and the guest list grew to include other performers. Robertson wanted to invite people who had been a strong influence on their music, people who represented various music styles, including New Orleans rock and roll, English blues, and Chicago blues.<ref name=Graham/> When he called Bill Graham, he said he wanted the concert to be a kind of celebration, the end of a chapter.<ref name=Graham/>
+
+With only six weeks before the planned date, Robertson called director Martin Scorsese, who he knew loved rock music and had worked at the [[Woodstock Festival]], to see if he would direct it as a concert documentary. When he mentioned some of the performers they had lined up, Scorsese reacted quickly:  "''Van Morrison?'' Are you ''kidding?'' I ''have'' to do it. I don't have a choice."<ref name=Graham/> The group promoted the concert by appearing on the [[Saturday Night Live (season 2)|October 30 episode of ''Saturday Night Live'']], where host [[Buck Henry]] introduced them by saying they were about to disband on Thanksgiving. They went into a set of "[[Life Is a Carnival]]" and "[[The Night They Drove Old Dixie Down]]" (which featured a photo montage of the Band throughout their career) both sung by Helm, Danko then sang "[[Stage Fright (The Band song)|Stage Fright]]" and closed out the episode with a cover of "[[Georgia on My Mind#The Hawks/The Band version|Georgia on My Mind]]" with Manuel on lead vocals.
+
+==Concert==
+Promoted and organized by Bill Graham, whose home turf was Winterland and who had a long association with the Band, the concert was an elaborate affair, with over 300 workers.<ref>* [https://sfchronicle.newsbank.com/doc/image/v2%3A142051F45F422A02%40NGPA-CASFC-1567B6712A623610%402443083-15675E4742F20BA3%40165-15675E4742F20BA3%40?search_terms=winterland&text=winterland&content_added=&date_from=1976&date_to=1976&pub%255B0%255D=142051F45F422A02&pdate=1976-10-31] October 31, 1976 [[San Francisco Chronicle]]
+* [https://sfchronicle.newsbank.com/doc/image/v2%3A142051F45F422A02%40NGPA-CASFC-1567F5C086CC52BD%402443109-15675E6DDB6E0EB6%401-15675E6DDB6E0EB6%40?search_terms=winterland&text=winterland&content_added=&date_from=october-1976&date_to=november-1976&pub%255B0%255D=142051F45F422A02&pdate=1976-11-26]  November 26, 1976 [[San Francisco Chronicle]]
+* [https://sfchronicle.newsbank.com/doc/image/v2%3A142051F45F422A02%40NGPA-CASFC-1567F5C638B72C92%402443111-15675E700CC28699%4024-15675E700CC28699%40?search_terms=winterland&text=winterland&content_added=&date_from=october-1976&date_to=november-1976&pub%255B0%255D=142051F45F422A02&page=1&pdate=1976-11-28] November 28, 1976 [[San Francisco Chronicle]]
+* [https://sfchronicle.newsbank.com/doc/image/v2%3A142051F45F422A02%40NGPA-CASFC-1567F5BEE01051E6%402443107-15675E6C249C9EA2%4035-15675E6C249C9EA2%40?search_terms=winterland&text=winterland&content_added=&date_from=october-1976&date_to=november-1976&pub%255B0%255D=142051F45F422A02&page=1&pdate=1976-11-24]  November 24, 1976 [[San Francisco Chronicle]]
+* [https://sfchronicle.newsbank.com/doc/image/v2%3A142051F45F422A02%40NGPA-CASFC-1567F5BEE01051E6%402443107-15675E6B92AAB2E9%401-15675E6B92AAB2E9%40?search_terms=winterland&text=winterland&content_added=&date_from=october-1976&date_to=november-1976&pub%255B0%255D=142051F45F422A02&page=2&pdate=1976-11-24] November 24, 1976 [[San Francisco Chronicle]]
+* [https://sfchronicle.newsbank.com/search?text=winterland+waltz&content_added=&date_from=october-1976&date_to=november-1976&pub%5B0%5D=142051F45F422A02]
+</ref> Starting at 5:00&nbsp;pm, the audience of 5,000 was served [[turkey dinner]]s.<ref>{{Cite web | title=The funny business / Punch Line celebrates 25 years of ground-breaking comedy, big-name stars and really bad bathrooms - SFGate | url=https://www.sfgate.com/entertainment/article/The-funny-business-Punch-Line-celebrates-25-2554395.php | archive-url=https://web.archive.org/web/20140419012220/http://www.sfgate.com/entertainment/article/The-funny-business-Punch-Line-celebrates-25-2554395.php | access-date=2025-09-01 | archive-date=2014-04-19}}</ref> There was [[ballroom dancing]], with music by the Berkeley Promenade Orchestra. Poets [[Lawrence Ferlinghetti]], [[Lenore Kandel]], [[Diane Di Prima|Diane di Prima]], [[Michael McClure]], [[Robert Duncan (poet)|Robert Duncan]], and Freewheelin' Frank<ref>
+*https://diggersdocs.org/tag/freewheelin-frank/
+*https://www.emptymirrorbooks.com/keenan/b1966-2.html
+*https://www.krabarchive.com/pdf/freewheelin-frank-evergreen-48-aug-1967.pdf
+*https://www.nickharvilllibraries.com/store/p1481/Freewheelin_Frank,_Secretary_of_the_Angels,_Signed.html
+</ref> gave readings.<ref name=Graham/>
+
+[[File:Levon Helm with drums.jpg|alt=Helm behind a drum kit|thumb|The Band's drummer and vocalist Levon Helm]]
+The Band started its concert at around 9:00&nbsp;pm, opening with "Up on Cripple Creek". This was followed by eleven more of the Band's most popular songs, including "[[The Shape I'm In (The Band song)|The Shape I'm In]]", "[[This Wheel's on Fire (song)|This Wheel's on Fire]]", and "The Night They Drove Old Dixie Down". They were backed by a large horn section with charts arranged by [[Allen Toussaint]] and other musicians.
+
+They were then joined by a succession of guest artists, starting with Ronnie Hawkins. As the Hawks, the Band served as Hawkins' backing band in the early 1960s. Dr. John took a seat at the piano for his signature song, "Such a Night". He then switched to guitar and joined [[Bobby Charles]] on "Down South in New Orleans".
+
+A [[blues]] set was next with harmonica player Paul Butterfield, Muddy Waters, Waters touring guitar player [[Bob Margolin]],  pianist [[Pinetop Perkins]], and Eric Clapton. As Clapton was taking his first solo on "[[Further on Up the Road]]", his guitar strap came loose and Robertson picked up the solo without missing a beat.
+
+Neil Young followed, singing "[[Helpless (Crosby, Stills, Nash & Young song)|Helpless]]" with backing vocals by Joni Mitchell, who remained off stage. According to Robertson's commentary on ''The Last Waltz'' DVD, this was so her later appearance in the show would have more of an impact. Mitchell came on after Young and sang three songs, two with the backing of Dr. John on [[conga]]s.
+
+Neil Diamond was next, introducing his "Dry Your Eyes" by saying, "I'm only gonna do one song, but I'm gonna do it good." Robertson had produced Diamond's album ''[[Beautiful Noise]]'' the same year and co-wrote "Dry Your Eyes", which during the concert he hailed as a "great song".<ref>{{cite web |url=https://www.rollingstone.com/music/news/neil-diamond-rock-and-roll-hall-of-fame-inductee-says-he-feels-very-lucky-20101214 |title=Neil Diamond, Rock and Roll Hall of Fame Inductee, Says He Feels 'Very Lucky' &#124; Music News |publisher=Rolling Stone |date=December 14, 2010 |access-date=September 15, 2013}}</ref>
+
+Van Morrison then performed two songs, a special arrangement of "[[Too Ra Loo Ra Loo Ral|Tura Lura Lural (That's an Irish Lullaby)]]" as a duet with Richard Manuel and his own show-stopper, "[[Caravan (Van Morrison song)|Caravan]]".
+
+[[File:Muddy Waters.jpg|alt=Waters on stage, wearing a suit|thumb|Bluesman Muddy Waters guested with the Band for the concert.]]
+Canadians Young and Mitchell were then invited back out to help the Band perform "[[Acadian Driftwood]]", an ode to the [[Acadians]] of Canadian history. The Band then performed a short set of some more of its songs before Bob Dylan came on stage to lead his former backing band through four songs.
+
+The Band and all its guests, with the addition of Ringo Starr on drums and Ronnie Wood on guitar, then sang "I Shall Be Released" as a closing number. Dylan, who wrote the song, and Manuel, whose falsetto rendition had made the song famous on ''[[Music from Big Pink]]'', shared lead vocals, although Manuel cannot be clearly seen in the film and switched between his normal and falsetto voices between verses.
+
+Two loose [[jam session]]s then formed. "Jam #1" featured the Band minus Richard Manuel playing with Neil Young, Ronnie Wood, and Eric Clapton on guitar, Dr. John on piano, Paul Butterfield on harmonica, and Ringo Starr on drums. It was followed by "Jam #2" with the same personnel minus Robertson and Danko. [[Stephen Stills]], who showed up late, took a guitar solo and [[Carl Radle]] joined on bass.
+
+The Band then came out at around 2:15 am to perform an encore, "[[Baby Don't You Do It|Don't Do It]]". It was the last time the group performed under the name "the Band" with its classic lineup. The five joined on stage at a Rick Danko concert in 1978. The Band reformed without Robertson in 1980 and headlined at The Roxy in Los Angeles with Scottish group [[Blue (Scottish band)|Blue]] supporting, guests were Dr. John and [[Joe Cocker]]. Rick Danko later performed at various Los Angeles venues along with Blue, and at his invitation, they recorded their ''LA Sessions'' album at Shangri-La Studios.
+
+==Film production==
+===Concert filming===
+Robertson initially wanted to record the concert on [[16 mm film|16&nbsp;mm film]].<ref name = "Revisited">{{cite video |first=Martin |last=Scorsese |author-link=Martin Scorsese |title=The Last Waltz Revisited |medium=DVD featurette |publisher=MGM/United Artists |date=2002}}</ref> He recruited [[Martin Scorsese]] to direct based on his use of music in ''[[Mean Streets]]''. Under Scorsese, the film grew into a full-scale studio production with seven [[35mm movie film|35&nbsp;mm]] cameras.
+
+The cameras were operated by several cinematographers: [[Michael Chapman (cinematographer)|Michael Chapman]] (''[[Raging Bull]]''), [[László Kovács (cinematographer)|László Kovács]] (''[[Easy Rider]]'', ''[[Five Easy Pieces]]''), [[Vilmos Zsigmond]] (''[[Close Encounters of the Third Kind]]''), [[David Myers (cinematographer)|David Myers]] (''[[THX 1138]]''), [[Bobby Byrne (cinematographer)|Bobby Byrne]] (''[[Smokey and the Bandit]]''), [[Michael W. Watkins|Michael Watkins]], and [[Hiro Narita]].<ref name="Maslin" /><ref>{{cite web|url=https://www.artdigiland.com/blog/2020/10/15/hitro/narita/english|title=A Cinematographer Career: Conversation with Hiro Narita, ASC|last=Guida|first=Gerry|date=October 17, 2020|website=Artdigiland|access-date=February 2, 2024}}</ref> The [[Staging (theatre)|stage]] and [[lighting]] were designed by [[Boris Leven]], who had been the production designer on such [[musical film]]s as ''[[West Side Story (1961 film)|West Side Story]]'' and ''[[The Sound of Music (film)|The Sound of Music]]''. With [[Bill Graham (promoter)|Bill Graham]]'s assistance, the set from the [[San Francisco Opera]]'s production of ''[[La traviata]]'' was rented as a [[Theatrical scenery|backdrop]] for the stage. Crystal [[chandelier]]s were also hung over the stage.
+
+John Simon, who ran the rehearsals for the show, would give Scorsese details as to who sang what and who soloed when for each song. Scorsese meticulously [[storyboard]]ed the songs, setting up lighting and camera cues to fit the lyrics of the songs. But despite his planning, in the rigors of the live concert setting, with the loud rock music and the hours spent filming the show, there were unscripted film reloads and camera malfunctions. It was not possible for all songs to be covered. At one point, all the cameras, except László Kovács', were shut down for a scheduled film reload as [[Muddy Waters]] was to perform "[[Mannish Boy]]".<ref name="Revisited" /> Kovács, frustrated by Scorsese's constant instructions, had removed his headset earlier in the evening and had not heard the orders to stop filming.<ref name = "Page 49">Fricke, The Last Waltz liner notes, 2001, page 49</ref> As Scorsese frantically tried to get other cameras up, Kovács was already rolling and able to capture the [[Cultural icon|iconic]] song by the blues legend. "It was just luck," Scorsese recalled in the [[DVD documentary]], ''The Last Waltz Revisited''.<ref name="Revisited"/>
+
+Notably omitted from the film is [[Stephen Stills]], who only performed in a jam session. Also omitted were performances by poets Lenore Kandel, Robert Duncan, Freewheelin' Frank Reynolds, [[Emmett Grogan]], [[Diane DiPrima]] and Sweet William. Both jam sessions were omitted from the film entirely.
+
+=== Unexpected negotiations with Dylan ===
+[[File:Bob Dylan and The Band - 1974.jpg|alt=The Band and Dylan onstage performing|thumb|Dylan and the Band, 1974]]
+While Bob Dylan had agreed to perform at the concert, which was being filmed, he decided during the intermission that he did not want his own performance filmed after all. He feared it might detract from his film ''[[Renaldo and Clara]]'', which he directed during the [[Rolling Thunder Revue]] tour, which ended months earlier.<ref name = "Page 53">Fricke, The Last Waltz liner notes, 2001, page 53</ref> However, [[Warner Bros.]] had agreed to finance ''Last Waltz'' only if Dylan would appear in it.
+
+Levon Helm said that Scorsese "went nuts" upon hearing that Dylan changed his mind, while "Robbie became totally pale."<ref name=Helm/> More than a million dollars would have been lost without Dylan's performance in the film, said Helm.<ref name=Helm/> [[Jonathan Taplin]], the Band's manager and producer of the film, was also beside himself, knowing that he had no influence over Dylan. He, along with Robertson and Scorsese, then went to Graham: "Bill, you're going to have to go and talk to Bob."<ref name=Graham/> They knew that Graham had worked with Dylan before, such as during Graham's [[SNACK Benefit Concert]] a year earlier. They wanted Graham to explain to Dylan how dire the situation was, said Helm.<ref name=Helm/>
+
+As Graham walked toward Dylan's dressing room, he tried to reassure them, "Don't worry, I'm gonna make it happen."<ref name=Helm/> As they waited, there were frantic backstage negotiations between Graham and Dylan, recalls Helm:<ref name = "SFgate">{{cite news |last=Selvin |first=Joel |author-link=Joel Selvin |title=The day the music lived |publisher=San Francisco Chronicle |date=April 22, 2002 |url=http://www.sfgate.com/default/article/The-day-the-music-lived-Rereleased-Last-Waltz-2857293.php  | access-date = January 6, 2013}}</ref>
+
+{{blockquote|Man, they were all biting their nails. I think Bill really pleaded with Bob for us, for the sake of the history of it all. He was in there for a couple of minutes, but it seemed like an hour. No one could believe this. With about five minutes left, word came down that the last two songs in Bob's part of the show could be filmed, and only the last two. Bill Graham saved their asses that night.<ref name=Helm/><ref>[https://www.mentalfloss.com/article/79035/16-loud-facts-about-last-waltz "8. Bob Dylan Attempted to Back Out at the Last Minute"] ''Mental Floss'', April 27, 2016</ref>}}
+
+Robertson also assured Dylan that the concert film's release would be delayed until after his film.<ref name=Graham/> Taplin later said that "Bill did the greatest thing that night. In a sense, he really saved the day for us."<ref name=Graham/>
+
+At one point during Dylan's performance, Robertson states that Lou Kemp, a close friend of Dylan, said "We're not filming this." And Bill just said, "Get out of here, or I'll kill you."<ref name = "Page 53"/> Graham told him "This is ''history'', don't mess with it!" Kemp backed off.<ref name=Graham/> To add to the confusion, Scorsese said that when Dylan got on stage, the sound was so loud he did not know what to shoot: "Fortunately, we got our cues right and we shot the two songs that were used in the film."<ref>''Scorsese on Scorsese'', ed. Ian Christie, p.73; Faber & Faber, 1989</ref>
+
+According to Kemp, "More or less, Bob got his way. I think they shot a little more than he wanted but they didn't shoot as much as ''they'' wanted. As it ended up, everybody came out whole.<ref name=Graham>Graham, Bill; Greenfield, Robert."Bill Graham Presents", Bantam Doubleday (1992) pp. 370–373 {{ISBN|0306813491}}</ref> Robertson was also satisfied:
+{{blockquote|Oh, we'll go through all this bullshit and in the end, we'll shoot it. I knew the game very well. Thank God for Bill Graham. In the end, it ''was'' shot. And it looked staggering. He looked amazing in the film, Bobby Dylan. Almost like a Christ figure. A Christ in a white hat. I mean, what ''more'' could you ask for?<ref name=Graham/>}}
+
+===Drug use===
+[[File:Neil Young in Austin, 1976.jpg|alt=Young standing before a microphone|thumb|Guest Neil Young at a 1976 concert in the United States.]]
+Scorsese has said he was using [[cocaine]] heavily during this period.<ref name = "Ross">{{cite news |last=Ross |first=Peter |title=Wise Guy |publisher=Sunday Herald |date=January 9, 2005 |url=http://www.sundayherald.com/47068 | access-date = January 7, 2007 |archive-url = https://web.archive.org/web/20060126090130/http://www.sundayherald.com/47068 |archive-date = January 26, 2006}}</ref> Drugs were present in large quantities during the concert.<ref name="SFgate"/> During [[post-production]] Neil Young's manager insisted that a large blob of cocaine on the guitarist's nose be removed with special effects. Scorsese reportedly pushed back, defending the cocaine's appearance as "rock & roll." When Young's management insisted, the post-production team created a special effect—known in-house as “the [[Traveling matte|traveling]] booger matte.” This [[Rotoscoping|rotoscoped]] matte hovered over Young's face for the duration of his appearance on-screen, obscuring the cocaine blob that clung to his nose.<ref>{{Cite web |last=Stanton |first=Chris |date=2021-01-05 |title=I Think About This Legendary Neil Young Story a Lot |url=https://www.thecut.com/2021/01/i-think-about-this-legendary-neil-young-story-a-lot.html |access-date=2024-03-29 |website=The Cut |language=en}}</ref><ref name="SFgate"/><ref name = "Lawson">{{cite news |last=Lawson |first=Terry |title='The Last Waltz' rekindles Band fervor |publisher=Detroit Free Press |date=April 26, 2002 |url=http://ae.freep.com/entertainment/ui/michigan/movie.html?id=61794&reviewId=8681  | access-date = January 8, 2007 |archive-url=https://web.archive.org/web/20030825071615/http://ae.freep.com/entertainment/ui/michigan/movie.html?id=61794&reviewId=8681 |archive-date=August 25, 2003}}</ref>
+
+===Post-concert production===
+Following the concert, Scorsese filmed for several days on an [[Metro-Goldwyn-Mayer|MGM]] studio soundstage, with the Band, [[the Staple Singers]] and [[Emmylou Harris]]. The Band's performance of "[[The Weight]]" with the Staple Singers was included in the film instead of the concert version. The Band and Harris performed "Evangeline", which was also included in the film. Interviews with group members were conducted by Scorsese at the Band's Shangri-La Studio in [[Malibu, California]]. Additionally, Robertson composed "The Last Waltz Suite", parts of which were used as a [[film score]]. Finally, according to musical director John Simon, during post-production, the live recording was altered to clean up "playing mistakes, out-of-tune singing, bad horn-balance in the remote truck. Only Levon's part was retained in its entirety."<ref>{{cite web |last=DeRiso |first=Nick |title=Something Else! Interview: John Simon on the Band, fixing the ''Last Waltz'' and taking credit |url=http://somethingelsereviews.com/2014/01/29/something-else-interview-the-band-producer-john-simon/ |work=Something Else!|date=January 29, 2014 |access-date=January 30, 2014}}</ref>
+
+Due to Scorsese's commitments on ''[[New York, New York (1977 film)|New York, New York]]'' and another documentary, ''[[American Boy: A Profile of Steven Prince]]'', the film's release was delayed until 1978.
+
+During the editing process, Scorsese and Robertson became friends, and frequently collaborated on further projects, with Robertson acting as music producer and consultant on ''[[Raging Bull]]'', ''[[The King of Comedy (film)|The King of Comedy]]'', ''[[The Color of Money]]'', ''[[Casino (1995 film)|Casino]]'', ''[[Gangs of New York]]'', ''[[The Departed]],'' ''[[Shutter Island (film)|Shutter Island]], [[The Wolf of Wall Street (2013 film)|The Wolf of Wall Street]], [[Silence (2016 film)|Silence]], [[The Irishman]]'' and ''[[Killers of the Flower Moon (soundtrack)|Killers of the Flower Moon]]''.<ref>"Robbie Robertson Regrets Nothing". ''Rolling Stone''. Issue 1128. April 14, 2011</ref><ref name=":1">{{Cite web |title=Robbie Robertson |url=https://www.rottentomatoes.com/celebrity/robbie_robertson |access-date=2023-08-10 |website=Rotten Tomatoes |language=en}}</ref>
+
+==Reception==
+
+===Critical reception===
+{{quote box | align = right| width = 25em | bgcolor = MistyRose | quote = More than being a collection of impressively filmed and virtuosically mixed 'live' songs, "The Last Waltz" ranks as probably the finest record of a rock concert ever put on film.| source = ''Hartford Courant''<ref>"Scorsese's 'Last Waltz'", ''Hartford Courant'', June 16, 1978</ref>}}
+The film has been hailed critically, listed among the [[List of films considered the best|greatest concert films]]. On [[review aggregator]] [[Rotten Tomatoes]], the film holds an approval rating of 98% based on 50 reviews, with an average rating of 8.60/10. The website's critical consensus reads, "Among one of, if not the best rock movie ever made, ''The Last Waltz'' is a revealing, electrifying view of the classic band at their height."<ref name="Rotten Tomatoes">{{cite web |title=The Last Waltz |url=http://www.rottentomatoes.com/m/last_waltz/?beg=0&int=27&creamcrop_limit=13&page=all |publisher=Rotten Tomatoes |access-date=January 8, 2007}}</ref> ''[[Chicago Tribune]]'' film critic Michael Wilmington calls it "the greatest rock concert movie ever made – and maybe the best rock movie, period".<ref name="Wilmington">{{cite news |last=Wilmington |first=Michael |title=Movie review, 'The Last Waltz' |publisher=Chicago Tribune |url=http://metromix.chicagotribune.com/movies/mmx-16264_lgcy,0,6333653.story |access-date=January 7, 2007 |date=April 18, 2002 |url-status=dead |archive-url=https://web.archive.org/web/20081013140331/http://metromix.chicagotribune.com/movies/mmx-16264_lgcy%2C0%2C6333653.story |archive-date=October 13, 2008}}</ref> Terry Lawson of the ''[[Detroit Free Press]]'' comments that "This is one of the great movie experiences."<ref name="Lawson"/> ''[[Total Film]]'' considers it "the greatest concert film ever shot".<ref name="Total">{{cite web |title=DVD Reviews: The Last Waltz |url=http://www.totalfilm.com/dvd_reviews/the_last_waltz |publisher=Total Film |access-date=January 7, 2007}}</ref> [[Janet Maslin]] of ''[[The New York Times]]'' gave it a negative review, stating that it "articulates so little of the end-of-an-era feeling it hints at ... that it's impossible to view the ''Last Waltz'' as anything but an also-ran."<ref name="Maslin">{{cite news |last=Maslin |first=Janet |author-link=Janet Maslin |title=Scorsese and the Band: Final Fling |url=http://movies2.nytimes.com/mem/movies/review.html?_r=1&title1=&title2=Last%20Waltz%2C%20The%20%28Movie%29&reviewer=JANET%20MASLIN&v_id=28404&pdate=19780426&partner=Rotten%20Tomatoes&oref=slogin |work=The New York Times |date=April 26, 1978 |access-date=January 8, 2007}}</ref> However, ''The New York Times'' in 2003 placed the film on its ''Best 1000 Movies Ever'' list,<ref>[https://web.archive.org/web/20080612032429/https://www.nytimes.com/ref/movies/1000best.html The Best 1,000 Movies Ever Made.] ''[[The New York Times]]'' via [[Internet Archive]]. Published April 29, 2003. Retrieved June 12, 2008.</ref> while ''Rolling Stone'' called it the "Greatest Concert Movie of All Time".<ref>[https://www.rollingstone.com/feature/why-the-bands-the-last-waltz-is-the-greatest-concert-movie-of-all-time-104637/ "Why the Band's 'The Last Waltz' Is the Greatest Concert Movie of All Time"], ''Rolling Stone'', November 25, 2020</ref>
+
+''[[The New Yorker]]'' critic [[Pauline Kael]] wrote that "no American movie [made that year] was as full of the 'joy of making cinema.'"<ref>{{Cite book |last=Kael |first=Pauline |url=https://www.google.com/books/edition/The_Age_of_Movies_Selected_Writings_of_P/tkShTL84MrcC?hl=en&gbpv=1&dq=the+age+of+movies+selected+writings+pauline+kael&printsec=frontcover |title=The Age of Movies: Selected Writings of Pauline Kael: A Library of America Special Publication |date=2011-10-27 |publisher=Library of America |isbn=978-1-59853-171-8 |pages=577 |language=en}}</ref>
+
+Music critic [[Robert Christgau]] gives the soundtrack a "[[Academic grading in North America|B+]]", saying "the movie improves when you can't see it." He praises the [[blues]] numbers by [[Muddy Waters]] and [[Paul Butterfield]], the horn arrangements by [[Allen Toussaint]], and the "blistering if messy" guitar duet by Robertson and [[Eric Clapton]].<ref name="Christgau">{{cite web |last=Christgau |first=Robert |author-link=Robert Christgau |title=Robert Christgau Consumer Guide: The Band |url=http://www.robertchristgau.com/get_artist.php?name=The+Band |access-date=January 7, 2007}}</ref> Film critic [[Roger Ebert]] awarded the film three stars out of a possible four, noting that although "the film is such a revealing document of a time", it also suggested the musicians had reached the end of their careers.<ref>{{cite web |first=Roger |last=Ebert |title=The Last Waltz |url=https://www.rogerebert.com/reviews/the-last-waltz-2002 |work=[[Chicago Sun-Times]] |date=April 19, 2002}}</ref>
+
+===Criticism by Levon Helm===
+[[Levon Helm]], in his 1993 autobiography ''[[This Wheel's on Fire – Levon Helm and the Story of The Band|This Wheel's on Fire]]'', expresses serious reservations about Scorsese's handling of the film, claiming that Scorsese and Robertson (who produced the film) conspired to make the Band look like Robertson's sidemen. He states that Robertson, who is depicted singing powerful backing vocals, was actually singing into a microphone that was turned off throughout most of the concert (a typical practice during their live performances).<ref name=Helm>{{cite book |last1=Helm |first1=Levon |author1-link=Levon Helm |last2=Davis |first2=Stephen |title=[[This Wheel's on Fire – Levon Helm and the Story of The Band|This Wheel's on Fire]] |publisher=A Capella Books |location=Chicago |year=2000 |pages=275–277 |isbn=978-1-55652-405-9}}</ref>
+
+Helm was also dissatisfied with what he regarded as Manuel and Hudson's minimal screen time and he claims most of the band members never received any money for the various home videos, DVDs and soundtracks released by [[Warner Bros.]] after the project.<ref name=Helm/>
+
+===Appreciation by Robbie Robertson===
+{{quote box | align = right| width = 25em | bgcolor = LightCyan | quote = We saluted one another like we had just pulled off one of the best musical celebrations in rock 'n' roll history. It really, really does not get any better than this.| source = Robbie Robertson<ref>Robertson, Robbie. ''Testimony'', Crown Publishing (2016) p. 486 {{ISBN| 9780307889782}}</ref>}}
+Robertson said he was relieved when the concert ended, as he was constantly worried that something would go wrong, as it did when Dylan suddenly backed out of being filmed. To all the people involved, he said "Thank God we got through it."<ref name=Graham/> He recalls that all the cameramen were hugging one another, feeling they had succeeded in capturing a unique rock concert on film.
+
+He also thanked Graham for producing the concert at Winterland, where the Band had its debut in 1969:
+{{blockquote|I remember seeing Bill and I was thinking, "God, you did it, Bill. Well, ''everybody'' did it." But Bill did it. We did it in ''his'' home. Like, "Whose house are we going to shoot at? ''Bill's'' house." Because it ''was'' his house, I felt in my heart like he had really done this thing. . . He was proud of it. and I was proud of him for being proud of it.<ref name=Graham/>}}
+
+==Home video releases==
+For the concert's 25th anniversary in 2002, the film was [[Audio mastering|remastered]] and a new [[Film release|theatrical print]] was made for a limited release to promote the release of the DVD and four-CD box set of the film soundtrack. It opened in San Francisco's [[Castro Theatre]],<ref name="SFgate"/> with the release later expanded to 15 theaters.<ref name="Mojo">{{cite web |title=The Last Waltz (2002) |url=http://www.boxofficemojo.com/movies/?id=lastwaltz02.htm |publisher=Box Office Mojo |access-date=January 7, 2007}}</ref>
+
+The DVD features a [[Audio commentary|commentary track]] by Robertson and Scorsese, a [[featurette]], ''Revisiting The Last Waltz'', and a gallery of images from the concert, the studio filming and the film premiere. A bonus scene is footage of "Jam #2", which is cut short because they had run out of replacement sound synchronizers for the cameras after ten hours of continuous filming.
+
+The original 2002 DVD release was packaged as a "special edition". In addition to the extra features on the disc, the [[Amaray]] case came in a [[Embossing (paper)|foil-embossed]] cardboard sleeve, and inside was an eight-page booklet, featuring a five-page essay by Robertson entitled "The End of a Musical Journey". Also included was a US$5 rebate coupon for the four-CD box set. In 2005, the DVD was re-issued with different artwork and stripped of the outer foil packaging, inner booklet and coupon; the disc's contents remained unchanged.{{Citation needed|date=March 2010}}
+
+In 2006, ''The Last Waltz'' was among the first eight titles released in [[Sony]]'s [[High-definition video|high definition]] [[Blu-ray]] format.<ref name=LastWaltzBluRay>{{cite web |last=Fisher |first=Ken |title=Launch date for Blu-ray; Meet the $40 movie |date=February 28, 2006 |work=[[Ars Technica]] |url=https://arstechnica.com/old/content/2006/02/6282.ars|access-date=March 7, 2011 |publisher=[[Condé Nast Publications|Condé Nast]]}}</ref> The soundtracks on the Blu-ray release consist of an uncompressed 5.1 Linear [[PCM]] track, a very high fidelity format, and a standard Dolby Digital 5.1 track.
+
+On March 29, 2022, [[The Criterion Collection]] released a new 4K digital restoration, supervised and approved by Scorsese, with Dolby Vision HDR and a 5.1 surround DTS-HD Master Audio soundtrack, supervised and approved by Robertson.<ref>{{cite web |date=December 15, 2021 |title=The Last Waltz |url=https://www.criterion.com/films/29460-the-last-waltz}}</ref>
+
+==Albums==
+{{main|The Last Waltz (soundtrack)}}
+The [[The Last Waltz (1978 album)|original soundtrack album]] was a three-LP album released on April 16, 1978 (later as a two-disc CD). It has many songs not in the film, including "Down South in New Orleans" with [[Bobby Charles]] and Dr. John on guitar, "[[Too Ra Loo Ra Loo Ral|Tura Lura Lural (That's an Irish Lullaby)]]" by Van Morrison, "[[Life is a Carnival]]" by the Band, and "I Don't Believe You (She Acts Like We Never Have Met)" by Bob Dylan. [[John Casado]] designed the packaging and logotype trademark.
+
+In 2002, a four-CD [[The Last Waltz (2002 album)|box set]] was released, as was a [[DVD-Audio]] edition. Robbie Robertson produced the album, [[Audio mastering|remastering]] all the songs. The set includes 16 previously unreleased songs from the concert, as well as takes from rehearsals. Among the additions are [[Louis Jordan]]'s "[[Louis Jordan#The Forties|Caldonia]]" by Muddy Waters, the concert version of "[[The Weight]]", "Jam #1" and "Jam #2" in their entirety, and extended sets with Joni Mitchell and Bob Dylan.
+
+The soundtrack recordings underwent post-concert production featuring heavy use of [[overdub]]bing and [[Music sequencer|re-sequencing]]. [[Bootleg recording|Bootleg]] collectors have circulated an original line recording of the concert as a more accurate and complete document of the event.{{Citation needed|date=March 2010}} It includes songs not available in the film or the official album releases, including "[[Georgia on My Mind]]", "[[King Harvest (Has Surely Come)]]", the complete "[[Chest Fever]]" and the live version of "Evangeline".<ref name="Katz">{{cite web |last1=Katz |first1=Jonathan |last2=Warschawski |first2=Dror |title=The 4 audio versions of The Last Waltz |url=http://theband.hiof.no/articles/tlw_katz.html |publisher=[[Østfold University College]] |location=Halden, Norway |access-date=January 7, 2007}}</ref>
+
+==Performances==
+{| class="wikitable sortable"
+|+Performance for ''The Last Waltz''<ref name = "Katz"/>
+|-
+!scope="col"| Song
+!scope="col"| Artist(s)
+!scope="col"| Concert
+!scope="col"| Film
+!scope="col"| 1978 album
+!scope="col"| 2002 album 
+|-
+|scope="row"| {{sort|Up On Cripple Creek|"[[Up on Cripple Creek]]"}}
+| rowspan="6" | The Band || 1 || 3 || colspan="2" | 2 
+|-
+|scope="row"| {{sort|Shape I'm In|"[[The Shape I'm In (The Band song)|The Shape I'm In]]"}}|| 2 || 4 || 14 || 3
+|-
+|scope="row"| {{sort|It Makes No Difference|"[[It Makes No Difference]]"}}|| 3 || 6 || 8 || 4
+|-
+|scope="row"| {{sort|Life Is A Carnival|"[[Life Is a Carnival]]"}}|| 4 || rowspan="4" | — || 19 || 6
+|-
+|scope="row"| {{sort|This Wheel's On Fire|"[[This Wheel's on Fire]]"}}|| 5 || rowspan="3" | — || 10
+|-
+|scope="row"| {{Sort|W. S. Walcott Medicine Show|"[[W.S. Walcott Medicine Show]]"}}|| 6 || 26
+|-
+|scope="row"| {{Sort|Georgia On My Mind|"[[Georgia on My Mind]]"}}
+| The Band with [[John Simon (record producer)|John Simon]] || 7 || —
+|-
+|scope="row"| {{Sort|Ophelia|"[[Ophelia (The Band song)|Ophelia]]"}}
+| rowspan="5" | The Band || 8 || 20 || 16 || 18
+|-
+|scope="row"| {{Sort|King Harvest Has Surely Come|"[[King Harvest (Has Surely Come)]]"}}|| 9 || colspan="3" | — 
+|-
+|scope="row"| {{Sort|Night They Drove Old Dixie Down|"[[The Night They Drove Old Dixie Down]]"}}|| 10 || 12 || 10 || 29
+|-
+|scope="row"| {{Sort|Stage Fright|"[[Stage Fright (The Band song)|Stage Fright]]"}}|| 11 || 10 || 5 || 14
+|-
+|scope="row"| {{Sort|Rag Mama Rag|"[[Rag Mama Rag]]"}}|| 12 || colspan="2" | — || 15
+|-
+|scope="row"| {{Sort|Who Do You Love|"[[Who Do You Love? (Bo Diddley song)|Who Do You Love?]]"}}
+| Ronnie Hawkins || 13 || 5 || 3 || 5
+|-
+|scope="row"| {{Sort|Such a Night|"Such a Night"}}
+| Dr. John || 14 || 8 || 9 || 7
+|-
+|scope="row"| {{Sort|Down South in New Orleans|"Down South in New Orleans"}}
+| [[Bobby Charles]] and Dr. John || 15 || — || 15 || 9
+|-
+|scope="row"| {{Sort|Mystery Train|"[[Mystery Train]]"}}
+| Paul Butterfield || 16 || 15 || colspan="2" | 11 
+|-
+|scope="row"| {{Sort|Caldonia|"[[Caldonia]]"}}
+| rowspan="2" | Muddy Waters with [[Pinetop Perkins]], [[Bob Margolin]] and Paul Butterfield|| 17 || colspan="2" | — || 12
+|-
+|scope="row"| {{Sort|Mannish Boy|"[[Mannish Boy]]"}}|| 18 || 16 || 12 || 13
+|-
+|scope="row"| {{Sort|All Our Past Times|"[[No Reason to Cry|All Our Past Times]]"}}
+| rowspan="2" | Eric Clapton || 19 || colspan="2" | — || 16
+|-
+|scope="row"| {{Sort|Further On Up The Road|"[[Further on Up the Road]]"}}|| 20 || 17 || 13 || 17
+|-
+|scope="row"| {{Sort|Helpless|"[[Helpless (Crosby, Stills, Nash & Young song)|Helpless]]"}}
+| Neil Young with Joni Mitchell || 21 || 9 || 4 || 19
+|-
+|scope="row"| {{Sort|Four Strong Winds|"[[Four Strong Winds]]"}}
+| Neil Young || 22 || colspan="2" | — || 20
+|-
+|scope="row"| {{Sort|Coyote|"[[Coyote (song)|Coyote]]"}}
+| rowspan="3" | Joni Mitchell || 23 || 14 || 6 || 21
+|-
+|scope="row"| {{Sort|Shadows and Light|"[[Shadows and Light (Joni Mitchell album)|Shadows and Light]]"}}|| 24 || colspan="2" rowspan="2" | — || 22
+|-
+|scope="row"| {{Sort|Furry Sings the Blues|"[[Shadows and Light (Joni Mitchell album)|Furry Sings the Blues]]"}}|| 25 || 23
+|-
+|scope="row"| {{Sort|Dry Your Eyes| "[[Beautiful Noise|Dry Your Eyes]]"}}
+| Neil Diamond with Dennis St. John || 26 || 13 || 7 || 25
+|-
+|scope="row"| {{Sort|Tura Lura Lural|"[[Too Ra Loo Ra Loo Ral|Tura Lura Lural (That's an Irish Lullaby)]]"}}
+| Van Morrison with John Simon|| 27 || — || 17 || 27
+|-
+|scope="row"| {{Sort|Caravan|"[[Caravan (Van Morrison song)|Caravan]]"}}
+| Van Morrison || 28 || 21 || 18 || 28
+|-
+|scope="row"| {{Sort|Acadian Driftwood|"[[Acadian Driftwood]]"}}
+| The Band, Neil Young and Joni Mitchell || 29 || colspan="2" rowspan="4" | — || 24
+|-
+|scope="row"| Poem
+| [[Emmett Grogan]] || 30 || rowspan="8" | —
+|-
+|scope="row"| Poem
+| Bill "Sweet William" Fritsch ([[Hells Angels]]) || 31 
+|-
+|scope="row"| {{Sort|Joy|"JOY!"}}
+| [[Lenore Kandel]] || 32 
+|-
+|scope="row"| Introduction to ''[[The Canterbury Tales]]'' in [[Geoffrey Chaucer|Chaucerian]] dialect
+| [[Michael McClure]] || 33 || 7 || rowspan="8" | — 
+|-
+|scope="row"| {{Sort|Get Your Cut Throat Off My Knife|"Get Yer Cut Throat Off My Knife"/"Revolutionary Letter&nbsp;#4"/"The Fire Guardian"}}
+| [[Diane di Prima]] || 34 || rowspan="3" | — 
+|-
+|scope="row"| {{Sort|Transgressing The Real|"Transgressing the Real"}}
+| [[Robert Duncan (poet)|Robert Duncan]] || 35 
+|-
+|scope="row"| Poem
+| "Freewheeling" Frank Reynolds ([[Hells Angels]]) || 36 
+|-
+|scope="row"| {{Sort|Loud Prayer|"Loud Prayer"}}
+| [[Lawrence Ferlinghetti]] || 37 || 22 
+|-
+|scope="row"| {{Sort|Genetic Method|"Genetic Method"/"[[Chest Fever]]"}}
+| The Band || 38 || 19 || 30
+|-
+|scope="row"| {{Sort|Last Waltz Suite Evangeline|"''The Last Waltz'' Suite: Evangeline" (concert version)}}
+| The Band with [[John Simon (record producer)|John Simon]]|| 39 || rowspan="5" | — || —
+|-
+|scope="row"| {{Sort|Weight Concert Version|"[[The Weight]]" (concert version)}}
+| The Band || 40 || 8
+|-
+|scope="row"| {{Sort|Baby Let Me Follow You Down|"[[Baby, Let Me Follow You Down]]"}}
+| rowspan="5" | Bob Dylan || 41 || 20 || 31
+|-
+|scope="row"| {{Sort|Hazel|"[[Hazel (Bob Dylan song)|Hazel]]"}}|| 42 || — || 32
+|-
+|scope="row"| {{Sort|I Don't Believe You|"[[I Don't Believe You (She Acts Like We Never Have Met)]]"}}|| 43 || 21 || 33
+|-
+|scope="row"| {{Sort|Forever Young|"[[Forever Young (Bob Dylan song)|Forever Young]]"}}|| 44 || 23 || 22 || 34
+|-
+|scope="row"| {{Sort|Baby Let Me Follow You Down Reprise|"Baby, Let Me Follow You Down" (reprise)}}|| 45 || 24 || 23 || 35
+|-
+|scope="row"| {{Sort|I Shall Be Released|"[[I Shall Be Released]]"}}
+| Bob Dylan and The Band, with guests (including Ronnie Wood and Ringo Starr) || 46 || 25 || 24 || 36
+|-
+|scope="row"| {{Sort|Jam 1|"Jam #1"}}
+|Neil Young, Ronnie Wood, Eric Clapton, Robbie Robertson, Paul Butterfield, Dr. John, Garth Hudson, Rick Danko, Ringo Starr, and Levon Helm || 47 || colspan="2" rowspan="2" | — || 37
+|-
+|scope="row"| {{Sort|Jam 2|"Jam #2"}}
+|Neil Young, Ronnie Wood, Eric Clapton, [[Stephen Stills]], Paul Butterfield, Dr. John, Garth Hudson, [[Carl Radle]], Ringo Starr and Levon Helm || 48 || 38
+|-
+|scope="row"| {{Sort|Don't You Do It|"[[Baby Don't You Do It|Don't Do It]]"}}
+| rowspan="3" | The Band || 49 || 1 || — || 39
+|-
+|scope="row"| {{Sort|Greensleeves|"[[Greensleeves]]"}}<ref>{{cite web |last=Cesari |first=Luigi |title=The Band Session Discography |url=http://theband.hiof.no/albums/session_discography.html |work=The Band website|access-date=October 12, 2013}}</ref>|| 50 || colspan="2" | — || 40
+|-
+| scope="row"|{{Sort|Theme From The Last Waltz|"Theme from ''The Last Waltz''" (studio)}}<ref name = "Warschawski & Katz">{{cite web |last=Warschawski |first=Dror and Jonathan Katz |title=LP, CD and DVD Versions of the Last Waltz |url=http://theband.hiof.no/articles/tlw_katz.html |work=The Band website|access-date=July 27, 2012}}</ref>|| rowspan="3" | — || 2 || colspan="2" | 1 
+|-
+|scope="row"| {{Sort|Weight Studio|"[[The Weight]]" (studio version)}}
+| The Band and [[The Staple Singers]] || 11 || 29 || 44
+|-
+|scope="row"| {{Sort|Evangeline|"Evangeline" (studio version)}}
+| The Band and [[Emmylou Harris]] || 18 || 27 || 42
+|}
+
+==Performers==
+{{col-begin}}
+{{col-2}}
+
+===The Band===
+*Rick Danko&nbsp;– [[bass guitar]], [[violin|fiddle]], vocals
+*Levon Helm&nbsp;– drums, [[mandolin]], vocals
+*Garth Hudson&nbsp;– organ, piano, accordion, synthesizers, [[soprano saxophone]], [[clavinet]]
+*Richard Manuel&nbsp;– piano, organ, drums, clavinet, [[dobro]], vocals
+*Robbie Robertson&nbsp;– guitar, piano, vocals
+
+===Horn section===
+*[[Rich Cooper]]&nbsp;– trumpet, [[flugelhorn]]
+*[[James Gordon (jazz musician)|James Gordon]]&nbsp;– flute, [[tenor saxophone]], clarinet
+*[[Jerry Hey]]&nbsp;– trumpet, flugelhorn
+*[[Howard Johnson (jazz musician)|Howard Johnson]]&nbsp;– tuba, [[baritone saxophone]], flugelhorn, [[bass clarinet]]
+*[[Charlie Keagle]]&nbsp;– clarinet, flute, saxophone
+*[[Tom Malone (musician)|Tom Malone]]&nbsp;– trombone, [[euphonium]], [[alto flute]]
+*[[Larry Packer]]&nbsp;– [[electric violin]]
+*Horns arranged by [[Henry Glover]], [[Garth Hudson]], [[Howard Johnson (jazz musician)|Howard Johnson]], [[Tom Malone (musician)|Tom Malone]], [[John Simon (record producer)|John Simon]], and [[Allen Toussaint]]
+
+===Other musicians===
+*[[Bob Margolin]]&nbsp;– guitar (Muddy Waters)
+*[[Dennis St. John]]&nbsp;– drums (Neil Diamond)
+*John Simon&nbsp;– piano on "Tura Lura Lural", "Georgia On My Mind", and "''The Last Waltz'' Suite: Evangeline" (concert version)
+{{col-2}}
+
+===Guests===
+*[[Paul Butterfield]]&nbsp;– harmonica, vocals
+*[[Bobby Charles]]&nbsp;– vocals
+*[[Eric Clapton]]&nbsp;– guitar, vocals
+*[[Neil Diamond]]&nbsp;– guitar, vocals
+*[[Dr. John]]&nbsp;– piano, guitar, [[conga]]s, vocals
+*[[Bob Dylan]]&nbsp;– guitar, vocals
+*[[Lawrence Ferlinghetti]]&nbsp;- poet
+*[[Bill Graham (promoter)|Bill Graham]]&nbsp;– [[master of ceremonies]]
+*[[Emmylou Harris]]&nbsp;– acoustic guitar, vocals
+*[[Ronnie Hawkins]]&nbsp;– vocals
+*[[Michael McClure]]&nbsp;– poet
+*[[Joni Mitchell]]&nbsp;– acoustic guitar, vocals
+*[[Van Morrison]]&nbsp;– vocals
+*[[Pinetop Perkins]]&nbsp;– piano, vocals
+*[[Carl Radle]]&nbsp;– bass
+*[[Cleotha Staples]]&nbsp;– backing vocals
+*[[Mavis Staples]]&nbsp;– vocals
+*[[Pops Staples|Roebuck "Pops" Staples]]&nbsp;– guitar, vocals
+*[[Yvonne Staples]]&nbsp;– backing vocals
+*[[Ringo Starr]]&nbsp;– drums
+*[[Stephen Stills]]&nbsp;– guitar
+*[[Muddy Waters]]&nbsp;– vocals
+*[[Ronnie Wood]]&nbsp;– guitar
+*[[Neil Young]]&nbsp;– guitars, harmonica, vocals
+{{col-end}}
+
+==Charts==
+
+{| class="wikitable sortable plainrowheaders"
+|+Chart performance for video releases of ''The Last Waltz''
+|-
+!scope="col"|Chart
+!scope="col"|Peak
+|-
+|scope="row" style="background:#efefef;"|German Music DVD ([[Media-Control-Charts|Media Control]])<ref>{{cite web |url=http://www.austriancharts.at/showitem.asp?interpret=The+Band&titel=The+Last+Waltz+%5BDVD%5D&cat=a |title=The Band – The Last Waltz [DVD] |publisher=Steffen Hung (Hung Medien) |work=[[GfK Entertainment]] |language=de|access-date=August 21, 2015}}</ref>
+| style="text-align:center;"|66
+|-
+|scope="row" style="background:#efefef;"|Swedish Music DVD ([[Sverigetopplistan]])<ref>{{cite web |url=http://www.sverigetopplistan.se/ |title=Sveriges Officiella Topplista |language=sv |publisher=sverigetopplistan.se |work=Sverigetopplistan Chart|access-date=August 21, 2015}} Note: Search for "The Band", then press "Sök" and look for "THE LAST WALTZ", press "VISA" to see the chart positions.</ref>
+| style="text-align:center;"|2
+|-
+|scope="row" style="background:#efefef;"|UK Music Video DVD ([[Official Charts Company|OCC]])<ref>{{cite web |url=http://www.officialcharts.com/charts/music-video-chart/20111009/13/ |title=Official Music Video Chart Top 50 |publisher=officialcharts.com |work=The Official Charts Company|access-date=August 21, 2015}}</ref>
+| style="text-align:center;"|1
+|}
+
+==Certifications==
+{{Certification Table Top|caption=Sales certifications for video releases of ''The Last Waltz''}}
+{{Certification Table Entry|type=video|relyear=2002|certyear=2014|region=United Kingdom|title=The Last Waltz|artist=Various Artists|award=Platinum|number=3|access-date=August 21, 2015|id=7072-1509-5}}
+{{Certification Table Bottom | noshipments=true}}
+
+==Notes==
+{{Cite AV media notes |title=The Last Waltz |first=David |last=Fricke |others=[[The Band]] |date=November 2001  |access-date = 2019-07-07 |url=http://theband.hiof.no/albums/last_waltz.html |type=liner notes |publisher=Warner Bros}}
+
+==References==
+{{reflist|colwidth=30em}}
+
+==External links==
+{{sister project links|display=''The Last Waltz''|d=Q847599|n=no|b=no|v=no|voy=no|s=no|wikt=no|m=no|mw=no|species=no|c=no}}
+*{{official website}}
+*{{rotten-tomatoes|id=last_waltz|title=The Last Waltz}}
+*{{Metacritic film}}
+*{{IMDb title}}
+{{The Band}}
+{{Martin Scorsese}}
+<!--Let's limit the number of artist templates here to just The Band and Scorsese - the principal artists in this work. Many other artists participated in this film and adding templates for all of them is unnecessary and would make this article cumbersome.-->
+
+{{Authority control}}
+
+{{DEFAULTSORT:Last Waltz, The}}
+[[Category:American documentary films]]
+[[Category:Concert films]]
+[[Category:Films directed by Martin Scorsese]]
+[[Category:Films shot in San Francisco]]
+[[Category:Rockumentaries]]
+[[Category:The Band]]
+[[Category:Robbie Robertson]]
+[[Category:United Artists films]]
+[[Category:United States National Film Registry films inducted in 2019]]
+[[Category:1978 English-language films]]
+[[Category:1978 American films]]
+[[Category:1976 in American music]]
+[[Category:1976 in Canadian music]]
+[[Category:Thanksgiving in films]]
+[[Category:1976 in San Francisco]]
+[[Category:English-language documentary films]]
+[[Category:Albums recorded at Winterland Ballroom]]

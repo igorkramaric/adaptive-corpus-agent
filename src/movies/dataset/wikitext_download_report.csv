@@ -1,0 +1,101 @@
+rolling stone rank,year,movie title,Wikipedia page title,Wikipedia URL
+001,1974,The Godfather Part II,The Godfather Part II,https://en.wikipedia.org/wiki/The_Godfather_Part_II
+002,1974,Blazing Saddles,Blazing Saddles,https://en.wikipedia.org/wiki/Blazing_Saddles
+003,1978,Killer of Sheep,Killer of Sheep,https://en.wikipedia.org/wiki/Killer_of_Sheep
+004,1975,Nashville,Nashville (film),https://en.wikipedia.org/wiki/Nashville_(film)
+005,1972,The Godfather,The Godfather,https://en.wikipedia.org/wiki/The_Godfather
+006,1974,Chinatown,Chinatown (1974 film),https://en.wikipedia.org/wiki/Chinatown_(1974_film)
+007,1976,Taxi Driver,Taxi Driver,https://en.wikipedia.org/wiki/Taxi_Driver
+008,1975,Jaws,Jaws (film),https://en.wikipedia.org/wiki/Jaws_(film)
+009,1971,McCabe and Mrs. Miller,McCabe & Mrs. Miller,https://en.wikipedia.org/wiki/McCabe_%26_Mrs._Miller
+010,1974,The Conversation,The Conversation,https://en.wikipedia.org/wiki/The_Conversation
+011,1979,Alien,Alien (film),https://en.wikipedia.org/wiki/Alien_(film)
+012,1976,All the President’s Men,All the President's Men (film),https://en.wikipedia.org/wiki/All_the_President%27s_Men_(film)
+013,1975,Monty Python and the Holy Grail,Monty Python and the Holy Grail,https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail
+014,1977,Eraserhead,Eraserhead,https://en.wikipedia.org/wiki/Eraserhead
+015,1974,Celine and Julie Go Boating,Céline and Julie Go Boating,https://en.wikipedia.org/wiki/C%C3%A9line_and_Julie_Go_Boating
+016,1979,Apocalypse Now,Apocalypse Now,https://en.wikipedia.org/wiki/Apocalypse_Now
+017,1973,The Exorcist,The Exorcist,https://en.wikipedia.org/wiki/The_Exorcist
+018,1973,The Long Goodbye,The Long Goodbye (film),https://en.wikipedia.org/wiki/The_Long_Goodbye_(film)
+019,1979,All That Jazz,All That Jazz (film),https://en.wikipedia.org/wiki/All_That_Jazz_(film)
+020,1975,"Jeanne Dielman, 32 Quai des Commerce","Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles","https://en.wikipedia.org/wiki/Jeanne_Dielman,_23_quai_du_Commerce,_1080_Bruxelles"
+021,1977,Close Encounters of the Third Kind,Close Encounters of the Third Kind,https://en.wikipedia.org/wiki/Close_Encounters_of_the_Third_Kind
+022,1970,The Conformist,The Conformist (1970 film),https://en.wikipedia.org/wiki/The_Conformist_(1970_film)
+023,1978,The Last Waltz,The Last Waltz,https://en.wikipedia.org/wiki/The_Last_Waltz
+024,1973,Touki Bouki,Touki Bouki,https://en.wikipedia.org/wiki/Touki_Bouki
+025,1975,Dog Day Afternoon,Dog Day Afternoon,https://en.wikipedia.org/wiki/Dog_Day_Afternoon
+026,1972,Cabaret,Cabaret (1972 film),https://en.wikipedia.org/wiki/Cabaret_(1972_film)
+027,1977,Star Wars,Star Wars (film),https://en.wikipedia.org/wiki/Star_Wars_(film)
+028,1979,Being There,Being There,https://en.wikipedia.org/wiki/Being_There
+029,1973,Mean Streets,Mean Streets,https://en.wikipedia.org/wiki/Mean_Streets
+030,1971,Two Lane Blacktop,Two-Lane Blacktop,https://en.wikipedia.org/wiki/Two-Lane_Blacktop
+031,1976,The Man Who Fell to Earth,The Man Who Fell to Earth,https://en.wikipedia.org/wiki/The_Man_Who_Fell_to_Earth
+032,1974,The Texas Chainsaw Massacre,The Texas Chain Saw Massacre,https://en.wikipedia.org/wiki/The_Texas_Chain_Saw_Massacre
+033,1973,Scenes From a Marriage,Scenes from a Marriage,https://en.wikipedia.org/wiki/Scenes_from_a_Marriage
+034,1979,Richard Pryor: Live in Concert,Richard Pryor: Live in Concert,https://en.wikipedia.org/wiki/Richard_Pryor:_Live_in_Concert
+035,1972,The Heartbreak Kid,The Heartbreak Kid (1972 film),https://en.wikipedia.org/wiki/The_Heartbreak_Kid_(1972_film)
+036,1970,Gimme Shelter,Gimme Shelter (1970 film),https://en.wikipedia.org/wiki/Gimme_Shelter_(1970_film)
+037,1974,A Woman Under the Influence,A Woman Under the Influence,https://en.wikipedia.org/wiki/A_Woman_Under_the_Influence
+038,1973,Enter the Dragon,Enter the Dragon,https://en.wikipedia.org/wiki/Enter_the_Dragon
+039,1974,The Parallax View,The Parallax View,https://en.wikipedia.org/wiki/The_Parallax_View
+040,1973,Don’t Look Now,Don't Look Now,https://en.wikipedia.org/wiki/Don%27t_Look_Now
+041,1975,One Flew Over the Cuckoo’s Nest,One Flew Over the Cuckoo's Nest (film),https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_(film)
+042,1975,Grey Gardens,Grey Gardens,https://en.wikipedia.org/wiki/Grey_Gardens
+043,1978,Days of Heaven,Days of Heaven,https://en.wikipedia.org/wiki/Days_of_Heaven
+044,1978,Halloween,Halloween (1978 film),https://en.wikipedia.org/wiki/Halloween_(1978_film)
+045,1976,Rocky,Rocky,https://en.wikipedia.org/wiki/Rocky
+046,1975,Shampoo,Shampoo (film),https://en.wikipedia.org/wiki/Shampoo_(film)
+047,1976,Mikey and Nicky,Mikey and Nicky,https://en.wikipedia.org/wiki/Mikey_and_Nicky
+048,1975,Barry Lyndon,Barry Lyndon,https://en.wikipedia.org/wiki/Barry_Lyndon
+049,1979,Stalker,Stalker (1979 film),https://en.wikipedia.org/wiki/Stalker_(1979_film)
+050,1979,Breaking Away,Breaking Away,https://en.wikipedia.org/wiki/Breaking_Away
+051,1973,Coffy,Coffy,https://en.wikipedia.org/wiki/Coffy
+052,1971,Dusty and Sweets McGee,Dusty and Sweets McGee,https://en.wikipedia.org/wiki/Dusty_and_Sweets_McGee
+053,1972,Cries and Whispers,Cries and Whispers,https://en.wikipedia.org/wiki/Cries_and_Whispers
+054,1978,Dawn of the Dead,Dawn of the Dead (1978 film),https://en.wikipedia.org/wiki/Dawn_of_the_Dead_(1978_film)
+055,1971,Sweetsweetback’s Badass Song,Sweet Sweetback's Baadasssss Song,https://en.wikipedia.org/wiki/Sweet_Sweetback%27s_Baadasssss_Song
+056,1971,Carnal Knowledge,Carnal Knowledge (film),https://en.wikipedia.org/wiki/Carnal_Knowledge_(film)
+057,1973,The Friends of Eddie Coyle,The Friends of Eddie Coyle,https://en.wikipedia.org/wiki/The_Friends_of_Eddie_Coyle
+058,1972,The Harder They Come,The Harder They Come,https://en.wikipedia.org/wiki/The_Harder_They_Come
+059,1973,Day for Night,Day for Night,https://en.wikipedia.org/wiki/Day_for_Night
+060,1976,Harlan County USA,"Harlan County, USA","https://en.wikipedia.org/wiki/Harlan_County,_USA"
+061,1973,American Graffitti,American Graffiti,https://en.wikipedia.org/wiki/American_Graffiti
+062,1973,Spirit of the Beehive,The Spirit of the Beehive,https://en.wikipedia.org/wiki/The_Spirit_of_the_Beehive
+063,1974,The Phantom of the Paradise,Phantom of the Paradise,https://en.wikipedia.org/wiki/Phantom_of_the_Paradise
+064,1971,Badlands,Badlands (film),https://en.wikipedia.org/wiki/Badlands_(film)
+065,1970,Woodstock,Woodstock (film),https://en.wikipedia.org/wiki/Woodstock_(film)
+066,1978,National Lampoon’s Animal House,Animal House,https://en.wikipedia.org/wiki/Animal_House
+067,1973,The Wicker Man,The Wicker Man,https://en.wikipedia.org/wiki/The_Wicker_Man
+068,1979,The Life of Brian,Monty Python's Life of Brian,https://en.wikipedia.org/wiki/Monty_Python%27s_Life_of_Brian
+069,1971,Harold and Maude,Harold and Maude,https://en.wikipedia.org/wiki/Harold_and_Maude
+070,1978,The Deer Hunter,The Deer Hunter,https://en.wikipedia.org/wiki/The_Deer_Hunter
+071,1971,Get Carter,Get Carter,https://en.wikipedia.org/wiki/Get_Carter
+072,1977,Slap Shot,Slap Shot,https://en.wikipedia.org/wiki/Slap_Shot
+073,1976,Network,Network (1976 film),https://en.wikipedia.org/wiki/Network_(1976_film)
+074,1971,The Devils,The Devils (film),https://en.wikipedia.org/wiki/The_Devils_(film)
+075,1978,Gates of Heaven,Gates of Heaven,https://en.wikipedia.org/wiki/Gates_of_Heaven
+076,1973,Fantastic Planet,Fantastic Planet,https://en.wikipedia.org/wiki/Fantastic_Planet
+077,1974,The Taking of Pelham One Two Three,The Taking of Pelham One Two Three (1974 film),https://en.wikipedia.org/wiki/The_Taking_of_Pelham_One_Two_Three_(1974_film)
+078,1977,Suspiria,Suspiria,https://en.wikipedia.org/wiki/Suspiria
+079,1971,A Touch of Zen,A Touch of Zen,https://en.wikipedia.org/wiki/A_Touch_of_Zen
+080,1974,Young Frankenstein,Young Frankenstein,https://en.wikipedia.org/wiki/Young_Frankenstein
+081,1972,The Bitter Tears of Petra van Kant,The Bitter Tears of Petra von Kant,https://en.wikipedia.org/wiki/The_Bitter_Tears_of_Petra_von_Kant
+082,1973,Amarcord,Amarcord,https://en.wikipedia.org/wiki/Amarcord
+083,1975,Night Moves,Night Moves (1975 film),https://en.wikipedia.org/wiki/Night_Moves_(1975_film)
+084,1972,The Discreet Charm of the Bourgeoisie,The Discreet Charm of the Bourgeoisie,https://en.wikipedia.org/wiki/The_Discreet_Charm_of_the_Bourgeoisie
+085,1975,The Passenger,The Passenger (1975 film),https://en.wikipedia.org/wiki/The_Passenger_(1975_film)
+086,1973,Pat Garrett & Billy the Kid,Pat Garrett and Billy the Kid,https://en.wikipedia.org/wiki/Pat_Garrett_and_Billy_the_Kid
+087,1976,Small Change,Small Change (film),https://en.wikipedia.org/wiki/Small_Change_(film)
+088,1979,Rock ‘n’ Roll High School,Rock 'n' Roll High School,https://en.wikipedia.org/wiki/Rock_%27n%27_Roll_High_School
+089,1970,Wanda,Wanda (film),https://en.wikipedia.org/wiki/Wanda_(film)
+090,1977,Smokey and the Bandit,Smokey and the Bandit,https://en.wikipedia.org/wiki/Smokey_and_the_Bandit
+091,1976,The Bad News Bears,The Bad News Bears,https://en.wikipedia.org/wiki/The_Bad_News_Bears
+092,1975,Hester Street,Hester Street (film),https://en.wikipedia.org/wiki/Hester_Street_(film)
+093,1977,Annie Hall,Annie Hall,https://en.wikipedia.org/wiki/Annie_Hall
+094,1973,Wattstax,Wattstax,https://en.wikipedia.org/wiki/Wattstax
+095,1971,Vanishing Point,Vanishing Point (1971 film),https://en.wikipedia.org/wiki/Vanishing_Point_(1971_film)
+096,1973,Ganja and Hess,Ganja & Hess,https://en.wikipedia.org/wiki/Ganja_%26_Hess
+097,1973,F for Fake,F for Fake,https://en.wikipedia.org/wiki/F_for_Fake
+098,1975,Cooley High,Cooley High,https://en.wikipedia.org/wiki/Cooley_High
+099,1977,Saturday Night Fever,Saturday Night Fever,https://en.wikipedia.org/wiki/Saturday_Night_Fever
+100,1975,The Rocky Horror Picture Show,The Rocky Horror Picture Show,https://en.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show

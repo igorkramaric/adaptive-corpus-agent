@@ -1,0 +1,107 @@
+{{Short description|1973 Senegalese film}}
+{{Use dmy dates|date=February 2024}}
+{{Infobox film
+| name           = Touki Bouki
+| image          = Touki_Bouki_cover.jpg
+| caption        = 2005 DVD cover
+| director       = [[Djibril Diop Mambéty]]
+| producer       = 
+| writer         = Djibril Diop Mambéty
+| starring       = {{Plainlist|
+* Magaye Niang
+* Mareme Niang
+}}
+| music          = {{Plainlist|
+* [[Josephine Baker]]
+* [[Mado Robin]]
+* [[Aminata Fall]]
+}}
+| cinematography = Pap Samba Sow
+| editing        = {{Plainlist|
+* Siro Asteni
+* Emma Mennenti<ref name="tb1973-r5">{{cite web |url=http://movies.nytimes.com/movie/review?res=9D0CEED61530F936A25751C0A967958260 |title=Movie Review - Touki-Bouki - Review/Film; A Dream Of Escape To Paris |work=[[The New York Times]] |date=1991-02-15 |access-date=2011-01-26}}</ref>
+}}
+| studio         = {{Plainlist|
+* Cinegrit
+* Studio Kankourama
+}}
+| distributor    = World Cinema Foundation
+| released       = {{Film date|1973}}
+| runtime        = 91 minutes
+| country        = Senegal
+| language       = Wolof
+| budget         = $30,000
+}}
+
+'''''Touki Bouki''''' ({{IPA|wo|t̺ukˑi bukˑi|pron}}, [[Wolof language|Wolof]] for '''''The Journey of the Hyena''''') is a 1973 Senegalese [[drama (film and television)|drama film]] written and directed by [[Djibril Diop Mambéty]].<ref name="tb1973-r6">{{cite web |date=25 June 2007 |title=Biography of Djibril DIOP MAMBéTY |url=http://www.africansuccess.org/visuFiche.php?id=57&lang=en |access-date=26 January 2011 |publisher=African Success}}</ref> It was screened at the [[1973 Cannes Film Festival]]<ref name="tb1973-r6" /><ref name="tb1973-r1">{{cite web |title=Festival de Cannes: Touki Bouki |url=http://www.festival-cannes.com/en/archives/ficheFilm/id/846/year/1973.html |access-date=25 January 2011 |work=festival-cannes.com}}</ref> and the [[8th Moscow International Film Festival]].<ref name="Moscow1973">{{cite web |title=8th Moscow International Film Festival (1973) |url=http://www.moscowfilmfestival.ru/miff34/eng/archives/?year=1973 |url-status=dead |archive-url=https://web.archive.org/web/20130116194922/http://www.moscowfilmfestival.ru/miff34/eng/archives/?year=1973 |archive-date=16 January 2013 |access-date=4 January 2013 |work=MIFF}}</ref>
+
+In 2008, ''Touki Bouki'' was restored by the [[World Cinema Foundation]] at the Cineteca di Bologna / L'Immagine Ritrovata Laboratory.<ref name="tb1973-r7">{{cite web |title=World Cinema Foundation » Touki Bouki |url=http://worldcinemafoundation.net/films/touki-bouki/ |access-date=25 January 2011 |publisher=World Cinema Foundation}}</ref> In 2022, it was ranked as the 66th greatest film of all time in the [[The Sight and Sound Greatest Films of All Time 2022|''Sight and Sound'' Critic's Poll]].<ref>{{Cite web |title=The Greatest Films of All Time |url=https://www.bfi.org.uk/sight-and-sound/greatest-films-all-time |access-date=2025-01-28 |website=BFI |language=en}}</ref>
+
+==Plot==
+Mory, a cowherd who rides a motorcycle adorned with a bull-horned skull, meets Anta, a student, in [[Dakar]]. Disillusioned and weary of life in Senegal, they dream of escaping to Paris and devise various schemes to raise money for their journey.
+
+Mory eventually succeeds in stealing money and a large amount of clothing from the home of a wealthy homosexual man while he is showering. With the stolen funds, Anta and Mory purchase tickets for a ship to France. However, their victim alerts the police, who begin to pursue the duo.
+
+As Anta and Mory board the ship at the Port of Dakar, a loudspeaker announcement summons Mory to meet the captain. Upon hearing this, Mory panics, abandons Anta, and flees in search of his bull-horned motorcycle, only to discover that it has been destroyed in a crash that nearly killed the rider who had taken it.
+
+The ship departs with Anta, leaving Mory behind. He sits on the ground next to his hat, staring despondently at the wreckage of his motorcycle.
+
+==Cast==
+* [[Aminata Sow Fall|Aminata Fall]] as Aunt Oumy
+* Ousseynou Diop as Charlie
+* Magaye Niang as Mory
+* Mareme Niang as Anta
+
+==Production==
+Based on his own story and script, [[Djibril Diop Mambéty]] made ''Touki Bouki'' with a budget of $30,000 &ndash; obtained in part from the Senegalese government. Though influenced by [[French New Wave]], ''Touki Bouki'' displays a style all its own. Its camerawork and soundtrack have a frenetic rhythm uncharacteristic of most African films &ndash; known for their often deliberately slow-paced, linearly evolving narratives. However, it has been asserted that the [[jump cut]]s and radical spatial shifts of the film are inspired by African oral traditions.<ref>{{Cite book |last=Russell, 1941- |first=Sharon A. |title=Guide to African cinema |date=1998 |publisher=Greenwood Press |isbn=978-1-4294-7633-1 |location=Westport, Conn. |oclc=55638413}}</ref><ref name=":0">{{Cite journal|last=Snell|first=Heather|date=2014|title=Toward 'a giving and a receiving': teaching Djibril Diop Mambéty's Touki Bouki|url=https://doi.org/10.1080/13696815.2013.849194|journal=Journal of African Cultural Studies|volume=26|issue=2|pages=127–139|doi=10.1080/13696815.2013.849194|s2cid=191339099|issn=1369-6815|url-access=subscription}}</ref> The word "Bouki" in the title refers to a popular folk character, known for causing mischief and cheating his way to what he wants.<ref name=":1">{{Cite journal|last=Wynchank|first=Anny|date=January 1998|title=Touki-Bouki: The New Wave on the cinematic shores of Africa|journal=South African Theatre Journal|language=en-ca|volume=12|issue=1–2|pages=53–72|doi=10.1080/10137548.1998.9687665|issn=1013-7548}}</ref> Through jump cuts, colliding montage, dissonant sonic accompaniment, and the [[Contrast (linguistics)|juxtaposition]] of premodern, pastoral and modern sounds and visual elements, Touki Bouki conveys and grapples with the hybridization of [[Senegal]].<ref>{{Cite web|last=Mambu|first=Djia|title=Touki Bouki: The greatest African film ever?|url=https://www.bbc.com/culture/article/20181105-touki-bouki-the-greatest-african-film-ever|access-date=29 January 2021|website=www.bbc.com|language=en}}</ref>
+
+West African cinema contemporaneous with ''Touki Bouki'' was primarily financed and distributed by the French Ministry of Cooperation's Bureau du Cinema, which ensured that scripts had to conform to cinematographic standards acceptable to the French Government. ''Touki Bouki,'' in contrast, was made without any French financial assistance, allowing [[Djibril Diop Mambéty|Mambéty]] relatively significant autonomy in production of the film. Mambéty's ready adoption of French New Wave techniques was to a degree motivated by meagre financial resources, circumstances similar to those of the film-makers of the early French New Wave.<ref name=":1" /> Narrative and cinematographic techniques associated with the [[Western (genre)|Western]] genre (known for dehumanizing depictions of Native Americans and minorities) were also subversively utilized by [[Djibril Diop Mambéty|Mambéty]] in the production of the film.<ref name=":0" />
+
+During the production of ''Touki Bouki'', [[Djibril Diop Mambéty|Mambéty]] was arrested for participating in anti-racist protests in [[Rome]], and bailed out by lawyers from the [[Italian Communist Party]] after appeals from friends such as [[Bernardo Bertolucci]] and [[Sophia Loren]]. The experience of receiving a request from the Italian Communist Party to compensate them for the legal fees spent in his defence served as an inspiration for a character in his later film, ''[[Hyenas (1992 film)|Hyènes.]]''<ref>{{Cite journal|last=Bakupa-Kanyinda|first=Balufu|date=1998|title=Djibril Diop Mambety. Tribut cinématographique à Colobane|url=http://dx.doi.org/10.3917/presa.158.0173|journal=Présence Africaine|volume=158|issue=2|pages=173–177|doi=10.3917/presa.158.0173|issn=0032-7638|url-access=subscription}}</ref>
+
+==Awards==
+* International Critics Award at [[1973 Cannes Film Festival]]
+* Special Jury Award at 1973 [[8th Moscow International Film Festival|Moscow Film Festival]]<ref name="Moscow1973" />
+* ''Touki Bouki'' ranked #52 in ''[[Empire (magazine)|Empire]]'' magazine's "The 100 Best Films Of World Cinema" in 2010.<ref name="tb1973-r4">{{cite web
+| title = The 100 Best Films Of World Cinema – 52. Touki Bouki
+| url = http://www.empireonline.com/features/100-greatest-world-cinema-films/default.asp?film=52 |archive-url=https://web.archive.org/web/20120207152816/https://www.empireonline.com/features/100-greatest-world-cinema-films/default.asp?film=52 |archive-date=2012-02-07 | url-status=dead 
+| work = Empire 
+}} 
+</ref>
+
+==Home media and restoration==
+In 2005, ''Touki Bouki'' was released on [[DVD]] by [[Kino Video]].
+
+In 2008, the film was restored in [[2K resolution|2K]] by the [[Cineteca di Bologna]]/L'Immagine Ritrovata laboratory, in association with the [[Martin Scorsese]]-founded [[World Cinema Project]].<ref>{{cite web|url=https://www.criterion.com/films/28412-touki-bouki|title=Touki bouki|website=Criterion.com|publisher=[[The Criterion Collection]]|language=en|access-date=21 February 2024}}</ref> In 2013, the restoration of the film was released on DVD and [[Blu-ray]] by [[The Criterion Collection]], as part of the ''Martin Scorsese's World Cinema Project'' box set.<ref>{{cite web|url=https://www.dvdtalk.com/reviews/review/62277|title=Martin Scorsese's World Cinema Project|last=Remer|first=Justin|date=12 December 2013|website=[[DVD Talk]]|access-date=21 February 2024}}</ref> In 2021, the Criterion Collection re-issued the film on DVD and Blu-ray as a standalone release.<ref>{{cite web|url=https://www.dvdtalk.com/reviews/review/74778|title=Touki bouki: Criterion Collection|last=Remer|first=Justin|date=13 May 2021|website=[[DVD Talk]]|access-date=21 February 2024}}</ref>
+
+==Legacy==
+In 2014, British band [[Red Snapper (band)|Red Snapper]] released ''Hyena'', an album inspired by ''Touki Bouki'' and featuring a cover image from the film. <blockquote>"inspired by the band's recent soundtrack for cult 70s Senegalese road movie Touki Bouki, the first independent African film which was recently restored by Martin Scorcese &#91;sic&#93; and which is first and foremost an afro-funk odyssey in itself. Have toured with the film for a year, playing the soundtrack live to audiences across Europe; themes from the score have been developed and extended to form Hyena."<ref>{{cite news |title=Red Snapper – Hyena |url=https://www.discogs.com/release/6282904-Red-Snapper-Hyena |access-date=27 February 2024 |format=Press release sticker on promotional album cover}}</ref></blockquote>[[Beyoncé]] and [[Jay-Z]] referenced the bull-horned motorcycle of ''Touki Bouki'' in the promotional video and poster for their 2018 [[On the Run II Tour]].<ref>{{Cite news |last=Gilbey |first=Ryan |date=2018-06-17 |title=How Beyoncé and Jay-Z put a visionary African film back in the spotlight |url=https://www.theguardian.com/film/2018/jun/17/beyonce-jay-z-put-visionary-film-touki-bouki-africa-spotlight |access-date=2025-07-21 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref><ref>{{Cite news |title=Beyoncé And Jay-Z's "On The Run II" Tour Video Is Inspired By A Classic Senegalese Film |url=https://www.buzzfeednews.com/article/monicamark/beyonce-jay-z-on-the-run-ii-tour-touki-bouki |url-status=live |archive-url=https://web.archive.org/web/20250130111521/https://www.buzzfeednews.com/article/monicamark/beyonce-jay-z-on-the-run-ii-tour-touki-bouki |archive-date=2025-01-30 |access-date=2025-07-21 |work=BuzzFeed News |language=en}}</ref>
+
+==See also==
+* [[Cinema of Senegal]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{cite web |url=http://www.newsreel.org/articles/mambety.htm |title=The Hyena's Last Laugh - A conversation with Djibril Diop Mambety |publisher=California Newsreel |access-date=2011-01-25}}
+* {{cite web |url=http://www.africanfilmny.org/network/news/Rmer.html |title=new wave/old wave |publisher=African Film Festival |access-date=2011-01-26}}
+* {{IMDb title|0070820}}
+* {{rotten-tomatoes|touki-bouki}}
+* {{TCMDb title|511407}}
+* {{RefFCAT|692}}
+* [https://www.criterion.com/current/posts/2988-touki-bouki-mamb-ty-and-modernity ''Touki bouki: Mambéty and Modernity''] an essay by Richard Porton at the [[Criterion Collection]]
+
+{{Djibril Diop Mambéty}}
+
+{{DEFAULTSORT:Touki Bouki}}
+[[Category:1973 films]]
+[[Category:1973 independent films]]
+[[Category:1970s avant-garde and experimental films]]
+[[Category:Senegalese drama films]]
+[[Category:Wolof-language films]]
+[[Category:Films directed by Djibril Diop Mambéty]]
+[[Category:Films shot in Senegal]]
+[[Category:Films set in Senegal]]
+[[Category:African independent films]]
+[[Category:Afrofuturist films]]
