@@ -17,6 +17,10 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
+from movies import views
+
 urlpatterns = [
+    path('', views.playground, name='search-playground'),
+    path('api/search/', views.search, name='movie-search'),
     path('admin/', admin.site.urls),
 ]

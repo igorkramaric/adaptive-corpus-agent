@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movie search</title>
+  <style>
+    body { margin: 0; background: #fff; color: #202124; font: 16px/1.6 Arial, sans-serif; }
+    main { max-width: 860px; margin: 48px auto; padding: 0 24px; }
+    h1 { margin-bottom: 20px; font-size: 28px; font-weight: 500; }
+    form { display: flex; align-items: end; gap: 12px; flex-wrap: wrap; }
+    label { display: block; font-size: 13px; color: #5f6368; }
+    .query { flex: 1; min-width: 220px; }
+    input, button { box-sizing: border-box; height: 44px; border-radius: 6px; font: inherit; }
+    input { width: 100%; padding: 8px 12px; border: 1px solid #dadce0; }
+    input:focus { outline: 2px solid #1a73e8; outline-offset: 1px; }
+    #max-distance { width: 165px; }
+    button { padding: 0 24px; color: white; background: #1a73e8; border: 0; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: wait; }
+    #summary { margin: 22px 0 28px; color: #5f6368; font-size: 14px; }
+    #summary.error { color: #b3261e; }
+    article { margin-bottom: 30px; }
+    .metadata { display: flex; justify-content: space-between; gap: 16px; color: #5f6368; font-size: 13px; }
+    .distance { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    h2 { margin: 2px 0 6px; color: #1a0dab; font-size: 21px; font-weight: 400; }
+    article p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Movie search</h1>
+    <form id="search-form" action="{% url 'movie-search' %}">
+      <label class="query" for="query">Search movie passages
+        <input id="query" name="q" type="search" placeholder="main actors in Jaws" required autofocus>
+      </label>
+      <label for="max-distance">Max cosine distance
+        <input id="max-distance" name="max_distance" type="number" min="0" max="2" step="any" value="{{ default_max_distance }}">
+      </label>
+      <button type="submit">Search</button>
+    </form>
+    <p id="summary" role="status" aria-live="polite">Enter a query to explore movie passages. Lower distance means a closer match.</p>
+    <div id="results" aria-busy="false"></div>
+  </main>
+  <script>
+    const form = document.querySelector('#search-form');
+    const summary = document.querySelector('#summary');
+    const results = document.querySelector('#results');
+    const button = form.querySelector('button');
+
+    function element(tag, text, className) {
+      const node = document.createElement(tag);
+      node.textContent = text;
+      if (className) node.className = className;
+      return node;
+    }
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      button.disabled = true;
+      results.setAttribute('aria-busy', 'true');
+      results.replaceChildren();
+      summary.className = '';
+      summary.textContent = 'Searching… The first search may take longer while the model loads.';
+      const start = performance.now();
+      try {
+        const params = new URLSearchParams(new FormData(form));
+        const response = await fetch(`${form.action}?${params}`, {headers: {'Accept': 'application/json'}});
+        if (!response.headers.get('content-type')?.includes('application/json')) {
+          throw new Error('Search failed. Please check the server and try again.');
+        }
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || 'Search failed. Please try again.');
+        const elapsed = ((performance.now() - start) / 1000).toFixed(2);
+        const limit = data.total_count > data.count ? ` · showing the closest ${data.count}` : '';
+        summary.textContent = `${data.total_count.toLocaleString()} ${data.total_count === 1 ? 'result' : 'results'} (${elapsed} seconds)${limit}`;
+        if (!data.count) {
+          results.append(element('p', 'No passages matched. Try another query or a higher max distance.'));
+        }
+        for (const result of data.results) {
+          const article = document.createElement('article');
+          const metadata = document.createElement('div');
+          metadata.className = 'metadata';
+          metadata.append(
+            element('span', [result.section, result.subsection].filter(Boolean).join(' / ')),
+            element('span', `Cosine distance: ${result.distance.toFixed(4)}`, 'distance')
+          );
+          article.append(metadata, element('h2', `${result.movie.title} (${result.movie.year})`), element('p', result.text));
+          results.append(article);
+        }
+      } catch (error) {
+        summary.className = 'error';
+        summary.textContent = error.message;
+      } finally {
+        button.disabled = false;
+        results.setAttribute('aria-busy', 'false');
+      }
+    });
+  </script>
+</body>
+</html>

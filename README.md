@@ -36,7 +36,23 @@ at zero for each movie. Empty paragraphs are skipped.
 
 Rerunning ingestion updates the movie and replaces its chunks in a transaction.
 Embedding failures leave the movie's previous chunks intact. Movies are unique
-by title and year. No approximate vector index or retrieval is implemented.
+by title and year. No approximate vector index is added.
+
+## Search playground
+
+```bash
+python src/manage.py runserver
+```
+
+Open `http://127.0.0.1:8000/` to search passages without reloading the page.
+The optional max cosine distance defaults to `0.5`; lower distances indicate
+closer matches. Results are strictly below that threshold and sorted by
+distance. The page shows the total number of matches and the closest 100 chunks.
+
+The async JSON endpoint is `/api/search/?q=main+actors+in+Jaws&max_distance=0.5`.
+It returns `total_count`, the returned `count`, and `results`. Query embeddings
+use the ingestion model, loaded once per server process. Inference runs in a
+worker thread. The first search may take longer while the model loads.
 
 Run the tests against PostgreSQL (the connection user must be able to create a
 test database):
