@@ -37,17 +37,21 @@ class MovieAgent:
         self.calls.append(messages)
         if len(self.calls) == 1:
             yield {"messages": messages + [Message(
-                "FOLLOW_UP: Which movie are you asking about?",
+                "Which movie are you asking about?",
                 [{"id": "call-1", "name": "search_movies", "args": {"query": "production problems"}}],
             )]}
             yield {"messages": messages + [Message(
-                "FOLLOW_UP: Which movie are you asking about?",
+                "Which movie are you asking about?",
                 [{"id": "call-1", "name": "search_movies", "args": {"query": "production problems"}}],
             ), Message("[]", name="search_movies", tool_call_id="call-1", status="success", artifact={
                 "structured_content": {"result": []},
-            }), Message("FOLLOW_UP: Which movie are you asking about?")]}
+            }), Message("Which movie are you asking about?")], "structured_response": ask_movie.AgentReply(
+                needs_follow_up=True, text="Which movie are you asking about?",
+            )}
             return
-        yield {"messages": messages + [Message("Agent final answer.")]}
+        yield {"messages": messages + [Message("Agent final answer.")], "structured_response": ask_movie.AgentReply(
+            needs_follow_up=False, text="Agent final answer.",
+        )}
 
 
 class AskMovieTests(SimpleTestCase):
@@ -66,9 +70,10 @@ class AskMovieTests(SimpleTestCase):
         self.assertEqual(answer, "Agent final answer.")
         limit = create_agent.call_args.kwargs["middleware"][0]
         self.assertEqual((limit.tool_name, limit.run_limit, limit.exit_behavior), ("search_movies", 3, "continue"))
+        self.assertIs(create_agent.call_args.kwargs["response_format"], ask_movie.AgentReply)
         self.assertEqual(len(agent.calls), 2)
         self.assertEqual(agent.calls[1][0]["content"], "What went wrong during production?")
-        self.assertEqual(agent.calls[1][1].text, "FOLLOW_UP: Which movie are you asking about?")
+        self.assertEqual(agent.calls[1][1].text, "Which movie are you asking about?")
         self.assertIn({"role": "user", "content": "Jaws"}, agent.calls[1])
         self.assertEqual(output, [
             "Search requested: {'query': 'production problems'}",
