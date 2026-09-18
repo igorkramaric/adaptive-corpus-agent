@@ -23,7 +23,7 @@ def load_encoder():
     # Import and load only when ingesting; tests can supply a small fake encoder.
     from sentence_transformers import SentenceTransformer
 
-    return SentenceTransformer(EMBEDDING_MODEL)
+    return SentenceTransformer(EMBEDDING_MODEL, local_files_only=True)
 
 
 def read_download_report(path):
