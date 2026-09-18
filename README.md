@@ -120,18 +120,23 @@ python -m pip install -r requirements.txt
 python src/manage.py ask_movie "What problems did they have while filming Jaws?"
 ```
 
-Omit the question to use that Jaws example. The command uses `gpt-4.1-mini`
-through LangChain, launches `run_mcp` with the same Python interpreter and
-environment, and discovers its tools through `langchain-mcp-adapters`.
-The model chooses tool calls, receives the retrieved passages, and produces
-the final answer printed by the command. One MCP session stays open for the
-question and closes when finished. PostgreSQL and the ingested corpus must
-already be available; you do not need to start the MCP server separately.
+Omit the question to start a terminal chat. When the corpus needs more context,
+the agent asks one follow-up question and retains the full conversation history.
+Type `exit` or `quit` to leave. The command uses `gpt-4.1-mini` through
+LangChain, launches `run_mcp` with the same Python interpreter and environment,
+and discovers its tools through `langchain-mcp-adapters`. The model chooses tool
+calls, receives the retrieved passages, and produces the final answer printed by
+the command. Each search call is printed while the agent runs. One MCP session
+stays open for the whole terminal conversation and closes when it ends.
+PostgreSQL and the ingested corpus must already be available; you do not need to
+start the MCP server separately.
 
-The question and retrieved passages are sent to OpenAI. This is a single
-question demo with no persistent conversation memory.
+The question and retrieved passages are sent to OpenAI. This is a terminal-only
+demo with no persistent conversation memory.
 The agent is instructed to retry empty or irrelevant searches (up to three
-searches total) and answer only from retrieved evidence. Routine MCP and HTTP
+searches total). LangChain also enforces that per-turn `search_movies` limit;
+an attempted fourth call is returned to the model as a tool-limit message.
+Routine MCP and HTTP
 info logs and model-loading progress bars are suppressed; warnings remain visible.
 
 References: [LangChain MCP adapters](https://github.com/langchain-ai/langchain-mcp-adapters)
