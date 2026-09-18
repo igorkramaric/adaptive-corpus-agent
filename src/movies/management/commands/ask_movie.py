@@ -1,7 +1,7 @@
 import asyncio
 import os
 import sys
-from typing import Literal
+from uuid import uuid4
 
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
@@ -10,6 +10,7 @@ from langchain.agents.middleware import ToolCallLimitMiddleware
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_mcp_adapters.tools import load_mcp_tools
 from langchain_openai import ChatOpenAI
+from llm_costs.usage import LLMUsageCallback
 from pydantic import BaseModel, Field
 
 
@@ -47,6 +48,7 @@ SYSTEM_PROMPT = (
 
 EXIT_COMMANDS = {"exit", "quit"}
 MAX_SEARCHES_PER_TURN = 3
+MODEL_NAME = "gpt-5.4-mini"
 
 MIDDLEWARES = [
     ToolCallLimitMiddleware(
@@ -118,6 +120,7 @@ async def terminal_input():
 
 
 async def ask_movie(question, output=print):
+    session_id = uuid4()
     client = MultiServerMCPClient({
         "movies": {
             "transport": "stdio",
@@ -130,9 +133,9 @@ async def ask_movie(question, output=print):
     # Keep the subprocess (and its embedding model) alive for the conversation.
     async with client.session("movies") as session:
         model = ChatOpenAI(
-            # model="gpt-4.1-mini",
-            model="gpt-5.4-mini",
+            model=MODEL_NAME,
             api_key=settings.OPENAI_API_KEY,
+            callbacks=[LLMUsageCallback(session_id, MODEL_NAME)],
             # model_kwargs={"parallel_tool_calls": False}
         )
         tools = await load_mcp_tools(session)
