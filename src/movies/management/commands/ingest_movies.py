@@ -2,7 +2,7 @@ from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 from django.db import connection
 
-from movies.ingestion import ingest_file, load_encoder, read_download_report
+from movies.dataset_pipeline.ingestion import ingest_file, load_encoder, read_download_report
 
 
 class Command(BaseCommand):

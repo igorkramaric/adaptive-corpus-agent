@@ -2,7 +2,7 @@ from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
 from pydantic import BaseModel
 
-from movies.search import search_chunks
+from movies.retrieval.search import search_chunks
 
 
 mcp = FastMCP("movies", log_level="WARNING")

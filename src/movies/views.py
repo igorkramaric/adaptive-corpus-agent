@@ -2,7 +2,7 @@ from django.http import JsonResponse
 from django.shortcuts import render
 from django.views.decorators.http import require_GET
 
-from movies.search import DEFAULT_MAX_DISTANCE, search_chunks
+from movies.retrieval.search import DEFAULT_MAX_DISTANCE, search_chunks
 
 
 @require_GET
@@ -11,7 +11,7 @@ def playground(request):
 
 
 @require_GET
-async def search(request):
+async def api_search(request):
     try:
         threshold = float(request.GET.get("max_distance") or DEFAULT_MAX_DISTANCE)
     except ValueError:

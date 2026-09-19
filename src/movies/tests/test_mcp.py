@@ -4,7 +4,7 @@ from asgiref.sync import async_to_sync
 from django.test import TestCase
 from mcp.server.fastmcp.exceptions import ToolError
 
-from movies.mcp_server import mcp
+from movies.mcp.server import mcp
 from movies.models import Movie, ParagraphChunk
 
 
@@ -27,7 +27,7 @@ class MovieMCPTests(TestCase):
                 text=text, order=order, embedding=vector,
             )
 
-    @patch("movies.search.encode_query", return_value=QUERY_VECTOR)
+    @patch("movies.retrieval.search.encode_query", return_value=QUERY_VECTOR)
     def test_tool_returns_structured_filtered_and_ordered_passages(self, encode):
         _, structured = async_to_sync(mcp.call_tool)("search_movies", {
             "query": "  main actors  ", "movie_title": "jAwS", "limit": 10,
@@ -43,7 +43,7 @@ class MovieMCPTests(TestCase):
         self.assertAlmostEqual(rows[1]["distance"], 0.2, places=6)
         encode.assert_called_once_with("Movie: jAwS\n\nmain actors")
 
-    @patch("movies.search.encode_query", return_value=QUERY_VECTOR)
+    @patch("movies.retrieval.search.encode_query", return_value=QUERY_VECTOR)
     def test_optional_movie_filter_limit_and_strict_distance(self, encode):
         def search(**kwargs):
             _, structured = async_to_sync(mcp.call_tool)(
@@ -57,7 +57,7 @@ class MovieMCPTests(TestCase):
         self.assertEqual(search(max_distance=0), [])
         self.assertEqual(len(search(max_distance=1)), 3)
 
-    @patch("movies.search.encode_query")
+    @patch("movies.retrieval.search.encode_query")
     def test_only_search_tool_is_registered_and_invalid_limits_are_rejected(self, encode):
         tools = async_to_sync(mcp.list_tools)()
         self.assertEqual([tool.name for tool in tools], ["search_movies"])

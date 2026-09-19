@@ -8,7 +8,7 @@ from unittest.mock import patch
 from django.core.management import call_command
 from django.test import TestCase
 
-from movies.ingestion import EMBEDDING_BATCH_SIZE, ingest_file
+from movies.dataset_pipeline.ingestion import EMBEDDING_BATCH_SIZE, ingest_file
 from movies.models import Movie, ParagraphChunk
 
 
@@ -154,7 +154,7 @@ class MovieIngestionTests(TestCase):
     def test_database_failure_rolls_back_chunk_replacement(self):
         movie, _, _ = self.ingest()
         original_ids = list(movie.chunks.values_list("id", flat=True))
-        with patch("movies.ingestion.ParagraphChunk.objects.bulk_create", side_effect=RuntimeError("Insert failed")):
+        with patch("movies.dataset_pipeline.ingestion.ParagraphChunk.objects.bulk_create", side_effect=RuntimeError("Insert failed")):
             with self.assertRaisesMessage(RuntimeError, "Insert failed"):
                 self.ingest()
         self.assertEqual(list(movie.chunks.values_list("id", flat=True)), original_ids)

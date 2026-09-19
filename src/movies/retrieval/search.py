@@ -7,7 +7,7 @@ from threading import Lock
 from asgiref.sync import sync_to_async
 from pgvector.django import CosineDistance
 
-from movies.ingestion import load_encoder
+from movies.dataset_pipeline.ingestion import load_encoder
 from movies.models import ParagraphChunk
 
 

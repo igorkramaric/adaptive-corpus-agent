@@ -5,7 +5,7 @@ from django.test import TestCase
 from django.urls import reverse
 
 from movies.models import Movie, ParagraphChunk
-from movies.views import search
+from movies.views import api_search
 
 
 QUERY_VECTOR = [1.0] + [0.0] * 383
@@ -22,12 +22,12 @@ class MovieSearchTests(TestCase):
             text=text, order=order, embedding=vector,
         )
 
-    @patch("movies.search.encode_query", return_value=QUERY_VECTOR)
+    @patch("movies.retrieval.search.encode_query", return_value=QUERY_VECTOR)
     def test_async_endpoint_filters_orders_and_returns_movie_metadata(self, encode):
         farther = self.chunk([0.8, 0.6] + [0.0] * 382, 0)
         boundary = self.chunk([0.0, 1.0] + [0.0] * 382, 1)
         closest = self.chunk(QUERY_VECTOR, 2, "Roy Scheider played Brody.")
-        self.assertTrue(iscoroutinefunction(search))
+        self.assertTrue(iscoroutinefunction(api_search))
         # One count plus one joined result query; no extra movie lookups.
         with self.assertNumQueries(2):
             response = self.client.get(reverse("movie-search"), {"q": "  cast of Jaws  "})
@@ -47,7 +47,7 @@ class MovieSearchTests(TestCase):
         response = self.client.get(reverse("movie-search"), {"q": "cast", "max_distance": "0"})
         self.assertEqual(response.json()["count"], 0)
 
-    @patch("movies.search.encode_query", return_value=QUERY_VECTOR)
+    @patch("movies.retrieval.search.encode_query", return_value=QUERY_VECTOR)
     def test_results_are_capped_but_total_count_includes_all_matches(self, encode):
         ParagraphChunk.objects.bulk_create([
             ParagraphChunk(movie=self.movie, text=f"Passage {i}", order=i, embedding=QUERY_VECTOR)
@@ -60,7 +60,7 @@ class MovieSearchTests(TestCase):
         ids = [row["id"] for row in data["results"]]
         self.assertEqual(ids, list(self.movie.chunks.order_by("pk").values_list("pk", flat=True)[:100]))
 
-    @patch("movies.search.encode_query")
+    @patch("movies.retrieval.search.encode_query")
     def test_invalid_input_is_rejected_before_loading_the_model(self, encode):
         for params in [{}, {"q": "  "}] + [
             {"q": "Jaws", "max_distance": value} for value in ["bad", "nan", "inf", "-0.1", "2.1"]

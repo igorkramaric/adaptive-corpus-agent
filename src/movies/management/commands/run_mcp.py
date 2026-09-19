@@ -6,7 +6,7 @@ class Command(BaseCommand):
     requires_system_checks = []
 
     def handle(self, *args, **options):
-        from movies.mcp_server import mcp
+        from movies.mcp.server import mcp
 
         # stdout belongs to the MCP transport, so do not print a startup banner.
         mcp.run(transport="stdio")

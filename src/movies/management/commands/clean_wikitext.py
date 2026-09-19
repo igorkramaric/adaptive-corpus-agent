@@ -4,7 +4,7 @@ from pathlib import Path
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 
-from movies.wikitext_parser import parse_file
+from movies.dataset_pipeline.wikitext_parser import parse_file
 
 
 class Command(BaseCommand):

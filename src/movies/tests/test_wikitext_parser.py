@@ -7,7 +7,7 @@ from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.test import SimpleTestCase
 
-from movies.wikitext_parser import parse_file, parse_wikitext
+from movies.dataset_pipeline.wikitext_parser import parse_file, parse_wikitext
 
 
 class WikitextParserTests(SimpleTestCase):
