@@ -61,16 +61,15 @@ class AskMovieTests(SimpleTestCase):
         agent = MovieAgent()
         output = []
         with (
-            patch("movies.agent.loop.create_agent", return_value=agent) as create_agent,
+            patch("movies.agent.loop.MovieAgent", return_value=agent) as movie_agent,
             patch("movies.agent.loop.ChatOpenAI") as chat_openai,
             patch("movies.agent.loop.AgentLoop._terminal_input", new_callable=AsyncMock, return_value="Jaws"),
         ):
             answer = async_to_sync(loop.AgentLoop("What went wrong during production?", output.append).run)()
 
         self.assertEqual(answer, "Agent final answer.")
-        limit = create_agent.call_args.kwargs["middleware"][0]
-        self.assertEqual((limit.tool_name, limit.run_limit, limit.exit_behavior), ("search_movies", 3, "continue"))
-        self.assertIs(create_agent.call_args.kwargs["response_format"], loop.AgentReply)
+        self.assertEqual(movie_agent.call_args.kwargs["response_schema"], loop.AgentReply)
+        self.assertEqual(movie_agent.call_args.kwargs["max_searches"], loop.MAX_SEARCHES_PER_TURN)
         callback = chat_openai.call_args.kwargs["callbacks"][0]
         self.assertEqual(callback.model_name, loop.MODEL_NAME)
         self.assertEqual(len(agent.calls), 2)

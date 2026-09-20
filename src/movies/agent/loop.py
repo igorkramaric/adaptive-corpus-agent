@@ -4,14 +4,13 @@ import sys
 from uuid import uuid4
 
 from django.conf import settings
-from langchain.agents import create_agent
-from langchain.agents.middleware import ToolCallLimitMiddleware
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_mcp_adapters.tools import load_mcp_tools
 from langchain_openai import ChatOpenAI
 from llm_costs.usage import LLMUsageCallback
 from pydantic import BaseModel, Field
 
+from movies.agent.graph import MovieAgent
 from movies.agent.turn import AgentTurn
 
 
@@ -46,13 +45,6 @@ SYSTEM_PROMPT = (
 EXIT_COMMANDS = {"exit", "quit"}
 MAX_SEARCHES_PER_TURN = 3
 MODEL_NAME = "gpt-5.4-mini"
-MIDDLEWARES = [
-    ToolCallLimitMiddleware(
-        tool_name="search_movies",
-        run_limit=MAX_SEARCHES_PER_TURN,
-        exit_behavior="continue",
-    )
-]
 
 
 class AgentLoop:
@@ -91,12 +83,12 @@ class AgentLoop:
             # model_kwargs={"parallel_tool_calls": False}
         )
         tools = await load_mcp_tools(session)
-        return create_agent(
+        return MovieAgent(
             model,
             tools,
-            middleware=MIDDLEWARES,
             system_prompt=SYSTEM_PROMPT,
-            response_format=AgentReply,
+            response_schema=AgentReply,
+            max_searches=MAX_SEARCHES_PER_TURN,
         )
 
     async def _run_conversation(self, agent):
