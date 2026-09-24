@@ -120,6 +120,21 @@ python -m pip install -r requirements.txt
 python src/manage.py ask_movie "What problems did they have while filming Jaws?"
 ```
 
+To send traces to LangSmith, also set these environment variables before
+running the command:
+
+```bash
+export LANGSMITH_TRACING=true
+export LANGSMITH_API_KEY=your-langsmith-api-key
+export LANGSMITH_PROJECT=movie-agent  # optional; this is the default
+```
+
+For an EU-region LangSmith account, also set
+`LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com`.
+
+Tracing is optional. Without both `LANGSMITH_TRACING=true` and
+`LANGSMITH_API_KEY`, the agent runs normally without sending traces.
+
 Omit the question to start a terminal chat. When the corpus needs more context,
 the agent asks one follow-up question and retains the full conversation history.
 Type `exit` or `quit` to leave. The command uses `gpt-4.1-mini` through

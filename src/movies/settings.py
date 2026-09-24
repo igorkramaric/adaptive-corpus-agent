@@ -13,11 +13,37 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 import os
 from pathlib import Path
 
+env = os.environ
+
+def get_env_bool(key, default=False):
+    val = env.get(key, default)
+
+    if isinstance(val, str):
+        if val.lower() == "true":
+            val = True
+        elif val.lower() == "false":
+            val = False
+
+    if val not in (True, False):
+        val = default
+
+    return val
+
+
+
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
+LANGSMITH_API_KEY = os.environ.get("LANGSMITH_API_KEY", "")
+LANGSMITH_PROJECT = os.environ.get("LANGSMITH_PROJECT", "movie-agent")
+LANGSMITH_TRACING = (
+    bool(LANGSMITH_API_KEY) and get_env_bool("LANGSMITH_TRACING", True)
+)
+print("LANGSMITH_TRACING", LANGSMITH_TRACING, "LANGSMITH_API_KEY", LANGSMITH_API_KEY)
 
+# If not in the US make sure that you have among your envs:
+# LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
