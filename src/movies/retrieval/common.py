@@ -1,19 +1,28 @@
-"""Shared vector retrieval for the web playground and MCP server."""
+"""Shared query embedding and validation for movie retrieval backends."""
 
 import math
+from dataclasses import dataclass
 from functools import lru_cache
 from threading import Lock
 
 from asgiref.sync import sync_to_async
-from pgvector.django import CosineDistance
 
 from movies.dataset_pipeline.ingestion import load_encoder
-from movies.models import ParagraphChunk
 
 
 DEFAULT_MAX_DISTANCE = 0.5
 MAX_RESULTS = 100
 encoder_lock = Lock()
+
+
+@dataclass
+class MovieSearchResult:
+    movie: str
+    year: int
+    section: str
+    subsection: str
+    distance: float
+    text: str
 
 
 @lru_cache(maxsize=1)
@@ -29,7 +38,7 @@ def encode_query(query):
         ).tolist()
 
 
-async def search_chunks(query, movie_title=None, max_distance=DEFAULT_MAX_DISTANCE, limit=MAX_RESULTS):
+async def validated_query_embedding(query, movie_title, max_distance, limit):
     query = query.strip()
     if not query:
         raise ValueError("Enter a search query.")
@@ -45,14 +54,4 @@ async def search_chunks(query, movie_title=None, max_distance=DEFAULT_MAX_DISTAN
     # Stored vectors include the movie title; a filter alone adds no semantic context.
     embedding_query = f"Movie: {movie_title}\n\n{query}" if movie_title else query
     embedding = await sync_to_async(encode_query, thread_sensitive=False)(embedding_query)
-    matches = (
-        ParagraphChunk.objects.select_related("movie")
-        .defer("embedding")
-        .annotate(distance=CosineDistance("embedding", embedding))
-        .filter(distance__lt=max_distance)
-        .order_by("distance", "pk")
-    )
-    if movie_title is not None:
-        matches = matches.filter(movie__title__iexact=movie_title)
-    total_count = await matches.acount()
-    return total_count, [chunk async for chunk in matches[:limit]]
+    return movie_title, embedding

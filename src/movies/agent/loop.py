@@ -94,7 +94,8 @@ class AgentLoop:
             callbacks=[LLMUsageCallback(self.session_id, MODEL_NAME)],
             # model_kwargs={"parallel_tool_calls": False}
         )
-        tools = await load_mcp_tools(session)
+        # Keep the current agent on its established pgvector retrieval path.
+        tools = [tool for tool in await load_mcp_tools(session) if tool.name == "search_movies"]
         return MovieAgent(
             model,
             tools,

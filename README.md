@@ -89,26 +89,37 @@ Configure a local MCP client to launch it, using absolute paths, for example:
 Set the client's server environment variables for PostgreSQL if needed. The
 official `mcp` SDK is pinned to its 1.x release line, which provides FastMCP.
 
-The server exposes one tool:
+The server exposes these equivalent comparison tools:
 
 ```python
-search_movies(query: str, movie_title: str | None = None,
-              max_distance: float = 0.5, limit: int = 10)
+search_movies_pgvector(query: str, movie_title: str | None = None,
+                       max_distance: float = 0.5, limit: int = 10)
+search_movies_weaviate(query: str, movie_title: str | None = None,
+                       max_distance: float = 0.5, limit: int = 10)
 ```
+
+Both return `movie`, `year`, `section`, `subsection`, `distance`, and `text`.
+Use the same arguments for both in MCP Inspector to compare their passages and
+distances. `search_movies` remains as a pgvector-backed compatibility tool for
+the existing agent, which only loads that tool and whose behavior is unchanged.
 
 Use a natural-language query such as `main actors in Jaws`. The optional movie
 title is an exact, case-insensitive filter. Distance must be between 0 and 2;
-results fall strictly below it and are ordered by ascending distance. The limit
-must be a positive integer.
+the pgvector backend returns results strictly below that threshold, while
+Weaviate returns results at or below it. Both use the same normalized MiniLM
+query vectors and cosine distance, but Weaviate's HNSW index is approximate, so
+ordering and boundary results can differ slightly. The limit must be a positive
+integer.
 
 When `movie_title` is supplied, it is also included in the query embedding
 to match the movie context stored in the passage embeddings.
 
-Each result contains `movie`, `year`, `section`, `subsection`, `distance`, and
-the original chunk `text`. The SDK exposes the list under `result` in MCP
-structured content, along with its JSON text representation. An empty list
-means no passages matched. The tool shares retrieval and the cached MiniLM
-encoder with the web playground; the first call loads the model.
+The SDK exposes the list under `result` in MCP structured content, along with
+its JSON text representation. An empty list means no passages matched. Both
+backends share the cached MiniLM query encoder with the web playground; the
+first call loads the model. Weaviate must first contain `MovieChunk` objects;
+run `ingest_weaviate` if the collection has been deleted or has not been
+imported yet.
 
 ## Experimental movie agent
 

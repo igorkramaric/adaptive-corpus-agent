@@ -54,7 +54,27 @@ class MovieAgent:
         )}
 
 
+class Tool:
+    def __init__(self, name):
+        self.name = name
+
+
 class AskMovieTests(SimpleTestCase):
+    @patch("movies.agent.loop.load_mcp_tools", new_callable=AsyncMock)
+    def test_agent_only_loads_the_existing_pgvector_tool(self, load_tools):
+        legacy_tool = Tool("search_movies")
+        load_tools.return_value = [
+            Tool("search_movies_pgvector"), Tool("search_movies_weaviate"), legacy_tool,
+        ]
+
+        with (
+            patch("movies.agent.loop.ChatOpenAI"),
+            patch("movies.agent.loop.MovieAgent") as movie_agent,
+        ):
+            async_to_sync(loop.AgentLoop("Question")._create_agent)(Session())
+
+        self.assertEqual(movie_agent.call_args.args[1], [legacy_tool])
+
     @patch("movies.agent.loop.MultiServerMCPClient", return_value=Client())
     @patch("movies.agent.loop.load_mcp_tools", new_callable=AsyncMock, return_value=[])
     def test_one_turn_returns_a_follow_up_without_reading_terminal_input(self, load_tools, client):

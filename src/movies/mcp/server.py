@@ -1,11 +1,25 @@
+from contextlib import asynccontextmanager
+
+from asgiref.sync import sync_to_async
+from django.db import connections
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
 from pydantic import BaseModel
 
-from movies.retrieval.search import search_chunks
+from movies.retrieval.pgvector_search import search as search_pgvector
+from movies.retrieval.weaviate_search import search as search_weaviate
 
 
-mcp = FastMCP("movies", log_level="WARNING")
+@asynccontextmanager
+async def django_lifespan(_server):
+    try:
+        yield {}
+    finally:
+        # Django's async ORM uses this executor for its synchronous DB work.
+        await sync_to_async(connections.close_all, thread_sensitive=True)()
+
+
+mcp = FastMCP("movies", log_level="WARNING", lifespan=django_lifespan)
 
 
 class MovieSearchResult(BaseModel):
@@ -17,8 +31,12 @@ class MovieSearchResult(BaseModel):
     text: str
 
 
+def as_tool_results(results):
+    return [MovieSearchResult(**result.__dict__) for result in results]
+
+
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, destructiveHint=False, openWorldHint=False))
-async def search_movies(
+async def search_movies_pgvector(
     query: str,
     movie_title: str | None = None,
     max_distance: float = 0.5,
@@ -40,15 +58,35 @@ async def search_movies(
     result list means no passages matched these filters. This retrieves source
     passages; it does not generate answers or search the web.
     """
-    _, chunks = await search_chunks(query, movie_title, max_distance, limit)
-    return [
-        MovieSearchResult(
-            movie=chunk.movie.title,
-            year=chunk.movie.year,
-            section=chunk.section,
-            subsection=chunk.subsection,
-            distance=chunk.distance,
-            text=chunk.text,
-        )
-        for chunk in chunks
-    ]
+    return as_tool_results(await search_pgvector(query, movie_title, max_distance, limit))
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, destructiveHint=False, openWorldHint=False))
+async def search_movies_weaviate(
+    query: str,
+    movie_title: str | None = None,
+    max_distance: float = 0.5,
+    limit: int = 10,
+) -> list[MovieSearchResult]:
+    """Find movie passages using Weaviate and the stored MiniLM vectors.
+
+    Inputs and outputs match search_movies_pgvector. Lower cosine distance is
+    closer; Weaviate returns results at or below max_distance.
+    """
+    return as_tool_results(await search_weaviate(query, movie_title, max_distance, limit))
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, destructiveHint=False, openWorldHint=False))
+async def search_movies(
+    query: str,
+    movie_title: str | None = None,
+    max_distance: float = 0.5,
+    limit: int = 10,
+) -> list[MovieSearchResult]:
+    """Find movie passages with the existing pgvector retrieval backend.
+
+    This preserves the tool name used by the current movie agent. Use
+    search_movies_pgvector or search_movies_weaviate to compare backends.
+    """
+    return as_tool_results(await search_pgvector(query, movie_title, max_distance, limit))
+    # return as_tool_results(await search_weaviate(query, movie_title, max_distance, limit))

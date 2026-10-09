@@ -2,7 +2,8 @@ from django.http import JsonResponse
 from django.shortcuts import render
 from django.views.decorators.http import require_GET
 
-from movies.retrieval.search import DEFAULT_MAX_DISTANCE, search_chunks
+from movies.retrieval.common import DEFAULT_MAX_DISTANCE
+from movies.retrieval.pgvector_search import search_chunks
 
 
 @require_GET
