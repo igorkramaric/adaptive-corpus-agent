@@ -145,6 +145,37 @@ for gRPC. Override either with `WEAVIATE_HOST`, `WEAVIATE_HTTP_PORT`, or
 python src/manage.py check_weaviate
 ```
 
+## Weaviate movie-chunk ingestion
+
+`ingest_weaviate` copies the existing `ParagraphChunk` text, metadata, and
+stored 384-dimensional MiniLM embeddings from PostgreSQL into Weaviate's
+`MovieChunk` collection. It does not load the embedding model or generate new
+vectors. The collection is configured to accept externally supplied vectors.
+
+```bash
+# Import all existing chunks.
+python src/manage.py ingest_weaviate
+
+# Try one movie or a small number of chunks first.
+python src/manage.py ingest_weaviate --movie "Jaws"
+python src/manage.py ingest_weaviate --limit 10
+
+# Delete and recreate the collection, then re-import the corpus.
+python src/manage.py ingest_weaviate --rebuild
+```
+
+Objects use stable IDs based on their PostgreSQL chunk IDs, so re-running the
+command refreshes the imported objects without creating duplicates. To inspect
+the final object count manually, run:
+
+```bash
+python src/manage.py shell -c '
+from movies.weaviate import MOVIE_CHUNK_COLLECTION, weaviate_client
+with weaviate_client() as client:
+    print(client.collections.use(MOVIE_CHUNK_COLLECTION).aggregate.over_all().total_count)
+'
+```
+
 Omit the question to start a terminal chat. When the corpus needs more context,
 the agent asks one follow-up question and retains the full conversation history.
 Type `exit` or `quit` to leave. The command uses `gpt-4.1-mini` through
