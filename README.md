@@ -135,6 +135,16 @@ For an EU-region LangSmith account, also set
 Tracing is optional. Without both `LANGSMITH_TRACING=true` and
 `LANGSMITH_API_KEY`, the agent runs normally without sending traces.
 
+## Local Weaviate
+
+The local Weaviate service uses `localhost:8080` for HTTP and `localhost:50051`
+for gRPC. Override either with `WEAVIATE_HOST`, `WEAVIATE_HTTP_PORT`, or
+`WEAVIATE_GRPC_PORT`, then verify the connection with:
+
+```bash
+python src/manage.py check_weaviate
+```
+
 Omit the question to start a terminal chat. When the corpus needs more context,
 the agent asks one follow-up question and retains the full conversation history.
 Type `exit` or `quit` to leave. The command uses `gpt-4.1-mini` through
