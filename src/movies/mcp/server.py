@@ -70,8 +70,8 @@ async def search_movies_weaviate(
 ) -> list[MovieSearchResult]:
     """Find movie passages using Weaviate and the stored MiniLM vectors.
 
-    Inputs and outputs match search_movies_pgvector. Lower cosine distance is
-    closer; Weaviate returns results at or below max_distance.
+    Inputs and outputs match search_movies_pgvector. The distance field contains
+    Weaviate's hybrid relevance score, where higher values are more relevant.
     """
     return as_tool_results(await search_weaviate(query, movie_title, max_distance, limit))
 
@@ -88,5 +88,5 @@ async def search_movies(
     This preserves the tool name used by the current movie agent. Use
     search_movies_pgvector or search_movies_weaviate to compare backends.
     """
-    return as_tool_results(await search_pgvector(query, movie_title, max_distance, limit))
-    # return as_tool_results(await search_weaviate(query, movie_title, max_distance, limit))
+    # return as_tool_results(await search_pgvector(query, movie_title, max_distance, limit))
+    return as_tool_results(await search_weaviate(query, movie_title, max_distance, limit))

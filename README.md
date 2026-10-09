@@ -105,10 +105,13 @@ the existing agent, which only loads that tool and whose behavior is unchanged.
 
 Use a natural-language query such as `main actors in Jaws`. The optional movie
 title is an exact, case-insensitive filter. Distance must be between 0 and 2;
-the pgvector backend returns results strictly below that threshold, while
-Weaviate returns results at or below it. Both use the same normalized MiniLM
-query vectors and cosine distance, but Weaviate's HNSW index is approximate, so
-ordering and boundary results can differ slightly. The limit must be a positive
+the pgvector backend returns results strictly below that threshold. Weaviate
+uses hybrid search with equal BM25 and vector weights (`alpha=0.5`); its
+threshold applies to the vector portion of the search. Both use the same
+normalized MiniLM query vectors, but Weaviate's HNSW index is approximate, so
+ordering and boundary results can differ slightly. pgvector returns cosine
+distance (lower is closer); Weaviate returns a hybrid relevance score in the
+same `distance` field (higher is more relevant). The limit must be a positive
 integer.
 
 When `movie_title` is supplied, it is also included in the query embedding

@@ -20,22 +20,24 @@ class WeaviateSearchTests(SimpleTestCase):
                     "movie_title": "Jaws", "year": 1975, "section": "Production",
                     "subsection": "Casting", "text": "Roy Scheider played Brody.", "order": 1,
                 },
-                metadata=SimpleNamespace(distance=0.12),
+                metadata=SimpleNamespace(score=0.12),
             ),
         ])
         collection = Mock()
-        collection.query.near_vector.return_value = response
+        collection.query.hybrid.return_value = response
         client = Mock()
         client.collections.use.return_value = collection
         client_context.return_value = nullcontext(client)
 
-        results = _search(QUERY_VECTOR, "Jaws", 0.5, 10)
+        results = _search("main actors", QUERY_VECTOR, "Jaws", 0.5, 10)
 
         self.assertEqual(results[0].movie, "Jaws")
         self.assertEqual(results[0].distance, 0.12)
-        kwargs = collection.query.near_vector.call_args.kwargs
-        self.assertEqual(kwargs["near_vector"], QUERY_VECTOR)
-        self.assertEqual(kwargs["distance"], 0.5)
+        kwargs = collection.query.hybrid.call_args.kwargs
+        self.assertEqual(kwargs["query"], "main actors")
+        self.assertEqual(kwargs["vector"], QUERY_VECTOR)
+        self.assertEqual(kwargs["alpha"], 0.5)
+        self.assertEqual(kwargs["max_vector_distance"], 0.5)
         self.assertEqual(kwargs["limit"], 10)
 
     @patch("movies.retrieval.weaviate_search._search")
@@ -46,4 +48,4 @@ class WeaviateSearchTests(SimpleTestCase):
         async_to_sync(search)("  actors  ", "Jaws", 0.5, 10)
 
         encode.assert_called_once_with("Movie: Jaws\n\nactors")
-        backend_search.assert_called_once_with(QUERY_VECTOR, "Jaws", 0.5, 10)
+        backend_search.assert_called_once_with("actors", QUERY_VECTOR, "Jaws", 0.5, 10)
