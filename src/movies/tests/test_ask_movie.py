@@ -57,6 +57,23 @@ class MovieAgent:
 class AskMovieTests(SimpleTestCase):
     @patch("movies.agent.loop.MultiServerMCPClient", return_value=Client())
     @patch("movies.agent.loop.load_mcp_tools", new_callable=AsyncMock, return_value=[])
+    def test_one_turn_returns_a_follow_up_without_reading_terminal_input(self, load_tools, client):
+        output = []
+        with (
+            patch("movies.agent.loop.MovieAgent", return_value=MovieAgent()),
+            patch("movies.agent.loop.ChatOpenAI"),
+            patch("movies.agent.loop.AgentLoop._terminal_input", new_callable=AsyncMock) as input_,
+        ):
+            reply = async_to_sync(
+                loop.AgentLoop("What happened during filming?", output.append).run_one_turn
+            )()
+
+        self.assertTrue(reply.needs_follow_up)
+        self.assertEqual(reply.text, "Which movie are you asking about?")
+        input_.assert_not_awaited()
+
+    @patch("movies.agent.loop.MultiServerMCPClient", return_value=Client())
+    @patch("movies.agent.loop.load_mcp_tools", new_callable=AsyncMock, return_value=[])
     def test_follow_up_preserves_history_and_prints_searches(self, load_tools, client):
         agent = MovieAgent()
         output = []

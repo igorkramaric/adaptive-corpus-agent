@@ -44,7 +44,7 @@ SYSTEM_PROMPT = (
 )
 
 EXIT_COMMANDS = {"exit", "quit"}
-MAX_SEARCHES_PER_TURN = 10
+MAX_SEARCHES_PER_TURN = 3
 MODEL_NAME = "gpt-5.4-mini"
 
 
@@ -56,6 +56,13 @@ class AgentLoop:
         self.session_id = uuid4()
 
     async def run(self):
+        return await self._run(stop_after_follow_up=False)
+
+    async def run_one_turn(self):
+        """Run the current question once, returning its structured reply."""
+        return await self._run(stop_after_follow_up=True)
+
+    async def _run(self, stop_after_follow_up):
         with tracing_context(
             enabled=settings.LANGSMITH_TRACING,
             project_name=settings.LANGSMITH_PROJECT,
@@ -63,7 +70,7 @@ class AgentLoop:
             # Keep the MCP subprocess and its embedding model alive for the conversation.
             async with self._mcp_client().session("movies") as session:
                 agent = await self._create_agent(session)
-                return await self._run_conversation(agent)
+                return await self._run_conversation(agent, stop_after_follow_up)
 
     @staticmethod
     async def _terminal_input():
@@ -96,7 +103,7 @@ class AgentLoop:
             max_searches=MAX_SEARCHES_PER_TURN,
         )
 
-    async def _run_conversation(self, agent):
+    async def _run_conversation(self, agent, stop_after_follow_up):
         while True:
             if self.question is None:
                 self.question = (await self._terminal_input()).strip()
@@ -112,6 +119,8 @@ class AgentLoop:
             reply = turn["structured_response"]
 
             self.output(f"Agent: {reply.text}")
+            if stop_after_follow_up:
+                return reply
             if not reply.needs_follow_up:
                 return reply.text
 

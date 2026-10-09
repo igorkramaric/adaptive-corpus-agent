@@ -154,5 +154,21 @@ an attempted fourth call is returned to the model as a tool-limit message.
 Routine MCP and HTTP
 info logs and model-loading progress bars are suppressed; warnings remain visible.
 
+## Movie agent evaluation
+
+The editable evaluation cases live in `src/movies/evaluations/cases.py`. They
+exercise one independent agent turn each and make real OpenAI and MCP calls, so
+they are separate from the unit-test suite. Run them with:
+
+```bash
+python src/manage.py eval_movie_agent
+python src/manage.py eval_movie_agent --output movie-agent-eval-results.json
+```
+
+The command prints one status line per case and a summary of completed runs,
+errors, and expected-behavior matches. The optional JSON output contains each
+question, category, expected behavior, response, follow-up flag, elapsed time,
+and any error. Edit or add dictionaries in `EVAL_CASES` to change the suite.
+
 References: [LangChain MCP adapters](https://github.com/langchain-ai/langchain-mcp-adapters)
 and [OpenAI model documentation](https://developers.openai.com/api/docs/models/gpt-4.1-mini).

@@ -40,7 +40,6 @@ LANGSMITH_PROJECT = os.environ.get("LANGSMITH_PROJECT", "movie-agent")
 LANGSMITH_TRACING = (
     bool(LANGSMITH_API_KEY) and get_env_bool("LANGSMITH_TRACING", True)
 )
-print("LANGSMITH_TRACING", LANGSMITH_TRACING, "LANGSMITH_API_KEY", LANGSMITH_API_KEY)
 
 # If not in the US make sure that you have among your envs:
 # LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com
