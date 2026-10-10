@@ -1,3 +1,4 @@
+from types import SimpleNamespace
 from unittest.mock import AsyncMock, patch
 
 from asgiref.sync import async_to_sync
@@ -59,6 +60,16 @@ class Tool:
         self.name = name
 
 
+class MemoryDecider:
+    def __init__(self, decision):
+        self.decision = decision
+        self.messages = None
+
+    async def ainvoke(self, messages):
+        self.messages = messages
+        return self.decision
+
+
 class AskMovieTests(SimpleTestCase):
     @patch("movies.agent.loop.load_mcp_tools", new_callable=AsyncMock)
     def test_agent_only_loads_the_existing_pgvector_tool(self, load_tools):
@@ -82,6 +93,11 @@ class AskMovieTests(SimpleTestCase):
         with (
             patch("movies.agent.loop.MovieAgent", return_value=MovieAgent()),
             patch("movies.agent.loop.ChatOpenAI"),
+            patch(
+                "movies.agent.loop.AgentLoop._apply_procedural_memory",
+                new_callable=AsyncMock,
+                side_effect=lambda reply, messages: reply,
+            ),
             patch("movies.agent.loop.AgentLoop._terminal_input", new_callable=AsyncMock) as input_,
         ):
             reply = async_to_sync(
@@ -100,6 +116,11 @@ class AskMovieTests(SimpleTestCase):
         with (
             patch("movies.agent.loop.MovieAgent", return_value=agent) as movie_agent,
             patch("movies.agent.loop.ChatOpenAI") as chat_openai,
+            patch(
+                "movies.agent.loop.AgentLoop._apply_procedural_memory",
+                new_callable=AsyncMock,
+                side_effect=lambda reply, messages: reply,
+            ),
             patch("movies.agent.loop.AgentLoop._terminal_input", new_callable=AsyncMock, return_value="Jaws"),
         ):
             answer = async_to_sync(loop.AgentLoop("What went wrong during production?", output.append).run)()
@@ -120,3 +141,61 @@ class AskMovieTests(SimpleTestCase):
             "Agent: Which movie are you asking about?",
             "Agent: Agent final answer.",
         ])
+
+    def test_applicable_memory_overrides_the_agent_follow_up_decision(self):
+        agent_loop = loop.AgentLoop("Question")
+        agent_loop._memory_decider = MemoryDecider(loop.MemoryApplicability(
+            applies=True,
+            memory_id="memory-123",
+            reason="The corpus does not establish that Nolan directed a corpus movie.",
+        ))
+        memory = SimpleNamespace(key="memory-123", value={
+            "situation": "An out-of-scope entity is mentioned incidentally.",
+            "procedure": "Do not follow up when another search would not help.",
+            "metadata": {"decision": "NO_FOLLOW_UP"},
+        })
+        reply = loop.AgentReply(needs_follow_up=True, text="Which film do you mean?")
+
+        with patch("movies.agent.loop.retrieve_procedures", return_value=[memory]):
+            result = async_to_sync(agent_loop._apply_procedural_memory)(reply, [
+                {"role": "user", "content": "Which movie was directed by Nolan?"},
+            ])
+
+        self.assertFalse(result.needs_follow_up)
+        self.assertEqual(result.text, "The corpus does not establish that Nolan directed a corpus movie.")
+        self.assertIn("Memory ID: memory-123", agent_loop._memory_decider.messages[1].content)
+        self.assertIn("Approved decision: NO_FOLLOW_UP", agent_loop._memory_decider.messages[1].content)
+
+    def test_non_applicable_memory_leaves_the_agent_reply_unchanged(self):
+        agent_loop = loop.AgentLoop("Question")
+        agent_loop._memory_decider = MemoryDecider(loop.MemoryApplicability(
+            applies=False,
+            memory_id=None,
+            reason="The memory does not apply.",
+        ))
+        memory = SimpleNamespace(key="memory-123", value={
+            "situation": "A different situation.",
+            "procedure": "A different procedure.",
+            "metadata": {"decision": "NO_FOLLOW_UP"},
+        })
+        reply = loop.AgentReply(needs_follow_up=True, text="Which film do you mean?")
+
+        with patch("movies.agent.loop.retrieve_procedures", return_value=[memory]):
+            result = async_to_sync(agent_loop._apply_procedural_memory)(reply, [])
+
+        self.assertIs(result, reply)
+
+    def test_empty_memory_does_not_invoke_the_applicability_decision(self):
+        agent_loop = loop.AgentLoop("Question")
+        agent_loop._memory_decider = MemoryDecider(loop.MemoryApplicability(
+            applies=False,
+            memory_id=None,
+            reason="Unused.",
+        ))
+        reply = loop.AgentReply(needs_follow_up=True, text="Which film do you mean?")
+
+        with patch("movies.agent.loop.retrieve_procedures", return_value=[]):
+            result = async_to_sync(agent_loop._apply_procedural_memory)(reply, [])
+
+        self.assertIs(result, reply)
+        self.assertIsNone(agent_loop._memory_decider.messages)

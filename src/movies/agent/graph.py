@@ -1,14 +1,8 @@
-import logging
 from typing import NotRequired
 
-from asgiref.sync import sync_to_async
 from langchain_core.messages import SystemMessage, ToolMessage
 from langgraph.graph import END, START, MessagesState, StateGraph
 from langgraph.prebuilt import ToolNode, tools_condition
-from movies.procedural_memory import retrieve_procedures
-
-
-logger = logging.getLogger(__name__)
 
 
 class AgentState(MessagesState):
@@ -41,48 +35,14 @@ class MovieAgent:
         return graph.compile()
 
     async def _call_model(self, state):
-        messages = [SystemMessage(content=self._system_prompt), *state["messages"]]
-        try:
-            memories = await sync_to_async(retrieve_procedures, thread_sensitive=False)(
-                self._memory_query(state["messages"]), 3,
-            )
-        except Exception:
-            logger.exception("Procedural memory retrieval failed")
-            memories = []
-        logger.info("Procedural memory: %d retrieved.", len(memories))
-        if memories:
-            guidance = "\n".join(
-                "\n".join([
-                    f"Memory ID: {item.key}",
-                    f"Situation: {item.value['situation']}",
-                    f"Procedure: {item.value['procedure']}",
-                    f"Approved decision: {item.value.get('metadata', {}).get('decision')}",
-                ])
-                for item in memories
-            )
-            messages.insert(1, SystemMessage(content=(
-                "Retrieved procedural memories follow. For each memory, determine whether "
-                "its situation and procedure apply to the current question and retrieved "
-                "evidence. If an approved decision applies, use it for needs_follow_up. "
-                "Otherwise, use the default follow-up policy in the system prompt. Do not "
-                f"use these memories to change retrieval or answer generation.\n\n{guidance}"
-            )))
-        response = await self._model.ainvoke(messages)
+        response = await self._model.ainvoke([
+            SystemMessage(content=self._system_prompt),
+            *state["messages"],
+        ])
         update = {"messages": [response]}
         if not response.tool_calls:
             update["structured_response"] = self._structured_response(response)
         return update
-
-    @staticmethod
-    def _memory_query(messages):
-        contents = "\n".join(
-            str(getattr(message, "content", message)) for message in messages
-        )
-        return (
-            "Follow-up decision context: determine whether another retrieval attempt or a "
-            "clarifying question would help answer the user's request.\n"
-            f"Conversation and retrieved results:\n{contents}"
-        )
 
     async def _limit_searches(self, request, execute):
         if request.tool_call["name"] != "search_movies":

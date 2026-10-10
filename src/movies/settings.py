@@ -54,7 +54,7 @@ LOGGING = {
         "console": {"class": "logging.StreamHandler", "formatter": "plain"},
     },
     "loggers": {
-        "movies.agent.graph": {"handlers": ["console"], "level": "INFO", "propagate": False},
+        "movies.agent.loop": {"handlers": ["console"], "level": "INFO", "propagate": False},
     },
 }
 
