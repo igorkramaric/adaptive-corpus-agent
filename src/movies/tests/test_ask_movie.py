@@ -109,6 +109,7 @@ class AskMovieTests(SimpleTestCase):
         self.assertEqual(movie_agent.call_args.kwargs["max_searches"], loop.MAX_SEARCHES_PER_TURN)
         callback = chat_openai.call_args.kwargs["callbacks"][0]
         self.assertEqual(callback.model_name, loop.MODEL_NAME)
+        self.assertEqual(chat_openai.call_args.kwargs["temperature"], 0)
         self.assertEqual(len(agent.calls), 2)
         self.assertEqual(agent.calls[1][0]["content"], "What went wrong during production?")
         self.assertEqual(agent.calls[1][1].text, "Which movie are you asking about?")

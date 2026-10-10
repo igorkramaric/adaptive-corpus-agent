@@ -44,6 +44,20 @@ LANGSMITH_TRACING = (
     bool(LANGSMITH_API_KEY) and get_env_bool("LANGSMITH_TRACING", True)
 )
 
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "formatters": {
+        "plain": {"format": "%(message)s"},
+    },
+    "handlers": {
+        "console": {"class": "logging.StreamHandler", "formatter": "plain"},
+    },
+    "loggers": {
+        "movies.agent.graph": {"handlers": ["console"], "level": "INFO", "propagate": False},
+    },
+}
+
 # If not in the US make sure that you have among your envs:
 # LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com
 

@@ -35,3 +35,10 @@ class ProceduralMemoryTests(TestCase):
         output = StringIO()
         call_command("memory", "clear", stdout=output)
         self.assertIn("Cleared 1", output.getvalue())
+
+    def test_memory_add_inserts_the_default_procedure_once(self):
+        call_command("memory", "add")
+        call_command("memory", "add")
+        results = retrieve_procedures("documents mention an entity incidentally")
+        self.assertEqual(len(results), 1)
+        self.assertEqual(results[0].value["metadata"]["decision"], "NO_FOLLOW_UP")

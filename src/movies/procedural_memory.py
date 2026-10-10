@@ -1,20 +1,40 @@
 """Persistent procedural memory, isolated from the movie corpus."""
 
 from contextlib import contextmanager
+from functools import lru_cache
 from uuid import uuid4
 
 from django.db import connection
 from langgraph.store.postgres import PostgresStore
 from langmem import create_memory_store_manager
 from psycopg.conninfo import make_conninfo
+from transformers.utils.logging import disable_progress_bar
 
 from movies.dataset_pipeline.ingestion import load_encoder
 
 
 NAMESPACE = ("movie_agent", "procedural_memory")
-INDEX = {"dims": 384, "embed": lambda texts: load_encoder().encode(
-    texts, normalize_embeddings=True, show_progress_bar=False,
-).tolist(), "fields": ["situation", "procedure"]}
+
+
+@lru_cache(maxsize=1)
+def _memory_encoder():
+    disable_progress_bar()
+    return load_encoder()
+
+
+def _embed_memory(texts):
+    return _memory_encoder().encode(
+        texts,
+        normalize_embeddings=True,
+        show_progress_bar=False,
+    ).tolist()
+
+
+INDEX = {
+    "dims": 384,
+    "embed": _embed_memory,
+    "fields": ["situation", "procedure"],
+}
 
 
 def _connection_string():
@@ -35,6 +55,9 @@ def procedural_store():
 
 def store_procedure(situation, procedure, metadata=None):
     with procedural_store() as store:
+        for item in store.search(NAMESPACE, limit=100):
+            if item.value["situation"] == situation and item.value["procedure"] == procedure:
+                return item.key
         key = str(uuid4())
         store.put(NAMESPACE, key, {
             "situation": situation, "procedure": procedure, "metadata": metadata or {},
