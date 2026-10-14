@@ -10,6 +10,7 @@ from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_mcp_adapters.tools import load_mcp_tools
 from langchain_openai import ChatOpenAI
+from langgraph.types import Command
 from langsmith import tracing_context
 from llm_costs.usage import LLMUsageCallback
 from pydantic import BaseModel, Field
@@ -72,6 +73,7 @@ class AgentLoop:
         self.output = output
         self.conversation = []
         self.session_id = uuid4()
+        self.thread_id = str(uuid4())
 
     async def run(self):
         return await self._run(stop_after_follow_up=False)
@@ -122,6 +124,7 @@ class AgentLoop:
             system_prompt=SYSTEM_PROMPT,
             response_schema=AgentReply,
             max_searches=MAX_SEARCHES_PER_TURN,
+            apply_procedural_memory=self._apply_procedural_memory,
         )
 
     async def _run_conversation(self, agent, stop_after_follow_up):
@@ -135,12 +138,23 @@ class AgentLoop:
                 continue
 
             self.conversation.append({"role": "user", "content": self.question})
-            turn = await AgentTurn(agent, self.conversation, self.output).run()
-            self.conversation = turn["messages"]
-            reply = await self._apply_procedural_memory(
-                turn["structured_response"],
-                turn["messages"],
-            )
+            turn = AgentTurn(agent, self.conversation, self.output)
+            state = await turn.run(self._graph_config())
+
+            while turn.interrupt is not None:
+                reply = AgentReply.model_validate(state["structured_response"])
+                question = turn.interrupt["question"]
+                self.output(f"Agent: {question}")
+                if stop_after_follow_up:
+                    return reply
+
+                clarification = await self._read_clarification()
+                if clarification is None:
+                    return
+                state = await turn.resume(clarification, self._graph_config())
+
+            self.conversation = state["messages"]
+            reply = AgentReply.model_validate(state["structured_response"])
 
             self.output(f"Agent: {reply.text}")
             if stop_after_follow_up:
@@ -149,6 +163,17 @@ class AgentLoop:
                 return reply.text
 
             self.question = None
+
+    async def _read_clarification(self):
+        while True:
+            clarification = (await self._terminal_input()).strip()
+            if clarification.lower() in EXIT_COMMANDS:
+                return None
+            if clarification:
+                return clarification
+
+    def _graph_config(self):
+        return {"configurable": {"thread_id": self.thread_id}}
 
     async def _apply_procedural_memory(self, reply, messages):
         try:

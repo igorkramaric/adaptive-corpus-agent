@@ -3,6 +3,9 @@ from unittest.mock import AsyncMock, patch
 
 from asgiref.sync import async_to_sync
 from django.test import SimpleTestCase
+from langchain_core.messages import AIMessage
+
+from movies.agent.graph import MovieAgent as GraphMovieAgent
 
 from movies.agent import loop
 
@@ -33,7 +36,7 @@ class MovieAgent:
     def __init__(self):
         self.calls = []
 
-    async def astream(self, state, stream_mode):
+    async def astream(self, state, stream_mode, config, reset_searches=True):
         messages = state["messages"]
         self.calls.append(messages)
         if len(self.calls) == 1:
@@ -68,6 +71,21 @@ class MemoryDecider:
     async def ainvoke(self, messages):
         self.messages = messages
         return self.decision
+
+
+class ClarificationModel:
+    def bind_tools(self, tools, response_format):
+        return self
+
+    async def ainvoke(self, messages):
+        has_clarification = any(
+            getattr(message, "content", None) == "Jaws" for message in messages
+        )
+        reply = loop.AgentReply(
+            needs_follow_up=not has_clarification,
+            text="Which movie are you asking about?" if not has_clarification else "Jaws answer.",
+        )
+        return AIMessage(content="", additional_kwargs={"parsed": reply})
 
 
 class AskMovieTests(SimpleTestCase):
@@ -199,3 +217,42 @@ class AskMovieTests(SimpleTestCase):
 
         self.assertIs(result, reply)
         self.assertIsNone(agent_loop._memory_decider.messages)
+
+    def test_cli_resumes_the_interrupted_graph_with_the_clarification(self):
+        output = []
+        agent_loop = loop.AgentLoop("What went wrong during production?", output.append)
+        agent = GraphMovieAgent(
+            ClarificationModel(),
+            [],
+            "Use the corpus.",
+            loop.AgentReply,
+            max_searches=3,
+        )
+
+        with patch.object(agent_loop, "_terminal_input", new_callable=AsyncMock, return_value="Jaws"):
+            answer = async_to_sync(agent_loop._run_conversation)(agent, stop_after_follow_up=False)
+
+        self.assertEqual(answer, "Jaws answer.")
+        self.assertEqual(output, [
+            "Agent: Which movie are you asking about?",
+            "Agent: Jaws answer.",
+        ])
+
+    def test_one_turn_returns_an_interrupted_follow_up_without_reading_input(self):
+        output = []
+        agent_loop = loop.AgentLoop("What went wrong during production?", output.append)
+        agent = GraphMovieAgent(
+            ClarificationModel(),
+            [],
+            "Use the corpus.",
+            loop.AgentReply,
+            max_searches=3,
+        )
+
+        with patch.object(agent_loop, "_terminal_input", new_callable=AsyncMock) as input_:
+            reply = async_to_sync(agent_loop._run_conversation)(agent, stop_after_follow_up=True)
+
+        self.assertTrue(reply.needs_follow_up)
+        self.assertEqual(reply.text, "Which movie are you asking about?")
+        self.assertEqual(output, ["Agent: Which movie are you asking about?"])
+        input_.assert_not_awaited()

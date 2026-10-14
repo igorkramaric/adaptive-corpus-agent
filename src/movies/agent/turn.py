@@ -1,3 +1,6 @@
+from langgraph.types import Command
+
+
 class AgentTurn:
     """Run one agent turn and report newly observed movie searches."""
 
@@ -26,8 +29,29 @@ class AgentTurn:
             if getattr(message, "name", None) == "search_movies"
         }
 
-    async def run(self):
-        async for state in self.agent.astream({"messages": self.conversation}, stream_mode="values"):
+    @property
+    def interrupt(self):
+        interrupts = self.state.get("__interrupt__", ())
+        return interrupts[0].value if interrupts else None
+
+    async def run(self, config=None):
+        stream = self.agent.astream(
+            {"messages": self.conversation},
+            stream_mode="values",
+            **({"config": config} if config is not None else {}),
+        )
+        async for state in stream:
+            self.state = state
+            self._report(state["messages"])
+        return self.state
+
+    async def resume(self, clarification, config):
+        async for state in self.agent.astream(
+            Command(resume=clarification),
+            stream_mode="values",
+            config=config,
+            reset_searches=False,
+        ):
             self.state = state
             self._report(state["messages"])
         return self.state
