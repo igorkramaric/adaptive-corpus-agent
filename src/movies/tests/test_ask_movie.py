@@ -218,6 +218,31 @@ class AskMovieTests(SimpleTestCase):
         self.assertIs(result, reply)
         self.assertIsNone(agent_loop._memory_decider.messages)
 
+    def test_escalation_check_uses_retrieval_evidence(self):
+        agent_loop = loop.AgentLoop("Question")
+        agent_loop._escalation_decider = MemoryDecider(
+            loop.FollowUpEscalation(escalate=True)
+        )
+        reply = loop.AgentReply(needs_follow_up=True, text="Which movie do you mean?")
+        search_result = Message("[]", name="search_movies")
+
+        result = async_to_sync(agent_loop._should_escalate_follow_up)(reply, [search_result])
+
+        self.assertTrue(result)
+        self.assertIn("empty, weak, tangential, or contradictory", agent_loop._escalation_decider.messages[0].content)
+
+    def test_escalation_check_skips_runs_without_retrieval(self):
+        agent_loop = loop.AgentLoop("Question")
+        agent_loop._escalation_decider = MemoryDecider(
+            loop.FollowUpEscalation(escalate=True)
+        )
+        reply = loop.AgentReply(needs_follow_up=True, text="Which movie do you mean?")
+
+        result = async_to_sync(agent_loop._should_escalate_follow_up)(reply, [])
+
+        self.assertFalse(result)
+        self.assertIsNone(agent_loop._escalation_decider.messages)
+
     def test_cli_resumes_the_interrupted_graph_with_the_clarification(self):
         output = []
         agent_loop = loop.AgentLoop("What went wrong during production?", output.append)
@@ -237,6 +262,31 @@ class AskMovieTests(SimpleTestCase):
             "Agent: Which movie are you asking about?",
             "Agent: Jaws answer.",
         ])
+
+    def test_cli_normalizes_all_feedback_choices(self):
+        for entered, expected in (("y", "yes"), ("N", "no"), ("skip", "skip"), ("S", "skip")):
+            with self.subTest(entered=entered):
+                agent_loop = loop.AgentLoop("Question")
+                with patch.object(
+                    agent_loop, "_terminal_input", new_callable=AsyncMock, return_value=entered,
+                ):
+                    result = async_to_sync(agent_loop._read_follow_up_feedback)()
+
+                self.assertEqual(result, expected)
+
+    def test_cli_reprompts_for_invalid_feedback(self):
+        output = []
+        agent_loop = loop.AgentLoop("Question", output.append)
+        with patch.object(
+            agent_loop,
+            "_terminal_input",
+            new_callable=AsyncMock,
+            side_effect=["maybe", "yes"],
+        ):
+            result = async_to_sync(agent_loop._read_follow_up_feedback)()
+
+        self.assertEqual(result, "yes")
+        self.assertEqual(output, ["Please enter yes, no, or skip."])
 
     def test_one_turn_returns_an_interrupted_follow_up_without_reading_input(self):
         output = []

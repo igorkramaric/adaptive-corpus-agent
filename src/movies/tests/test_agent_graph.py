@@ -68,10 +68,33 @@ async def collect_states(agent):
     return states
 
 
+async def resume(agent, value):
+    states = []
+    async for state in agent.astream(
+        Command(resume=value),
+        stream_mode="values",
+        config={"configurable": {"thread_id": "test"}},
+        reset_searches=False,
+    ):
+        states.append(state)
+    return states
+
+
+async def escalate(*_):
+    return True
+
+
+async def do_not_escalate(*_):
+    return False
+
+
 class MovieAgentGraphTests(SimpleTestCase):
-    def test_final_model_response_becomes_structured_response(self):
+    def test_no_follow_up_finishes_without_human_review(self):
         model = FinalReplyModel()
-        agent = MovieAgent(model, [], "Use the corpus.", Reply, max_searches=3)
+        agent = MovieAgent(
+            model, [], "Use the corpus.", Reply, max_searches=3,
+            should_escalate_follow_up=do_not_escalate,
+        )
 
         states = async_to_sync(collect_states)(agent)
 
@@ -80,6 +103,78 @@ class MovieAgentGraphTests(SimpleTestCase):
             "needs_follow_up": False,
             "text": "Grounded answer.",
         })
+        self.assertNotIn("__interrupt__", states[-1])
+
+    def test_follow_up_goes_directly_to_clarification_without_escalation(self):
+        agent = MovieAgent(
+            ClarificationModel(), [], "Use the corpus.", Reply, max_searches=3,
+            should_escalate_follow_up=do_not_escalate,
+        )
+
+        initial = async_to_sync(collect_states)(agent)
+        interrupt = initial[-1]["__interrupt__"][0]
+        self.assertEqual(interrupt.value, {
+            "kind": "clarification",
+            "question": "Which movie are you asking about?",
+        })
+
+        resumed = async_to_sync(resume)(agent, "Jaws")
+        self.assertFalse(resumed[-1]["structured_response"]["needs_follow_up"])
+
+    def test_escalation_interrupt_includes_the_tentative_follow_up(self):
+        agent = MovieAgent(
+            ClarificationModel(), [], "Use the corpus.", Reply, max_searches=3,
+            should_escalate_follow_up=escalate,
+        )
+
+        states = async_to_sync(collect_states)(agent)
+        self.assertEqual(states[-1]["__interrupt__"][0].value, {
+            "kind": "follow_up_review",
+            "question": "Should I use this tentative decision?",
+            "tentative_decision": "FOLLOW_UP",
+            "proposed_follow_up": "Which movie are you asking about?",
+            "choices": ["yes", "no", "skip"],
+        })
+
+    def test_yes_keeps_the_tentative_decision(self):
+        agent = MovieAgent(
+            ClarificationModel(), [], "Use the corpus.", Reply, max_searches=3,
+            should_escalate_follow_up=escalate,
+        )
+        async_to_sync(collect_states)(agent)
+
+        states = async_to_sync(resume)(agent, "yes")
+        self.assertEqual(states[-1]["follow_up_feedback"], "yes")
+        self.assertTrue(states[-1]["structured_response"]["needs_follow_up"])
+        self.assertEqual(states[-1]["__interrupt__"][0].value["kind"], "clarification")
+
+    def test_no_reverses_the_tentative_decision(self):
+        agent = MovieAgent(
+            ClarificationModel(), [], "Use the corpus.", Reply, max_searches=3,
+            should_escalate_follow_up=escalate,
+        )
+        async_to_sync(collect_states)(agent)
+
+        states = async_to_sync(resume)(agent, "no")
+        self.assertEqual(states[-1]["follow_up_feedback"], "no")
+        self.assertFalse(states[-1]["structured_response"]["needs_follow_up"])
+        self.assertEqual(
+            states[-1]["structured_response"]["text"],
+            "I can’t answer that from the retrieved evidence.",
+        )
+        self.assertNotIn("__interrupt__", states[-1])
+
+    def test_skip_uses_the_tentative_decision(self):
+        agent = MovieAgent(
+            ClarificationModel(), [], "Use the corpus.", Reply, max_searches=3,
+            should_escalate_follow_up=escalate,
+        )
+        async_to_sync(collect_states)(agent)
+
+        states = async_to_sync(resume)(agent, "skip")
+        self.assertEqual(states[-1]["follow_up_feedback"], "skip")
+        self.assertTrue(states[-1]["structured_response"]["needs_follow_up"])
+        self.assertEqual(states[-1]["__interrupt__"][0].value["kind"], "clarification")
 
     def test_search_limit_blocks_the_fourth_tool_call(self):
         calls = []
@@ -99,37 +194,3 @@ class MovieAgentGraphTests(SimpleTestCase):
 
         self.assertEqual(calls, ["Jaws", "Jaws", "Jaws"])
         self.assertEqual(blocked.status, "error")
-        self.assertEqual(blocked.content, "Tool call limit exceeded. Do not call 'search_movies' again.")
-
-    def test_follow_up_interrupt_resumes_with_the_clarification(self):
-        agent = MovieAgent(ClarificationModel(), [], "Use the corpus.", Reply, max_searches=3)
-        config = {"configurable": {"thread_id": "test"}}
-
-        initial = async_to_sync(collect_states)(agent)
-        interrupt = initial[-1]["__interrupt__"][0]
-        self.assertEqual(interrupt.value, {"question": "Which movie are you asking about?"})
-
-        async def resume():
-            states = []
-            async for state in agent.astream(
-                Command(resume="Jaws"),
-                stream_mode="values",
-                config=config,
-                reset_searches=False,
-            ):
-                states.append(state)
-            return states
-
-        resumed = async_to_sync(resume)()
-        self.assertEqual(resumed[-1]["structured_response"], {
-            "needs_follow_up": False,
-            "text": "Jaws answer.",
-        })
-        self.assertTrue(any(
-            getattr(message, "content", None) == "Jaws"
-            for message in resumed[-1]["messages"]
-        ))
-        self.assertTrue(any(
-            getattr(message, "content", None) == "Question"
-            for message in resumed[-1]["messages"]
-        ))

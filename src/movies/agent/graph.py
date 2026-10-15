@@ -9,6 +9,9 @@ from langgraph.types import interrupt
 
 class AgentState(MessagesState):
     structured_response: NotRequired[dict]
+    follow_up_feedback: NotRequired[str]
+    procedural_memory_applied: NotRequired[bool]
+    escalate_follow_up: NotRequired[bool]
 
 
 class MovieAgent:
@@ -22,6 +25,7 @@ class MovieAgent:
         response_schema,
         max_searches,
         apply_procedural_memory=None,
+        should_escalate_follow_up=None,
     ):
         self._model = model.bind_tools(tools, response_format=response_schema)
         self._system_prompt = system_prompt
@@ -29,6 +33,7 @@ class MovieAgent:
         self._max_searches = max_searches
         self._searches_used = 0
         self._apply_procedural_memory = apply_procedural_memory
+        self._should_escalate_follow_up = should_escalate_follow_up
         self._graph = self._build_graph(tools)
 
     async def astream(self, state, stream_mode, config, reset_searches=True):
@@ -42,6 +47,9 @@ class MovieAgent:
 
         graph.add_node("model", self._call_model)
         graph.add_node("decision", self._apply_decision)
+        graph.add_node("escalation", self._check_escalation)
+        graph.add_node("review_follow_up", self._review_follow_up)
+        graph.add_node("resolve_feedback", self._resolve_feedback)
         graph.add_node("clarify", self._request_clarification)
         graph.add_node("tools", ToolNode(tools, awrap_tool_call=self._limit_searches))
 
@@ -52,9 +60,16 @@ class MovieAgent:
             {"tools": "tools", "decision": "decision"},
         )
         graph.add_edge("tools", "model")
+        graph.add_edge("decision", "escalation")
         graph.add_conditional_edges(
-            "decision",
-            self._after_decision,
+            "escalation",
+            self._after_escalation,
+            {"review_follow_up": "review_follow_up", "clarify": "clarify", END: END},
+        )
+        graph.add_edge("review_follow_up", "resolve_feedback")
+        graph.add_conditional_edges(
+            "resolve_feedback",
+            self._after_feedback_resolution,
             {"clarify": "clarify", END: END},
         )
         graph.add_edge("clarify", "model")
@@ -79,15 +94,69 @@ class MovieAgent:
 
     async def _apply_decision(self, state):
         if self._apply_procedural_memory is None:
-            return {}
-        reply = await self._apply_procedural_memory(
-            self._response_schema.model_validate(state["structured_response"]),
-            state["messages"],
-        )
-        return {"structured_response": reply.model_dump()}
+            return {"procedural_memory_applied": False}
+        original_reply = self._response_schema.model_validate(state["structured_response"])
+        reply = await self._apply_procedural_memory(original_reply, state["messages"])
+        return {
+            "structured_response": reply.model_dump(),
+            "procedural_memory_applied": reply is not original_reply,
+        }
+
+    async def _check_escalation(self, state):
+        if (
+            state.get("procedural_memory_applied")
+            or self._should_escalate_follow_up is None
+        ):
+            return {"escalate_follow_up": False}
+        reply = self._response_schema.model_validate(state["structured_response"])
+        return {
+            "escalate_follow_up": await self._should_escalate_follow_up(reply, state["messages"]),
+        }
 
     @staticmethod
-    def _after_decision(state):
+    def _after_escalation(state):
+        if state["escalate_follow_up"]:
+            return "review_follow_up"
+        if state["structured_response"]["needs_follow_up"]:
+            return "clarify"
+        return END
+
+    @staticmethod
+    def _review_follow_up(state):
+        reply = state["structured_response"]
+        feedback = interrupt({
+            "kind": "follow_up_review",
+            "question": "Should I use this tentative decision?",
+            "tentative_decision": "FOLLOW_UP" if reply["needs_follow_up"] else "NO_FOLLOW_UP",
+            "proposed_follow_up": reply["text"] if reply["needs_follow_up"] else None,
+            "choices": ["yes", "no", "skip"],
+        })
+        return {"follow_up_feedback": feedback}
+
+    @staticmethod
+    def _resolve_feedback(state):
+        reply = state["structured_response"]
+        feedback = state["follow_up_feedback"]
+        tentative_needs_follow_up = reply["needs_follow_up"]
+        needs_follow_up = {
+            "yes": tentative_needs_follow_up,
+            "no": not tentative_needs_follow_up,
+            "skip": tentative_needs_follow_up,
+        }[feedback]
+        if needs_follow_up == tentative_needs_follow_up:
+            text = reply["text"]
+        elif needs_follow_up:
+            text = "What movie or detail should I use to narrow the corpus search?"
+        else:
+            text = "I can’t answer that from the retrieved evidence."
+        return {"structured_response": {
+            **reply,
+            "needs_follow_up": needs_follow_up,
+            "text": text,
+        }}
+
+    @staticmethod
+    def _after_feedback_resolution(state):
         if state["structured_response"]["needs_follow_up"]:
             return "clarify"
         return END
@@ -95,7 +164,10 @@ class MovieAgent:
     @staticmethod
     def _request_clarification(state):
         reply = state["structured_response"]
-        clarification = interrupt({"question": reply["text"]})
+        clarification = interrupt({
+            "kind": "clarification",
+            "question": reply["text"],
+        })
         return {"messages": [HumanMessage(content=clarification)]}
 
     async def _limit_searches(self, request, execute):
