@@ -54,6 +54,7 @@ class MovieAgent:
         graph.add_node("escalation", self._check_escalation)
         graph.add_node("review_follow_up", self._review_follow_up)
         graph.add_node("resolve_feedback", self._resolve_feedback)
+        graph.add_node("search_limit_reached", self._search_limit_reached)
         graph.add_node("clarify", self._request_clarification)
         graph.add_node("tools", ToolNode(tools, awrap_tool_call=self._limit_searches))
 
@@ -68,14 +69,20 @@ class MovieAgent:
         graph.add_conditional_edges(
             "escalation",
             self._after_escalation,
-            {"review_follow_up": "review_follow_up", "clarify": "clarify", END: END},
+            {
+                "review_follow_up": "review_follow_up",
+                "clarify": "clarify",
+                "search_limit_reached": "search_limit_reached",
+                END: END,
+            },
         )
         graph.add_edge("review_follow_up", "resolve_feedback")
         graph.add_conditional_edges(
             "resolve_feedback",
             self._after_feedback_resolution,
-            {"clarify": "clarify", END: END},
+            {"clarify": "clarify", "search_limit_reached": "search_limit_reached", END: END},
         )
+        graph.add_edge("search_limit_reached", END)
         graph.add_edge("clarify", "model")
 
         return graph.compile(checkpointer=InMemorySaver())
@@ -109,6 +116,7 @@ class MovieAgent:
     async def _check_escalation(self, state):
         if (
             state.get("procedural_memory_applied")
+            or self._searches_total >= self._max_searches_total
             or self._should_escalate_follow_up is None
         ):
             return {"escalate_follow_up": False}
@@ -117,13 +125,14 @@ class MovieAgent:
             "escalate_follow_up": await self._should_escalate_follow_up(reply, state["messages"]),
         }
 
-    @staticmethod
-    def _after_escalation(state):
+    def _after_escalation(self, state):
+        if not state["structured_response"]["needs_follow_up"]:
+            return END
+        if self._searches_total >= self._max_searches_total:
+            return "search_limit_reached"
         if state["escalate_follow_up"]:
             return "review_follow_up"
-        if state["structured_response"]["needs_follow_up"]:
-            return "clarify"
-        return END
+        return "clarify"
 
     @staticmethod
     def _review_follow_up(state):
@@ -159,11 +168,21 @@ class MovieAgent:
             "text": text,
         }}
 
+    def _after_feedback_resolution(self, state):
+        if not state["structured_response"]["needs_follow_up"]:
+            return END
+        if self._searches_total >= self._max_searches_total:
+            return "search_limit_reached"
+        return "clarify"
+
     @staticmethod
-    def _after_feedback_resolution(state):
-        if state["structured_response"]["needs_follow_up"]:
-            return "clarify"
-        return END
+    def _search_limit_reached(state):
+        reply = state["structured_response"]
+        return {"structured_response": {
+            **reply,
+            "needs_follow_up": False,
+            "text": "I can’t retrieve more evidence because this run has reached its search limit.",
+        }}
 
     def _request_clarification(self, state):
         reply = state["structured_response"]

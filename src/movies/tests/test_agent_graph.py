@@ -303,3 +303,50 @@ class SearchBudgetTests(SimpleTestCase):
                 self.assertEqual(agent._searches_this_phase, 3)
                 self.assertEqual(agent._searches_total, 3)
                 self.assertEqual(calls, ["Jaws", "Jaws", "Jaws"])
+
+class ExhaustedBudgetModel(BudgetModel):
+    async def ainvoke(self, messages):
+        results = [message for message in messages if isinstance(message, ToolMessage)]
+        clarifications = [
+            message for message in messages
+            if getattr(message, "content", None) in {"Jaws", "more detail"}
+        ]
+        thresholds = (4, 8, 10)
+        phase = len(clarifications)
+        if len(results) < thresholds[phase]:
+            return AIMessage(content="", tool_calls=[{
+                "name": "search_movies",
+                "args": {"query": f"phase {phase}"},
+                "id": f"call-{len(results) + 1}",
+            }])
+        return AIMessage(content="", additional_kwargs={"parsed": Reply(
+            needs_follow_up=True, text="Which movie are you asking about?",
+        )})
+
+
+class ExhaustedSearchBudgetTests(SimpleTestCase):
+    def test_total_limit_ends_a_follow_up_instead_of_interrupting_again(self):
+        calls = []
+
+        @tool
+        async def search_movies(query: str):
+            """Search the movie corpus."""
+            calls.append(query)
+            return "result"
+
+        agent = MovieAgent(
+            ExhaustedBudgetModel(), [search_movies], "Use the corpus.", Reply,
+            max_searches=3, max_searches_total=7,
+            should_escalate_follow_up=do_not_escalate,
+        )
+        async_to_sync(collect_states)(agent)
+        async_to_sync(resume)(agent, "Jaws")
+        final = async_to_sync(resume)(agent, "more detail")
+
+        self.assertEqual(len(calls), 7)
+        self.assertEqual(agent._searches_total, 7)
+        self.assertEqual(final[-1]["structured_response"], {
+            "needs_follow_up": False,
+            "text": "I can’t retrieve more evidence because this run has reached its search limit.",
+        })
+        self.assertNotIn("__interrupt__", final[-1])
