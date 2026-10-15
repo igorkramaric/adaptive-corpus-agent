@@ -69,7 +69,8 @@ SYSTEM_PROMPT = (
 
 
 EXIT_COMMANDS = {"exit", "quit"}
-MAX_SEARCHES_PER_TURN = 3
+MAX_SEARCHES_PER_PHASE = 3
+MAX_SEARCHES_PER_RUN = 7
 MODEL_NAME = "gpt-5.4-mini"
 
 
@@ -130,7 +131,8 @@ class AgentLoop:
             tools,
             system_prompt=SYSTEM_PROMPT,
             response_schema=AgentReply,
-            max_searches=MAX_SEARCHES_PER_TURN,
+            max_searches=MAX_SEARCHES_PER_PHASE,
+            max_searches_total=MAX_SEARCHES_PER_RUN,
             apply_procedural_memory=self._apply_procedural_memory,
             should_escalate_follow_up=self._should_escalate_follow_up,
         )

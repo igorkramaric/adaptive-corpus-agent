@@ -24,6 +24,7 @@ class MovieAgent:
         system_prompt,
         response_schema,
         max_searches,
+        max_searches_total=7,
         apply_procedural_memory=None,
         should_escalate_follow_up=None,
     ):
@@ -31,14 +32,17 @@ class MovieAgent:
         self._system_prompt = system_prompt
         self._response_schema = response_schema
         self._max_searches = max_searches
-        self._searches_used = 0
+        self._max_searches_total = max_searches_total
+        self._searches_this_phase = 0
+        self._searches_total = 0
         self._apply_procedural_memory = apply_procedural_memory
         self._should_escalate_follow_up = should_escalate_follow_up
         self._graph = self._build_graph(tools)
 
     async def astream(self, state, stream_mode, config, reset_searches=True):
         if reset_searches:
-            self._searches_used = 0
+            self._searches_this_phase = 0
+            self._searches_total = 0
         async for update in self._graph.astream(state, config, stream_mode=stream_mode):
             yield update
 
@@ -161,26 +165,30 @@ class MovieAgent:
             return "clarify"
         return END
 
-    @staticmethod
-    def _request_clarification(state):
+    def _request_clarification(self, state):
         reply = state["structured_response"]
         clarification = interrupt({
             "kind": "clarification",
             "question": reply["text"],
         })
+        self._searches_this_phase = 0
         return {"messages": [HumanMessage(content=clarification)]}
 
     async def _limit_searches(self, request, execute):
         if request.tool_call["name"] != "search_movies":
             return await execute(request)
-        if self._searches_used >= self._max_searches:
+        if (
+            self._searches_total >= self._max_searches_total
+            or self._searches_this_phase >= self._max_searches
+        ):
             return ToolMessage(
                 content="Tool call limit exceeded. Do not call 'search_movies' again.",
                 name="search_movies",
                 tool_call_id=request.tool_call["id"],
                 status="error",
             )
-        self._searches_used += 1
+        self._searches_this_phase += 1
+        self._searches_total += 1
         return await execute(request)
 
     def _structured_response(self, response):

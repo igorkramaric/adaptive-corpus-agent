@@ -145,7 +145,7 @@ class AskMovieTests(SimpleTestCase):
 
         self.assertEqual(answer, "Agent final answer.")
         self.assertEqual(movie_agent.call_args.kwargs["response_schema"], loop.AgentReply)
-        self.assertEqual(movie_agent.call_args.kwargs["max_searches"], loop.MAX_SEARCHES_PER_TURN)
+        self.assertEqual(movie_agent.call_args.kwargs["max_searches"], loop.MAX_SEARCHES_PER_PHASE)
         callback = chat_openai.call_args.kwargs["callbacks"][0]
         self.assertEqual(callback.model_name, loop.MODEL_NAME)
         self.assertEqual(chat_openai.call_args.kwargs["temperature"], 0)
