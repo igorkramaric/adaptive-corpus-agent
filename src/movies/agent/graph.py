@@ -1,3 +1,4 @@
+import logging
 from typing import NotRequired
 
 from langchain_core.messages import HumanMessage, SystemMessage, ToolMessage
@@ -7,11 +8,17 @@ from langgraph.prebuilt import ToolNode
 from langgraph.types import interrupt
 
 
+logger = logging.getLogger(__name__)
+
+
 class AgentState(MessagesState):
     structured_response: NotRequired[dict]
     follow_up_feedback: NotRequired[str]
     procedural_memory_applied: NotRequired[bool]
     escalate_follow_up: NotRequired[bool]
+    tentative_response: NotRequired[dict]
+    candidate_procedure: NotRequired[dict | None]
+    procedure_approval: NotRequired[str]
 
 
 class MovieAgent:
@@ -27,6 +34,8 @@ class MovieAgent:
         max_searches_total=7,
         apply_procedural_memory=None,
         should_escalate_follow_up=None,
+        generate_procedure=None,
+        save_procedure=None,
     ):
         self._model = model.bind_tools(tools, response_format=response_schema)
         self._system_prompt = system_prompt
@@ -37,6 +46,8 @@ class MovieAgent:
         self._searches_total = 0
         self._apply_procedural_memory = apply_procedural_memory
         self._should_escalate_follow_up = should_escalate_follow_up
+        self._generate_procedure = generate_procedure
+        self._save_procedure = save_procedure
         self._graph = self._build_graph(tools)
 
     async def astream(self, state, stream_mode, config, reset_searches=True):
@@ -54,6 +65,10 @@ class MovieAgent:
         graph.add_node("escalation", self._check_escalation)
         graph.add_node("review_follow_up", self._review_follow_up)
         graph.add_node("resolve_feedback", self._resolve_feedback)
+        graph.add_node("generate_procedure", self._generate_candidate)
+        graph.add_node("approve_procedure", self._approve_candidate)
+        graph.add_node("save_procedure", self._save_candidate)
+        graph.add_node("continue_after_review", lambda state: {})
         graph.add_node("search_limit_reached", self._search_limit_reached)
         graph.add_node("clarify", self._request_clarification)
         graph.add_node("tools", ToolNode(tools, awrap_tool_call=self._limit_searches))
@@ -79,6 +94,18 @@ class MovieAgent:
         graph.add_edge("review_follow_up", "resolve_feedback")
         graph.add_conditional_edges(
             "resolve_feedback",
+            self._after_feedback_learning,
+            {"generate_procedure": "generate_procedure", "continue_after_review": "continue_after_review"},
+        )
+        graph.add_conditional_edges(
+            "generate_procedure",
+            lambda state: "approve_procedure" if state.get("candidate_procedure") else "continue_after_review",
+            {"approve_procedure": "approve_procedure", "continue_after_review": "continue_after_review"},
+        )
+        graph.add_edge("approve_procedure", "save_procedure")
+        graph.add_edge("save_procedure", "continue_after_review")
+        graph.add_conditional_edges(
+            "continue_after_review",
             self._after_feedback_resolution,
             {"clarify": "clarify", "search_limit_reached": "search_limit_reached", END: END},
         )
@@ -144,7 +171,12 @@ class MovieAgent:
             "proposed_follow_up": reply["text"] if reply["needs_follow_up"] else None,
             "choices": ["yes", "no", "skip"],
         })
-        return {"follow_up_feedback": feedback}
+        return {
+            "follow_up_feedback": feedback,
+            "tentative_response": dict(reply),
+            "candidate_procedure": None,
+            "procedure_approval": "",
+        }
 
     @staticmethod
     def _resolve_feedback(state):
@@ -167,6 +199,49 @@ class MovieAgent:
             "needs_follow_up": needs_follow_up,
             "text": text,
         }}
+
+    def _after_feedback_learning(self, state):
+        if state["follow_up_feedback"] in {"yes", "no"} and self._generate_procedure is not None:
+            return "generate_procedure"
+        return "continue_after_review"
+
+    async def _generate_candidate(self, state):
+        try:
+            candidate = await self._generate_procedure(
+                state["messages"],
+                state["tentative_response"],
+                state["structured_response"],
+                state["follow_up_feedback"],
+            )
+            return {"candidate_procedure": candidate}
+        except Exception:
+            logger.exception("Procedural rule generation failed")
+            return {"candidate_procedure": None}
+
+    @staticmethod
+    def _approve_candidate(state):
+        approval = interrupt({
+            "kind": "procedure_approval",
+            "question": "Store this procedural rule?",
+            "candidate": state["candidate_procedure"],
+            "decision": (
+                "FOLLOW_UP" if state["structured_response"]["needs_follow_up"] else "NO_FOLLOW_UP"
+            ),
+            "choices": ["approve", "reject"],
+        })
+        return {"procedure_approval": approval}
+
+    async def _save_candidate(self, state):
+        if state["procedure_approval"] != "approve" or self._save_procedure is None:
+            return {}
+        try:
+            await self._save_procedure(
+                state["candidate_procedure"],
+                "FOLLOW_UP" if state["structured_response"]["needs_follow_up"] else "NO_FOLLOW_UP",
+            )
+        except Exception:
+            logger.exception("Approved procedural rule could not be saved")
+        return {}
 
     def _after_feedback_resolution(self, state):
         if not state["structured_response"]["needs_follow_up"]:

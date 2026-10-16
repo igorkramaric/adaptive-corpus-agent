@@ -350,3 +350,104 @@ class ExhaustedSearchBudgetTests(SimpleTestCase):
             "text": "I can’t retrieve more evidence because this run has reached its search limit.",
         })
         self.assertNotIn("__interrupt__", final[-1])
+
+
+class ProceduralLearningTests(SimpleTestCase):
+    def make_agent(self, model=None):
+        from unittest.mock import AsyncMock
+
+        self.candidate = {
+            "situation": "Retrieved passages only mention an out-of-scope entity incidentally.",
+            "procedure": "Finish with a corpus limitation when clarification cannot improve retrieval.",
+        }
+        self.generate = AsyncMock(return_value=self.candidate)
+        self.save = AsyncMock()
+        return MovieAgent(
+            model or ClarificationModel(), [], "Use the corpus.", Reply,
+            max_searches=3, should_escalate_follow_up=escalate,
+            generate_procedure=self.generate, save_procedure=self.save,
+        )
+
+    def test_yes_generates_one_candidate_and_waits_for_approval(self):
+        agent = self.make_agent()
+        async_to_sync(collect_states)(agent)
+
+        states = async_to_sync(resume)(agent, "yes")
+
+        self.generate.assert_awaited_once()
+        messages, tentative, resolved, feedback = self.generate.await_args.args
+        self.assertTrue(messages)
+        self.assertTrue(tentative["needs_follow_up"])
+        self.assertTrue(resolved["needs_follow_up"])
+        self.assertEqual(feedback, "yes")
+        payload = states[-1]["__interrupt__"][0].value
+        self.assertEqual(payload["kind"], "procedure_approval")
+        self.assertEqual(payload["candidate"], self.candidate)
+        self.assertEqual(payload["choices"], ["approve", "reject"])
+        self.save.assert_not_awaited()
+
+    def test_no_passes_the_corrected_decision_to_generation(self):
+        agent = self.make_agent()
+        async_to_sync(collect_states)(agent)
+
+        states = async_to_sync(resume)(agent, "no")
+
+        _, tentative, resolved, feedback = self.generate.await_args.args
+        self.assertTrue(tentative["needs_follow_up"])
+        self.assertFalse(resolved["needs_follow_up"])
+        self.assertEqual(feedback, "no")
+        self.assertEqual(states[-1]["__interrupt__"][0].value["decision"], "NO_FOLLOW_UP")
+
+    def test_skip_generates_and_saves_nothing(self):
+        agent = self.make_agent()
+        async_to_sync(collect_states)(agent)
+
+        states = async_to_sync(resume)(agent, "skip")
+
+        self.generate.assert_not_awaited()
+        self.save.assert_not_awaited()
+        self.assertEqual(states[-1]["__interrupt__"][0].value["kind"], "clarification")
+
+    def test_approved_candidate_is_saved_with_resolved_decision(self):
+        agent = self.make_agent()
+        async_to_sync(collect_states)(agent)
+        async_to_sync(resume)(agent, "no")
+
+        states = async_to_sync(resume)(agent, "approve")
+
+        self.generate.assert_awaited_once()
+        self.save.assert_awaited_once_with(self.candidate, "NO_FOLLOW_UP")
+        self.assertFalse(states[-1]["structured_response"]["needs_follow_up"])
+        self.assertNotIn("__interrupt__", states[-1])
+
+    def test_rejection_saves_nothing_and_continues_to_clarification(self):
+        agent = self.make_agent()
+        async_to_sync(collect_states)(agent)
+        async_to_sync(resume)(agent, "yes")
+
+        states = async_to_sync(resume)(agent, "reject")
+
+        self.save.assert_not_awaited()
+        self.assertEqual(states[-1]["__interrupt__"][0].value["kind"], "clarification")
+
+    def test_generation_failure_preserves_resolved_decision(self):
+        agent = self.make_agent()
+        self.generate.side_effect = RuntimeError("model unavailable")
+        async_to_sync(collect_states)(agent)
+
+        with self.assertLogs("movies.agent.graph", level="ERROR"):
+            states = async_to_sync(resume)(agent, "no")
+
+        self.assertFalse(states[-1]["structured_response"]["needs_follow_up"])
+        self.save.assert_not_awaited()
+
+    def test_save_failure_preserves_resolved_decision(self):
+        agent = self.make_agent()
+        self.save.side_effect = RuntimeError("store unavailable")
+        async_to_sync(collect_states)(agent)
+        async_to_sync(resume)(agent, "yes")
+
+        with self.assertLogs("movies.agent.graph", level="ERROR"):
+            states = async_to_sync(resume)(agent, "approve")
+
+        self.assertEqual(states[-1]["__interrupt__"][0].value["kind"], "clarification")

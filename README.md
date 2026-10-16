@@ -209,6 +209,22 @@ an attempted fourth call is returned to the model as a tool-limit message.
 Routine MCP and HTTP
 info logs and model-loading progress bars are suppressed; warnings remain visible.
 
+## Learning from reviewed follow-up decisions
+
+Run `python src/manage.py ask_movie "Your question"`. When the agent escalates
+a tentative decision for review, `yes` agrees, `no` reverses it, and `skip`
+continues without learning. For `yes` or `no`, the model proposes exactly one
+short rule and its applicable situation. Enter `approve` or `reject` at the
+next pause. Only approval saves the rule, situation, and resolved
+`FOLLOW_UP`/`NO_FOLLOW_UP` decision to the existing PostgreSQL procedural store.
+The current task then continues with the reviewed decision.
+
+Inspect saved rules with `python src/manage.py memory list` and reset them with
+`python src/manage.py memory clear`. Evaluation runs stop at the first review
+or clarification without requesting input, generating rules, or saving memory.
+Generation and storage failures are logged and the reviewed decision still
+continues. Approval pauses only survive within the current CLI process.
+
 ## Movie agent evaluation
 
 The editable evaluation cases live in `src/movies/evaluations/cases.py`. They

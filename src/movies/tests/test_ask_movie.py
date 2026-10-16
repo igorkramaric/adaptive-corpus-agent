@@ -306,3 +306,73 @@ class AskMovieTests(SimpleTestCase):
         self.assertEqual(reply.text, "Which movie are you asking about?")
         self.assertEqual(output, ["Agent: Which movie are you asking about?"])
         input_.assert_not_awaited()
+
+
+class ProceduralLearningCLITests(SimpleTestCase):
+    def test_cli_displays_rule_and_reprompts_before_approval(self):
+        output = []
+        agent_loop = loop.AgentLoop("What happened during production?", output.append)
+        candidate = {
+            "situation": "Evidence cannot establish the requested fact.",
+            "procedure": "Report the limitation when clarification would not help.",
+        }
+        generate = AsyncMock(return_value=candidate)
+        save = AsyncMock()
+        escalate = AsyncMock(return_value=True)
+        agent = GraphMovieAgent(
+            ClarificationModel(), [], "Use the corpus.", loop.AgentReply, max_searches=3,
+            should_escalate_follow_up=escalate,
+            generate_procedure=generate, save_procedure=save,
+        )
+        with patch.object(
+            agent_loop, "_terminal_input", new_callable=AsyncMock,
+            side_effect=["no", "maybe", "approve"],
+        ):
+            answer = async_to_sync(agent_loop._run_conversation)(agent, stop_after_follow_up=False)
+
+        save.assert_awaited_once_with(candidate, "NO_FOLLOW_UP")
+        self.assertIn(f"Agent: Candidate rule: {candidate['procedure']}", output)
+        self.assertIn("Please enter approve or reject.", output)
+        self.assertEqual(answer, "I can’t answer that from the retrieved evidence.")
+
+    def test_storage_uses_the_existing_memory_structure(self):
+        agent_loop = loop.AgentLoop("Question")
+        candidate = {"situation": "A general situation.", "procedure": "A reusable rule."}
+        with patch("movies.agent.loop.store_procedure", return_value="memory-id") as save:
+            async_to_sync(agent_loop._save_procedure)(candidate, "NO_FOLLOW_UP")
+        save.assert_called_once_with(
+            candidate["situation"], candidate["procedure"], metadata={"decision": "NO_FOLLOW_UP"},
+        )
+
+    def test_rule_generator_receives_tentative_and_corrected_decisions(self):
+        agent_loop = loop.AgentLoop("Question")
+        candidate = loop.ProceduralRuleCandidate(situation="General context.", procedure="A rule.")
+        agent_loop._rule_generator = AsyncMock()
+        agent_loop._rule_generator.ainvoke.return_value = candidate
+        result = async_to_sync(agent_loop._generate_procedure)(
+            [{"role": "user", "content": "Question"}],
+            {"needs_follow_up": True, "text": "Which film?"},
+            {"needs_follow_up": False, "text": "Corpus limitation."},
+            "no",
+        )
+        self.assertEqual(result, candidate.model_dump())
+        context = agent_loop._rule_generator.ainvoke.await_args.args[0][1].content
+        self.assertIn("Current needs_follow_up: True", context)
+        self.assertIn("Human feedback: no", context)
+        self.assertIn("Resolved needs_follow_up: False", context)
+
+    def test_eval_stops_at_review_without_generating_or_saving(self):
+        agent_loop = loop.AgentLoop("Question", lambda _: None)
+        generate = AsyncMock()
+        save = AsyncMock()
+        agent = GraphMovieAgent(
+            ClarificationModel(), [], "Use the corpus.", loop.AgentReply, max_searches=3,
+            should_escalate_follow_up=AsyncMock(return_value=True),
+            generate_procedure=generate, save_procedure=save,
+        )
+        with patch.object(agent_loop, "_terminal_input", new_callable=AsyncMock) as input_:
+            reply = async_to_sync(agent_loop._run_conversation)(agent, stop_after_follow_up=True)
+        self.assertTrue(reply.needs_follow_up)
+        input_.assert_not_awaited()
+        generate.assert_not_awaited()
+        save.assert_not_awaited()
