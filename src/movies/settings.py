@@ -15,6 +15,7 @@ from pathlib import Path
 
 env = os.environ
 
+
 def get_env_bool(key, default=False):
     val = env.get(key, default)
 
@@ -28,7 +29,6 @@ def get_env_bool(key, default=False):
         val = default
 
     return val
-
 
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.

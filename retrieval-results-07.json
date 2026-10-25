@@ -1,0 +1,238 @@
+{
+  "max_distance": 0.7,
+  "backends": {
+    "pgvector": {
+      "relevant_passage_at_5": 0,
+      "enough_supported_titles_at_10": 1,
+      "errors": 0,
+      "total": 1,
+      "cases": [
+        {
+          "id": "cuckoos_nest_location",
+          "query": "Which film was shot at an actual psychiatric hospital in Oregon?",
+          "evidence": [
+            {
+              "title": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "passages": [
+                "Oregon State Hospital, an actual psychiatric hospital",
+                "Oregon State Hospital, an actual mental hospital"
+              ]
+            }
+          ],
+          "required_titles": 1,
+          "relevant_passage_at_5": false,
+          "enough_supported_titles_at_10": true,
+          "supported_titles_at_10": [
+            {
+              "title": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975
+            }
+          ],
+          "relevant_ranks": [
+            10
+          ],
+          "results": [
+            {
+              "movie": "A Woman Under the Influence",
+              "year": 1974,
+              "section": "See also",
+              "subsection": "",
+              "distance": 0.45990474465915754,
+              "text": "Mental illness in film"
+            },
+            {
+              "movie": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "section": "See also",
+              "subsection": "",
+              "distance": 0.4699476820511055,
+              "text": "Mental illness in film"
+            },
+            {
+              "movie": "A Woman Under the Influence",
+              "year": 1974,
+              "section": "See also",
+              "subsection": "",
+              "distance": 0.47997841835665067,
+              "text": "Bipolar disorder"
+            },
+            {
+              "movie": "Harold and Maude",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "",
+              "distance": 0.4916172946639962,
+              "text": "hole to her apparent death) in San Francisco, the Emeryville mudflats (Harold discovers Maude's concentration camp tattoo), Oakland, the Santa Cruz Beach Boardwalk (amusement park), Peninsula Hospital in Burlingame (Maude is hospitalized), and Mori Point in Pacifica (Harold drives his car off a cliff)."
+            },
+            {
+              "movie": "Vanishing Point",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "Filming",
+              "distance": 0.5145688652991938,
+              "text": "Wendover, Utah"
+            },
+            {
+              "movie": "Harold and Maude",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "",
+              "distance": 0.5344376738890384,
+              "text": "Thomas Aquinas Church in Palo Alto (the church funeral where Harold first meets Maude), Oyster Point Boulevard in South San Francisco (Maude's railroad car), an abandoned warehouse at the Southern Pacific Railroad Bayshore Yard in Brisbane (Glaucus' studio), Half Moon Bay, Golden Gate National Cemetery in San Bruno, Redwood City (Maude rescues a street tree to be transplanted to the forest), the Dumbarton Bridge (a motorcycle officer pulls over Harold and Maude on their way to replant the tree), Sutro Heights Park (Harold rides in a limousine and walks with Uncle Victor) and the ruins of the Sutro Baths (Maude poses as a protester and later falls through a hole to her apparent death) in San Francisco, the Emeryville mudflats (Harold discovers Maude's concentration camp tattoo), Oakland,"
+            },
+            {
+              "movie": "Vanishing Point",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "Filming",
+              "distance": 0.5378455727468523,
+              "text": "Thompson Springs, Utah"
+            },
+            {
+              "movie": "Harlan County USA",
+              "year": 1976,
+              "section": "Production",
+              "subsection": "Interviews",
+              "distance": 0.5419336532393697,
+              "text": "Donald Rasmussen - Black Lung Clinic, West Virginia"
+            },
+            {
+              "movie": "Harold and Maude",
+              "year": 1971,
+              "section": "Introduction",
+              "subsection": "",
+              "distance": 0.5495898248232037,
+              "text": "The screenplay by Colin Higgins began as his master's thesis for film school. Filming took place in and around San Francisco and San Mateo, California, with locations including both Holy Cross Cemetery and Golden Gate National Cemetery, the ruins of the Sutro Baths, Mori Point, and Rosecourt Mansion in Hillsborough, California."
+            },
+            {
+              "movie": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "section": "Production",
+              "subsection": "Filming",
+              "distance": 0.5521612216657503,
+              "text": "The producers decided to shoot the film in the Oregon State Hospital, an actual mental hospital, as this is also the setting of the novel. The hospital's director, Dean Brooks, was supportive of the filming and eventually ended up playing the character of Dr. John Spivey in the film. Brooks identified a patient for each of the actors to shadow, and some of the cast even slept on the wards at night. He also wanted to incorporate his patients into the crew, to which the producers agreed. Douglas recalls that he did not find out until later that many of them were criminally insane."
+            }
+          ]
+        }
+      ]
+    },
+    "weaviate": {
+      "relevant_passage_at_5": 1,
+      "enough_supported_titles_at_10": 1,
+      "errors": 0,
+      "total": 1,
+      "cases": [
+        {
+          "id": "cuckoos_nest_location",
+          "query": "Which film was shot at an actual psychiatric hospital in Oregon?",
+          "evidence": [
+            {
+              "title": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "passages": [
+                "Oregon State Hospital, an actual psychiatric hospital",
+                "Oregon State Hospital, an actual mental hospital"
+              ]
+            }
+          ],
+          "required_titles": 1,
+          "relevant_passage_at_5": true,
+          "enough_supported_titles_at_10": true,
+          "supported_titles_at_10": [
+            {
+              "title": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975
+            }
+          ],
+          "relevant_ranks": [
+            1,
+            4
+          ],
+          "results": [
+            {
+              "movie": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "section": "Introduction",
+              "subsection": "",
+              "distance": 0.6411085724830627,
+              "text": "Originally announced in 1962 with Kirk Douglas starring, the film took 13 years to develop. Filming finally began in January 1975 and lasted three months, on location in Salem, Oregon, and the surrounding area, and in Depoe Bay on the north Oregon coast. The producers shot the film in the Oregon State Hospital, an actual psychiatric hospital, which is also the novel's setting. The hospital is still in operation, though the original buildings in the film have been demolished. The film was released on November 19, 1975."
+            },
+            {
+              "movie": "A Woman Under the Influence",
+              "year": 1974,
+              "section": "See also",
+              "subsection": "",
+              "distance": 0.5,
+              "text": "Mental illness in film"
+            },
+            {
+              "movie": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "section": "See also",
+              "subsection": "",
+              "distance": 0.4691462218761444,
+              "text": "Mental illness in film"
+            },
+            {
+              "movie": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "section": "Production",
+              "subsection": "Filming",
+              "distance": 0.44369804859161377,
+              "text": "The producers decided to shoot the film in the Oregon State Hospital, an actual mental hospital, as this is also the setting of the novel. The hospital's director, Dean Brooks, was supportive of the filming and eventually ended up playing the character of Dr. John Spivey in the film. Brooks identified a patient for each of the actors to shadow, and some of the cast even slept on the wards at night. He also wanted to incorporate his patients into the crew, to which the producers agreed. Douglas recalls that he did not find out until later that many of them were criminally insane."
+            },
+            {
+              "movie": "A Woman Under the Influence",
+              "year": 1974,
+              "section": "See also",
+              "subsection": "",
+              "distance": 0.43832889199256897,
+              "text": "Bipolar disorder"
+            },
+            {
+              "movie": "Harold and Maude",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "",
+              "distance": 0.40257254242897034,
+              "text": "hole to her apparent death) in San Francisco, the Emeryville mudflats (Harold discovers Maude's concentration camp tattoo), Oakland, the Santa Cruz Beach Boardwalk (amusement park), Peninsula Hospital in Burlingame (Maude is hospitalized), and Mori Point in Pacifica (Harold drives his car off a cliff)."
+            },
+            {
+              "movie": "Vanishing Point",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "Filming",
+              "distance": 0.3320596218109131,
+              "text": "Wendover, Utah"
+            },
+            {
+              "movie": "Harold and Maude",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "",
+              "distance": 0.27101919054985046,
+              "text": "Thomas Aquinas Church in Palo Alto (the church funeral where Harold first meets Maude), Oyster Point Boulevard in South San Francisco (Maude's railroad car), an abandoned warehouse at the Southern Pacific Railroad Bayshore Yard in Brisbane (Glaucus' studio), Half Moon Bay, Golden Gate National Cemetery in San Bruno, Redwood City (Maude rescues a street tree to be transplanted to the forest), the Dumbarton Bridge (a motorcycle officer pulls over Harold and Maude on their way to replant the tree), Sutro Heights Park (Harold rides in a limousine and walks with Uncle Victor) and the ruins of the Sutro Baths (Maude poses as a protester and later falls through a hole to her apparent death) in San Francisco, the Emeryville mudflats (Harold discovers Maude's concentration camp tattoo), Oakland,"
+            },
+            {
+              "movie": "One Flew Over the Cuckoo’s Nest",
+              "year": 1975,
+              "section": "Production",
+              "subsection": "Filming",
+              "distance": 0.2635658383369446,
+              "text": "Principal photography began on January 13, 1975, and concluded about three months later. The film was shot on location in Salem, Oregon, the surrounding area, and the coastal town of Depoe Bay, Oregon."
+            },
+            {
+              "movie": "Vanishing Point",
+              "year": 1971,
+              "section": "Production",
+              "subsection": "Filming",
+              "distance": 0.2605494558811188,
+              "text": "Thompson Springs, Utah"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

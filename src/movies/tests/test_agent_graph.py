@@ -195,6 +195,7 @@ class MovieAgentGraphTests(SimpleTestCase):
         self.assertEqual(calls, ["Jaws", "Jaws", "Jaws"])
         self.assertEqual(blocked.status, "error")
 
+
 class BudgetModel:
     def bind_tools(self, tools, response_format):
         return self
@@ -303,6 +304,7 @@ class SearchBudgetTests(SimpleTestCase):
                 self.assertEqual(agent._searches_this_phase, 3)
                 self.assertEqual(agent._searches_total, 3)
                 self.assertEqual(calls, ["Jaws", "Jaws", "Jaws"])
+
 
 class ExhaustedBudgetModel(BudgetModel):
     async def ainvoke(self, messages):
