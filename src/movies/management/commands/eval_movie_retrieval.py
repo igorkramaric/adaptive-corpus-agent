@@ -15,12 +15,16 @@ from django.core.management.base import BaseCommand, CommandError
 from django.db import connections
 from langsmith import Client, trace, tracing_context
 
-from movies.evaluations.retrieval_cases import RETRIEVAL_CASES
+from movies.evaluations.entity_retrieval_cases import ENTITY_RETRIEVAL_CASES
+from movies.evaluations.standard_retrieval_cases import STANDARD_RETRIEVAL_CASES
 from movies.retrieval import pgvector_search, weaviate_search
 from movies.retrieval.common import DEFAULT_MAX_DISTANCE
 
 
 BACKENDS = {"pgvector": pgvector_search.search, "weaviate": weaviate_search.search}
+
+
+SUITES = {"standard": STANDARD_RETRIEVAL_CASES, "entity": ENTITY_RETRIEVAL_CASES}
 
 
 METRICS = (
@@ -82,6 +86,7 @@ class Command(BaseCommand):
 
     def add_arguments(self, parser):
         parser.add_argument("--backend", choices=(*BACKENDS, "both"), default="both")
+        parser.add_argument("--suite", choices=(*SUITES, "all"), default="standard")
         parser.add_argument("--max-distance", type=float, default=DEFAULT_MAX_DISTANCE)
         parser.add_argument("--output", type=Path, help="Write scores and ranked passages as JSON.")
 
@@ -92,10 +97,12 @@ class Command(BaseCommand):
 
         backend = options["backend"]
         selected = BACKENDS if backend == "both" else (backend,)
+        suite = options["suite"]
+        suites = SUITES if suite == "all" else (suite,)
         client = Client(api_key=settings.LANGSMITH_API_KEY) if settings.LANGSMITH_TRACING else None
         project = f"{settings.LANGSMITH_PROJECT}-retrieval"
         with tracing_context(enabled=client is not None, project_name=project):
-            reports = asyncio.run(self._run(selected, max_distance, client))
+            reports = asyncio.run(self._run(suites, selected, max_distance, client))
         if client is not None:
             self._publish_feedback(client, reports, project)
         output = options["output"]
@@ -103,33 +110,41 @@ class Command(BaseCommand):
             try:
                 output.write_text(json.dumps({
                     "max_distance": max_distance,
-                    "backends": reports,
+                    "suite": suite,
+                    **({"suites": reports} if suite == "all" else {"backends": reports[suite]}),
                 }, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             except OSError as error:
                 raise CommandError(f"Could not write {output}: {error}") from error
 
-        if any(report["errors"] for report in reports.values()):
+        if any(report["errors"] for backends in reports.values() for report in backends.values()):
             raise CommandError("One or more retrieval cases could not run.")
 
-    async def _run(self, selected, max_distance, client):
+    async def _run(self, suites, selected, max_distance, client):
         try:
-            return await self._evaluate(selected, max_distance, client)
+            evaluation_id = str(uuid4())
+            reports = {}
+            for suite in suites:
+                self.stdout.write(f"\nSuite: {suite}")
+                reports[suite] = await self._evaluate(suite, selected, max_distance, client, evaluation_id)
+            return reports
         finally:
             await sync_to_async(connections.close_all)()
 
-    async def _evaluate(self, selected, max_distance, client):
-        evaluation_id = str(uuid4())
+    async def _evaluate(self, suite, selected, max_distance, client, evaluation_id):
         reports = {}
         for backend in selected:
             cases = []
-            for case in RETRIEVAL_CASES:
+            for case in SUITES[suite]:
                 row = asdict(case)
                 try:
                     span = trace(
                         f"movie_retrieval:{backend}", run_type="retriever", client=client,
                         inputs={"query": case.query, "max_distance": max_distance, "limit": 10},
-                        metadata={"backend": backend, "case_id": case.id, "evaluation_id": evaluation_id},
-                        tags=["retrieval-eval", backend],
+                        metadata={
+                            "backend": backend, "case_id": case.id,
+                            "evaluation_id": evaluation_id, "suite": suite,
+                        },
+                        tags=["retrieval-eval", backend, f"suite:{suite}"],
                     ) if client is not None else nullcontext()
                     with span as run:
                         if run is not None:
@@ -176,7 +191,7 @@ class Command(BaseCommand):
     def _publish_feedback(self, client, reports, project):
         try:
             client.flush()
-            for report in reports.values():
+            for report in (report for backends in reports.values() for report in backends.values()):
                 for row in report["cases"]:
                     if "metrics" not in row:
                         continue

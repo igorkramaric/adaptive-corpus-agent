@@ -89,4 +89,4 @@ async def search_movies(
     search_movies_pgvector or search_movies_weaviate to compare backends.
     """
     # return as_tool_results(await search_pgvector(query, movie_title, max_distance, limit))
-    return as_tool_results(await search_weaviate(query, movie_title, max_distance, limit))
+    return as_tool_results(await search_movies_pgvector(query, movie_title, max_distance, limit))

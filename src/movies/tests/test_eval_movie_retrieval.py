@@ -51,7 +51,7 @@ class RetrievalMetricsTests(SimpleTestCase):
         module = "movies.management.commands.eval_movie_retrieval"
         with (
             self.settings(LANGSMITH_TRACING=True, LANGSMITH_API_KEY="test", LANGSMITH_PROJECT="movies"),
-            patch(f"{module}.RETRIEVAL_CASES", [case]),
+            patch(f"{module}.SUITES", {"standard": [case]}),
             patch(f"{module}.BACKENDS", {"pgvector": AsyncMock(return_value=[Passage()])}),
             patch(f"{module}.Client", return_value=client),
             patch(f"{module}.trace", return_value=nullcontext(run)) as trace_run,
@@ -59,7 +59,44 @@ class RetrievalMetricsTests(SimpleTestCase):
             call_command(Command(), backend="pgvector", stdout=StringIO())
 
         self.assertEqual(trace_run.call_args.kwargs["metadata"]["case_id"], "jaws")
+        self.assertEqual(trace_run.call_args.kwargs["metadata"]["suite"], "standard")
+        self.assertIn("suite:standard", trace_run.call_args.kwargs["tags"])
         self.assertEqual(run.end.call_args.kwargs["outputs"]["metrics"]["mrr_at_10"], 1.0)
         client.create_feedback.assert_any_call(
             run_id="test-run", trace_id="test-run", key="precision_at_5", score=0.2,
         )
+
+    def test_all_reports_each_suite_separately(self):
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import AsyncMock
+
+        from django.core.management import call_command
+
+        evidence = (Evidence("Jaws", 1975, ("Mechanical shark",)),)
+        suites = {
+            "standard": (RetrievalCase("original", "Original question", evidence),),
+            "entity": (RetrievalCase("entity", "Entity question", evidence),),
+        }
+        backend = AsyncMock(return_value=[])
+        module = "movies.management.commands.eval_movie_retrieval"
+        stdout = StringIO()
+        with (
+            TemporaryDirectory() as directory,
+            self.settings(LANGSMITH_TRACING=False),
+            patch(f"{module}.SUITES", suites),
+            patch(f"{module}.BACKENDS", {"pgvector": backend}),
+        ):
+            output = Path(directory) / "results.json"
+            call_command(Command(), "--suite", "all", "--backend", "pgvector",
+                         "--output", str(output), stdout=stdout)
+            report = json.loads(output.read_text())
+
+        self.assertEqual(report["suite"], "all")
+        for suite, cases in suites.items():
+            summary = report["suites"][suite]["pgvector"]
+            self.assertEqual(summary["total"], 1)
+            self.assertEqual(summary["cases"][0]["id"], cases[0].id)
+            self.assertIn(f"Suite: {suite}", stdout.getvalue())
+        self.assertEqual(backend.await_count, 2)
