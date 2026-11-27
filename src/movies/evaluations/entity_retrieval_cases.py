@@ -1,56 +1,50 @@
 """Credit and relationship queries labeled against the 100 cleaned articles."""
 
-from movies.evaluations.retrieval_cases import Evidence, RetrievalCase
+from movies.evaluations.retrieval_cases import RetrievalCase
 
 
-CHINATOWN_WRITER = Evidence("Chinatown", 1974, ("written by Robert Towne",))
-NETWORK_WRITER = Evidence("Network", 1976, ("written by Paddy Chayefsky",))
-TAXI_WRITER = Evidence("Taxi Driver", 1976, ("written by Paul Schrader",))
-DOG_WRITER = Evidence("Dog Day Afternoon", 1975, (
-    "The screenplay is written by Frank Pierson",
-    "Frank Pierson was hired to write the screenplay",
-))
-STAR_SOLO = Evidence("Star Wars", 1977, ("Harrison Ford as Han Solo",))
+CHINATOWN_WRITER = "Robert Towne wrote the screenplay for Chinatown (1974)."
+NETWORK_WRITER = "Paddy Chayefsky wrote the screenplay for Network (1976)."
+TAXI_WRITER = "Paul Schrader wrote the screenplay for Taxi Driver (1976)."
+DOG_WRITER = "Frank Pierson wrote the screenplay for Dog Day Afternoon (1975)."
+STAR_SOLO = "Harrison Ford played Han Solo in Star Wars (1977)."
 
-GODFATHER_DIRECTOR = Evidence("The Godfather", 1972, ("directed by Francis Ford Coppola",))
-PART_II_DIRECTOR = Evidence("The Godfather Part II", 1974, ("directed by Francis Ford Coppola",))
-CONVERSATION_DIRECTOR = Evidence("The Conversation", 1974, ("directed by Francis Ford Coppola",))
-APOCALYPSE_DIRECTOR = Evidence("Apocalypse Now", 1979, ("directed by Francis Ford Coppola",))
-MEAN_STREETS_DIRECTOR = Evidence("Mean Streets", 1973, ("directed by Martin Scorsese",))
-TAXI_DIRECTOR = Evidence("Taxi Driver", 1976, ("directed by Martin Scorsese",))
-LAST_WALTZ_DIRECTOR = Evidence("The Last Waltz", 1978, (
-    "He recruited Martin Scorsese to direct",
-    "interviews conducted by director Martin Scorsese",
-))
-DOG_DIRECTOR = Evidence("Dog Day Afternoon", 1975, ("directed by Sidney Lumet",))
-NETWORK_DIRECTOR = Evidence("Network", 1976, ("directed by Sidney Lumet",))
+GODFATHER_DIRECTOR = "Francis Ford Coppola directed The Godfather (1972)."
+PART_II_DIRECTOR = "Francis Ford Coppola directed The Godfather Part II (1974)."
+CONVERSATION_DIRECTOR = "Francis Ford Coppola directed The Conversation (1974)."
+APOCALYPSE_DIRECTOR = "Francis Ford Coppola directed Apocalypse Now (1979)."
+MEAN_STREETS_DIRECTOR = "Martin Scorsese directed Mean Streets (1973)."
+TAXI_DIRECTOR = "Martin Scorsese directed Taxi Driver (1976)."
+LAST_WALTZ_DIRECTOR = "Martin Scorsese directed The Last Waltz (1978)."
+DOG_DIRECTOR = "Sidney Lumet directed Dog Day Afternoon (1975)."
+NETWORK_DIRECTOR = "Sidney Lumet directed Network (1976)."
 
-GODFATHER_CAZALE = Evidence("The Godfather", 1972, ("John Cazale was given the part of Fredo Corleone",))
-PART_II_CAZALE = Evidence("The Godfather Part II", 1974, ("Morgana King, John Cazale, Marianna Hill",))
-CONVERSATION_CAZALE = Evidence("The Conversation", 1974, ("Supporting cast members include John Cazale",))
-DOG_CAZALE = Evidence("Dog Day Afternoon", 1975, ("John Cazale as Sal Naturile",))
-DEER_CAZALE = Evidence("The Deer Hunter", 1978, ("John Cazale as Stanley",))
-CONVERSATION_FORD = Evidence("The Conversation", 1974, ("Harrison Ford and Teri Garr appear in credited roles",))
-APOCALYPSE_FORD = Evidence("Apocalypse Now", 1979, ("Harrison Ford as Colonel G. Lucas",))
-GRAFFITI_FORD = Evidence("American Graffitti", 1973, ("Harrison Ford and Bo Hopkins also appear",))
+GODFATHER_CAZALE = "John Cazale appeared in The Godfather (1972)."
+PART_II_CAZALE = "John Cazale appeared in The Godfather Part II (1974)."
+CONVERSATION_CAZALE = "John Cazale appeared in The Conversation (1974)."
+DOG_CAZALE = "John Cazale played Sal Naturile in Dog Day Afternoon (1975)."
+DEER_CAZALE = "John Cazale played Stanley (Stan or Stosh) in The Deer Hunter (1978)."
+CONVERSATION_FORD = "Harrison Ford appeared in The Conversation (1974)."
+APOCALYPSE_FORD = "Harrison Ford played Colonel G. Lucas in Apocalypse Now (1979)."
+GRAFFITI_FORD = "Harrison Ford appeared in American Graffiti (1973)."
 
-BLAZING_BROOKS = Evidence("Blazing Saddles", 1974, ("directed by Mel Brooks",))
-FRANKENSTEIN_BROOKS = Evidence("Young Frankenstein", 1974, ("directed by Mel Brooks",))
-CHINATOWN_NICHOLSON = Evidence("Chinatown", 1974, ('Jack Nicholson as J. J. "Jake" Gittes',))
-PASSENGER_NICHOLSON = Evidence("The Passenger", 1975, ("Jack Nicholson as David Locke",))
-MEAN_STREETS_DE_NIRO = Evidence("Mean Streets", 1973, ("It stars Harvey Keitel and Robert De Niro",))
-TAXI_DE_NIRO = Evidence("Taxi Driver", 1976, ("it stars Robert De Niro as taxi driver Travis Bickle",))
-GODFATHER_PUZO = Evidence("The Godfather", 1972, ("co-wrote the screenplay with Mario Puzo",))
-PART_II_PUZO = Evidence("The Godfather Part II", 1974, ("Mario Puzo, who co-wrote the screenplay with Coppola",))
+BLAZING_BROOKS = "Mel Brooks directed Blazing Saddles (1974)."
+FRANKENSTEIN_BROOKS = "Mel Brooks directed Young Frankenstein (1974)."
+CHINATOWN_NICHOLSON = "Jack Nicholson played Jake Gittes in Chinatown (1974)."
+PASSENGER_NICHOLSON = "Jack Nicholson played David Locke in The Passenger (1975)."
+MEAN_STREETS_DE_NIRO = "Robert De Niro appeared in Mean Streets (1973)."
+TAXI_DE_NIRO = "Robert De Niro appeared in Taxi Driver (1976)."
+GODFATHER_PUZO = "Mario Puzo co-wrote the screenplay for The Godfather (1972)."
+PART_II_PUZO = "Mario Puzo co-wrote the screenplay for The Godfather Part II (1974)."
 
-CONVERSATION_HACKMAN = Evidence("The Conversation", 1974, ("Gene Hackman as surveillance expert Harry Caul",))
-NIGHT_MOVES_HACKMAN = Evidence("Night Moves", 1975, ("It stars Gene Hackman as an ex-professional football player",))
-DOG_PACINO = Evidence("Dog Day Afternoon", 1975, ("Al Pacino as Sonny Wortzik",))
-GODFATHER_PACINO = Evidence("The Godfather", 1972, ("Michael (Al Pacino)",))
-APOCALYPSE_BRANDO = Evidence("Apocalypse Now", 1979, ("Marlon Brando as Colonel Walter Kurtz",))
-GODFATHER_BRANDO = Evidence("The Godfather", 1972, ("Vito (Marlon Brando)",))
-FRANKENSTEIN_BOYLE = Evidence("Young Frankenstein", 1974, ("Peter Boyle portrayed the monster",))
-EDDIE_COYLE_BOYLE = Evidence("The Friends of Eddie Coyle", 1973, ("It stars Robert Mitchum, Peter Boyle, and Richard Jordan",))
+CONVERSATION_HACKMAN = "Gene Hackman played Harry Caul in The Conversation (1974)."
+NIGHT_MOVES_HACKMAN = "Gene Hackman appeared in Night Moves (1975)."
+DOG_PACINO = "Al Pacino played Sonny Wortzik in Dog Day Afternoon (1975)."
+GODFATHER_PACINO = "Al Pacino played Michael Corleone in The Godfather (1972)."
+APOCALYPSE_BRANDO = "Marlon Brando played Colonel Walter Kurtz in Apocalypse Now (1979)."
+GODFATHER_BRANDO = "Marlon Brando played Vito Corleone in The Godfather (1972)."
+FRANKENSTEIN_BOYLE = "Peter Boyle played the monster in Young Frankenstein (1974)."
+EDDIE_COYLE_BOYLE = "Peter Boyle appeared in The Friends of Eddie Coyle (1973)."
 
 
 ENTITY_RETRIEVAL_CASES = (
@@ -63,42 +57,45 @@ ENTITY_RETRIEVAL_CASES = (
 
     # Exhaustive within the films documented in the corpus.
     RetrievalCase("entity_coppola_directed", "List every film in the corpus directed by Francis Ford Coppola.",
-                  (GODFATHER_DIRECTOR, PART_II_DIRECTOR, CONVERSATION_DIRECTOR, APOCALYPSE_DIRECTOR), 4),
+                  (GODFATHER_DIRECTOR, PART_II_DIRECTOR, CONVERSATION_DIRECTOR, APOCALYPSE_DIRECTOR)),
     RetrievalCase("entity_scorsese_directed", "List every film in the corpus directed by Martin Scorsese.",
-                  (MEAN_STREETS_DIRECTOR, TAXI_DIRECTOR, LAST_WALTZ_DIRECTOR), 3),
+                  (MEAN_STREETS_DIRECTOR, TAXI_DIRECTOR, LAST_WALTZ_DIRECTOR)),
     RetrievalCase("entity_lumet_directed", "List every film in the corpus directed by Sidney Lumet.",
-                  (DOG_DIRECTOR, NETWORK_DIRECTOR), 2),
+                  (DOG_DIRECTOR, NETWORK_DIRECTOR)),
     RetrievalCase("entity_cazale_cast", "List every film in the corpus in which John Cazale appeared.",
-                  (GODFATHER_CAZALE, PART_II_CAZALE, CONVERSATION_CAZALE, DOG_CAZALE, DEER_CAZALE), 5),
+                  (GODFATHER_CAZALE, PART_II_CAZALE, CONVERSATION_CAZALE,
+                   "John Cazale appeared in Dog Day Afternoon (1975).",
+                   "John Cazale appeared in The Deer Hunter (1978).")),
     RetrievalCase("entity_ford_cast", "List every film in the corpus in which Harrison Ford appeared.",
-                  (CONVERSATION_FORD, APOCALYPSE_FORD, GRAFFITI_FORD, STAR_SOLO), 4),
+                  (CONVERSATION_FORD, "Harrison Ford appeared in Apocalypse Now (1979).",
+                   GRAFFITI_FORD, "Harrison Ford appeared in Star Wars (1977).")),
 
     # Relationships across named films.
     RetrievalCase("entity_brooks_shared_director", "Who directed both Blazing Saddles and Young Frankenstein?",
-                  (BLAZING_BROOKS, FRANKENSTEIN_BROOKS), 2),
+                  (BLAZING_BROOKS, FRANKENSTEIN_BROOKS)),
     RetrievalCase("entity_puzo_shared_writer", "Did Mario Puzo co-write both The Godfather and The Godfather Part II?",
-                  (GODFATHER_PUZO, PART_II_PUZO), 2),
+                  (GODFATHER_PUZO, PART_II_PUZO)),
     RetrievalCase("entity_nicholson_roles", "Which characters did Jack Nicholson play in Chinatown and The Passenger?",
-                  (CHINATOWN_NICHOLSON, PASSENGER_NICHOLSON), 2),
+                  (CHINATOWN_NICHOLSON, PASSENGER_NICHOLSON)),
     RetrievalCase("entity_de_niro_scorsese_pair", "Did Robert De Niro appear in both Mean Streets and Taxi Driver?",
-                  (MEAN_STREETS_DE_NIRO, TAXI_DE_NIRO), 2),
+                  (MEAN_STREETS_DE_NIRO, TAXI_DE_NIRO)),
     RetrievalCase("entity_cazale_roles", "Which characters did John Cazale play in Dog Day Afternoon and The Deer Hunter?",
-                  (DOG_CAZALE, DEER_CAZALE), 2),
+                  (DOG_CAZALE, DEER_CAZALE)),
 
     # Multi-hop. Both the actor-identifying passage and the destination credit count.
     RetrievalCase("entity_harry_caul_to_night_moves",
                   "Did the actor who played Harry Caul in The Conversation also appear in Night Moves?",
-                  (CONVERSATION_HACKMAN, NIGHT_MOVES_HACKMAN), 2),
+                  (CONVERSATION_HACKMAN, NIGHT_MOVES_HACKMAN)),
     RetrievalCase("entity_sonny_wortzik_to_godfather",
                   "What role in The Godfather was played by the actor who played Sonny Wortzik in Dog Day Afternoon?",
-                  (DOG_PACINO, GODFATHER_PACINO), 2),
+                  (DOG_PACINO, GODFATHER_PACINO)),
     RetrievalCase("entity_kurtz_to_godfather",
                   "What role in The Godfather was played by the actor who played Colonel Kurtz in Apocalypse Now?",
-                  (APOCALYPSE_BRANDO, GODFATHER_BRANDO), 2),
+                  (APOCALYPSE_BRANDO, GODFATHER_BRANDO)),
     RetrievalCase("entity_han_solo_to_apocalypse",
                   "What role in Apocalypse Now was played by the actor who played Han Solo in Star Wars?",
-                  (STAR_SOLO, APOCALYPSE_FORD), 2),
+                  (STAR_SOLO, APOCALYPSE_FORD)),
     RetrievalCase("entity_monster_to_eddie_coyle",
                   "Did the actor who played the monster in Young Frankenstein also appear in The Friends of Eddie Coyle?",
-                  (FRANKENSTEIN_BOYLE, EDDIE_COYLE_BOYLE), 2),
+                  (FRANKENSTEIN_BOYLE, EDDIE_COYLE_BOYLE)),
 )

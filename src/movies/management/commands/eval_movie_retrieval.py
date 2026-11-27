@@ -4,9 +4,9 @@ import asyncio
 import json
 from contextlib import nullcontext
 from dataclasses import asdict
-from math import log2
 from pathlib import Path
 from statistics import mean
+from time import perf_counter
 from uuid import uuid4
 
 from asgiref.sync import sync_to_async
@@ -14,8 +14,13 @@ from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 from django.db import connections
 from langsmith import Client, trace, tracing_context
+from openai import AsyncOpenAI
 
 from movies.evaluations.entity_retrieval_cases import ENTITY_RETRIEVAL_CASES
+from movies.evaluations.retrieval_judge import (
+    METHODOLOGY_VERSION, PROMPT_VERSION, judge_retrieval,
+)
+from movies.evaluations.retrieval_metrics import METRICS, score
 from movies.evaluations.standard_retrieval_cases import STANDARD_RETRIEVAL_CASES
 from movies.retrieval import pgvector_search, weaviate_search
 from movies.retrieval.common import DEFAULT_MAX_DISTANCE
@@ -27,66 +32,13 @@ BACKENDS = {"pgvector": pgvector_search.search, "weaviate": weaviate_search.sear
 SUITES = {"standard": STANDARD_RETRIEVAL_CASES, "entity": ENTITY_RETRIEVAL_CASES}
 
 
-METRICS = (
-    "hit_rate_at_5", "precision_at_5", "precision_at_10", "title_recall_at_5",
-    "title_recall_at_10", "mrr_at_10", "title_ndcg_at_10", "title_coverage_at_10",
-)
-
-
-def normalize(text):
-    return " ".join(text.casefold().replace("’", "'").split())
-
-
-def score(case, results):
-    evidence_by_movie = {
-        (normalize(label.title), label.year): label for label in case.evidence
-    }
-    relevant_ranks = []
-    supported = {}
-    first_title_ranks = []
-    supported_at_5 = set()
-    for rank, result in enumerate(results[:10], start=1):
-        key = (normalize(result.movie), result.year)
-        label = evidence_by_movie.get(key)
-        if label and any(normalize(phrase) in normalize(result.text) for phrase in label.passages):
-            relevant_ranks.append(rank)
-            if key not in supported:
-                first_title_ranks.append(rank)
-            if rank <= 5:
-                supported_at_5.add(key)
-            supported[key] = {"title": label.title, "year": label.year}
-
-    hits_at_5 = sum(rank <= 5 for rank in relevant_ranks)
-    ideal_dcg = sum(1 / log2(rank + 1) for rank in range(1, min(10, len(evidence_by_movie)) + 1))
-    return {
-        "metrics": {
-            "hit_rate_at_5": float(hits_at_5 > 0),
-
-            "precision_at_5": hits_at_5 / 5,
-            "precision_at_10": len(relevant_ranks) / 10,
-
-            "title_recall_at_5": len(supported_at_5) / len(evidence_by_movie),
-            "title_recall_at_10": len(supported) / len(evidence_by_movie),
-
-            "mrr_at_10": 1 / relevant_ranks[0] if relevant_ranks else 0.0,
-
-            "title_ndcg_at_10": sum(1 / log2(rank + 1) for rank in first_title_ranks) / ideal_dcg,
-
-            "title_coverage_at_10": min(len(supported) / case.required_titles, 1.0),
-        },
-        "relevant_passage_at_5": hits_at_5 > 0,
-        "enough_supported_titles_at_10": len(supported) >= case.required_titles,
-        "supported_titles_at_10": list(supported.values()),
-        "relevant_ranks": relevant_ranks,
-    }
-
-
 class Command(BaseCommand):
     help = "Evaluate movie retrieval on a shared labeled suite without running the agent."
 
     def add_arguments(self, parser):
         parser.add_argument("--backend", choices=(*BACKENDS, "both"), default="both")
         parser.add_argument("--suite", choices=(*SUITES, "all"), default="standard")
+        parser.add_argument("--validate-judge", action="store_true", help="Run the small hand-labeled judge checks only.")
         parser.add_argument("--max-distance", type=float, default=DEFAULT_MAX_DISTANCE)
         parser.add_argument("--output", type=Path, help="Write scores and ranked passages as JSON.")
 
@@ -94,6 +46,13 @@ class Command(BaseCommand):
         max_distance = options["max_distance"]
         if not 0 <= max_distance <= 2:
             raise CommandError("--max-distance must be between 0 and 2.")
+
+        if not settings.OPENAI_API_KEY:
+            raise CommandError("Set OPENAI_API_KEY to run the retrieval judge.")
+
+        if options["validate_judge"]:
+            asyncio.run(self._validate_judge())
+            return
 
         backend = options["backend"]
         selected = BACKENDS if backend == "both" else (backend,)
@@ -111,6 +70,7 @@ class Command(BaseCommand):
                 output.write_text(json.dumps({
                     "max_distance": max_distance,
                     "suite": suite,
+                    **self._judge_metadata(),
                     **({"suites": reports} if suite == "all" else {"backends": reports[suite]}),
                 }, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             except OSError as error:
@@ -119,30 +79,77 @@ class Command(BaseCommand):
         if any(report["errors"] for backends in reports.values() for report in backends.values()):
             raise CommandError("One or more retrieval cases could not run.")
 
+    async def _validate_judge(self):
+        from movies.evaluations.judge_validation import VALIDATION_EXAMPLES
+
+        failures = 0
+        async with AsyncOpenAI(api_key=settings.OPENAI_API_KEY, max_retries=0, timeout=60) as client:
+            for example in VALIDATION_EXAMPLES:
+                try:
+                    judged = await judge_retrieval(client, settings.RETRIEVAL_JUDGE_MODEL, example.case, example.passages)
+                    scores = score(example.case, judged.judgment)
+                    matches = (
+                        scores["relevant_ranks"] == list(example.relevant_ranks)
+                        and scores["supported_fact_ids_at_10"] == list(example.supported_facts)
+                    )
+                    failures += not matches
+                    self.stdout.write(json.dumps({
+                        "example": example.name, "matches_expected": matches,
+                        "expected_relevant_ranks": example.relevant_ranks,
+                        "expected_supported_facts": example.supported_facts,
+                        "judgment": judged.judgment.model_dump(mode="json"),
+                        "model": judged.model,
+                        "usage": judged.usage,
+                        "latency_seconds": judged.latency_seconds,
+                        "metrics": scores["metrics"],
+                    }, ensure_ascii=False))
+                except Exception as error:
+                    failures += 1
+                    self.stderr.write(f"{example.name}: {type(error).__name__}: {error}")
+        if failures:
+            raise CommandError(f"{failures} judge validation checks failed.")
+
     async def _run(self, suites, selected, max_distance, client):
         try:
             evaluation_id = str(uuid4())
             reports = {}
-            for suite in suites:
-                self.stdout.write(f"\nSuite: {suite}")
-                reports[suite] = await self._evaluate(suite, selected, max_distance, client, evaluation_id)
+            async with AsyncOpenAI(api_key=settings.OPENAI_API_KEY, max_retries=0, timeout=60) as judge_client:
+                for suite in suites:
+                    self.stdout.write(f"\nSuite: {suite}")
+                    reports[suite] = await self._evaluate(
+                        suite, selected, max_distance, client, evaluation_id, judge_client,
+                    )
             return reports
         finally:
             await sync_to_async(connections.close_all)()
 
-    async def _evaluate(self, suite, selected, max_distance, client, evaluation_id):
+    @staticmethod
+    def _judge_metadata():
+        return {
+            "judge_model": settings.RETRIEVAL_JUDGE_MODEL,
+            "judge_prompt_version": PROMPT_VERSION,
+            "evaluation_methodology_version": METHODOLOGY_VERSION,
+        }
+
+    async def _evaluate(self, suite, selected, max_distance, client, evaluation_id, judge_client):
         reports = {}
         for backend in selected:
             cases = []
             for case in SUITES[suite]:
-                row = asdict(case)
+                row = {**asdict(case), **self._judge_metadata()}
+                started = perf_counter()
+                stage = "retrieval"
                 try:
                     span = trace(
                         f"movie_retrieval:{backend}", run_type="retriever", client=client,
-                        inputs={"query": case.query, "max_distance": max_distance, "limit": 10},
+                        inputs={
+                            "query": case.query, "reference_facts": case.facts,
+                            "required_fact_count": case.target, "max_distance": max_distance, "limit": 10,
+                        },
                         metadata={
                             "backend": backend, "case_id": case.id,
                             "evaluation_id": evaluation_id, "suite": suite,
+                            **self._judge_metadata(),
                         },
                         tags=["retrieval-eval", backend, f"suite:{suite}"],
                     ) if client is not None else nullcontext()
@@ -150,14 +157,31 @@ class Command(BaseCommand):
                         if run is not None:
                             row["langsmith_run_id"] = str(run.id)
                         results = await BACKENDS[backend](case.query, max_distance=max_distance, limit=10)
-                        row.update(score(case, results), results=[asdict(result) for result in results])
+                        row["results"] = [asdict(result) for result in results]
+                        stage = "judge"
+                        judged = await judge_retrieval(judge_client, settings.RETRIEVAL_JUDGE_MODEL, case, results)
+                        stage = "scoring"
+                        row.update(
+                            score(case, judged.judgment),
+                            judge_judgment=judged.judgment.model_dump(),
+                            judge_model_resolved=judged.model,
+                            judge_usage=judged.usage,
+                            judge_latency_seconds=judged.latency_seconds,
+                            evaluation_latency_seconds=perf_counter() - started,
+                        )
                         if run is not None:
-                            run.end(outputs={"results": row["results"], "metrics": row["metrics"]})
+                            run.end(outputs={
+                                key: row[key] for key in (
+                                    "results", "metrics", "judge_judgment", "judge_model_resolved",
+                                    "judge_usage", "judge_latency_seconds", "evaluation_latency_seconds",
+                                )
+                            })
                 except Exception as error:
+                    row.update(error_stage=stage, evaluation_latency_seconds=perf_counter() - started)
                     row["error"] = f"{type(error).__name__}: {error}"
-                    self.stderr.write(f"{backend} {case.id}: {row['error']}")
+                    self.stderr.write(f"{backend} {case.id}: {stage} error: {row['error']}")
                 else:
-                    status = "PASS" if row["relevant_passage_at_5"] and row["enough_supported_titles_at_10"] else "MISS"
+                    status = "PASS" if row["relevant_passage_at_5"] and row["complete_fact_coverage_at_10"] else "MISS"
                     self.stdout.write(f"{backend} {case.id}: {status}")
                 cases.append(row)
 
@@ -166,19 +190,19 @@ class Command(BaseCommand):
                 "metrics": {key: mean(row[key] for row in scored) if scored else None for key in METRICS},
                 "scored": len(scored),
                 "relevant_passage_at_5": sum(row.get("relevant_passage_at_5", False) for row in cases),
-                "enough_supported_titles_at_10": sum(row.get("enough_supported_titles_at_10", False) for row in cases),
+                "complete_fact_coverage_at_10": sum(row.get("complete_fact_coverage_at_10", False) for row in cases),
                 "errors": sum("error" in row for row in cases),
                 "total": len(cases),
             }
             reports[backend] = {**summary, "cases": cases}
 
-        self.stdout.write("\nBackend     Passage@5   Supported titles@10   Errors")
+        self.stdout.write("\nBackend     Passage@5   Complete facts@10   Errors")
         for backend, report in reports.items():
             total = report["total"]
             passage_score = f"{report['relevant_passage_at_5']}/{total}"
-            title_score = f"{report['enough_supported_titles_at_10']}/{total}"
+            coverage_score = f"{report['complete_fact_coverage_at_10']}/{total}"
             self.stdout.write(
-                f"{backend:<11} {passage_score:<11} {title_score:<21} {report['errors']}"
+                f"{backend:<11} {passage_score:<11} {coverage_score:<21} {report['errors']}"
             )
         self.stdout.write("\nMean retrieval metrics (0–1, successful queries only)")
         self.stdout.write(f"{'Metric':<25}" + "".join(f"{backend:>12}" for backend in reports))
