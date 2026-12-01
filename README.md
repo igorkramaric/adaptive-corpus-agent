@@ -134,6 +134,16 @@ python -m pip install -r requirements.txt
 python src/manage.py ask_movie "What problems did they have while filming Jaws?"
 ```
 
+Run `python src/manage.py ask_movie` to enter your question at the terminal
+prompt, or `python src/manage.py ask_movie --help` for more examples. Reply to
+clarifying questions at the prompt and type `exit` or `quit` to leave.
+
+LangGraph runs the agent. The model formulates search queries and calls the
+local MCP server, which the command starts automatically. The agent can try
+up to three searches per phase and seven per run. A clarification starts a
+new search phase. PostgreSQL and the configured retrieval backend must be
+available.
+
 To send traces to LangSmith, also set these environment variables before
 running the command:
 
@@ -143,11 +153,13 @@ export LANGSMITH_API_KEY=your-langsmith-api-key
 export LANGSMITH_PROJECT=movie-agent  # optional; this is the default
 ```
 
-For an EU-region LangSmith account, also set
-`LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com`.
+For an EU-region LangSmith account, also run:
 
-Tracing is optional. Without both `LANGSMITH_TRACING=true` and
-`LANGSMITH_API_KEY`, the agent runs normally without sending traces.
+```bash
+export LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com
+```
+
+Tracing requires a LangSmith API key. Set `LANGSMITH_TRACING=false` to run locally without uploading traces.
 
 ## Local Weaviate
 
@@ -190,25 +202,6 @@ with weaviate_client() as client:
 '
 ```
 
-Omit the question to start a terminal chat. When the corpus needs more context,
-the agent asks one follow-up question and retains the full conversation history.
-Type `exit` or `quit` to leave. The command uses `gpt-4.1-mini` through
-LangChain, launches `run_mcp` with the same Python interpreter and environment,
-and discovers its tools through `langchain-mcp-adapters`. The model chooses tool
-calls, receives the retrieved passages, and produces the final answer printed by
-the command. Each search call is printed while the agent runs. One MCP session
-stays open for the whole terminal conversation and closes when it ends.
-PostgreSQL and the ingested corpus must already be available; you do not need to
-start the MCP server separately.
-
-The question and retrieved passages are sent to OpenAI. This is a terminal-only
-demo with no persistent conversation memory.
-The agent is instructed to retry empty or irrelevant searches (up to three
-searches total). LangChain also enforces that per-turn `search_movies` limit;
-an attempted fourth call is returned to the model as a tool-limit message.
-Routine MCP and HTTP
-info logs and model-loading progress bars are suppressed; warnings remain visible.
-
 ## Learning from reviewed follow-up decisions
 
 Run `python src/manage.py ask_movie "Your question"`. When the agent escalates
@@ -241,5 +234,37 @@ errors, and expected-behavior matches. The optional JSON output contains each
 question, category, expected behavior, response, follow-up flag, elapsed time,
 and any error. Edit or add dictionaries in `EVAL_CASES` to change the suite.
 
-References: [LangChain MCP adapters](https://github.com/langchain-ai/langchain-mcp-adapters)
-and [OpenAI model documentation](https://developers.openai.com/api/docs/models/gpt-4.1-mini).
+## Retrieval evaluation
+
+`eval_movie_retrieval` sends each question directly to the chosen search backend.
+An LLM judge checks the ranked passages against reference facts, and Python
+calculates Hit Rate@5, Precision@5/10, Fact Recall@5/10, MRR@10, and nDCG@10.
+The **standard** suite has 20 general retrieval questions. The **entity** suite
+has 20 questions about credits, relationships, exhaustive lists, and multi-hop
+evidence. The command defaults to the standard suite and both backends.
+
+Set `OPENAI_API_KEY` for the judge. Set `RETRIEVAL_JUDGE_MODEL` to override the
+default `gpt-6-luna`. Start PostgreSQL for pgvector and make sure Weaviate is
+running with the imported corpus before selecting that backend.
+
+```bash
+# Check the judge on six hand-labeled examples.
+python src/manage.py eval_movie_retrieval --validate-judge
+
+# Run the original retrieval questions against both backends.
+python src/manage.py eval_movie_retrieval --suite standard --backend both
+
+# Run entity questions against pgvector.
+python src/manage.py eval_movie_retrieval --suite entity --backend pgvector
+
+# Run both suites and save ranked passages, judgments, and scores.
+python src/manage.py eval_movie_retrieval --suite all --backend both --output retrieval-results.json
+```
+
+With tracing enabled, open **Tracing → movie-agent-retrieval** in LangSmith
+(or your configured project name with `-retrieval` appended). Find scores in
+the individual trace's feedback or outputs. Filter with `tags:"suite:entity"`
+or `tags:"suite:standard"`. The terminal and JSON report show backend averages
+separately for each suite. Agent runs appear in the main project.
+
+Reference: [LangChain MCP adapters](https://github.com/langchain-ai/langchain-mcp-adapters).
